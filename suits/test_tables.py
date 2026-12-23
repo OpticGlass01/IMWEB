@@ -26,7 +26,11 @@ LV30 = {  # id: (병종, 생명, 공격, 방어, 명중, 회피)
 ENEMY = {"80152": ("ASSAULT","ELITE","785","277323","58057"), "80153": ("ASSAULT","COMMON","786","175151","45436"),
   "80154": ("BOMBARD","ELITE","424","191841","64771"), "80155": ("BOMBARD","COMMON","424","121163","50690"),
   "80156": ("SNIPE","ELITE","1184","162964","72847"), "80157": ("SNIPE","COMMON","1184","102925","57011"),
-  "80158": ("SUPPORT","ELITE","784","215979","50332"), "80159": ("SUPPORT","COMMON","784","136408","39391")}  # 엔진은 적을 1레벨로 읽는다 → Lv30 값
+  "80158": ("SUPPORT","ELITE","784","215979","50332"), "80159": ("SUPPORT","COMMON","784","136408","39391"),
+  "80252": ("ASSAULT","ELITE","785","277323","59951"), "80253": ("ASSAULT","COMMON","786","233535","56795"),  # 미션 1001용
+  "80254": ("BOMBARD","ELITE","424","191841","66883"), "80255": ("BOMBARD","COMMON","424","161550","63363"),
+  "80256": ("SNIPE","ELITE","1184","162964","75223"), "80257": ("SNIPE","COMMON","1184","137233","71264"),
+  "80258": ("SUPPORT","ELITE","784","215979","51974"), "80259": ("SUPPORT","COMMON","784","181877","49238")}  # 엔진은 적을 1레벨로 읽는다 → Lv30 값
 SLOTS = ("basic_ability_id", "extra_ability_id_1", "extra_ability_id_2", "extra_ability_id_3")
 
 class Task1(unittest.TestCase):
@@ -117,6 +121,14 @@ class Task3(unittest.TestCase):
             self.assertEqual(tuple(e[i][k] for k in ("class_type","enemy_type","suit_model_id","max_hp","attack")), want)
             self.assertEqual((e[i]["enemy_lv"], e[i]["max_mp"], e[i]["resist_stun"]), ("30","100","0.1"))
             for k in ("defense","hit","evade"): self.assertEqual(int(e[i][k]), round(G.MEDIAN[want[0]][k]*3.9))
+    def test_mission_1001_twins(self):  # 쌍둥이는 생명·공격만 다르고, 어느 쪽도 병종 중앙값(플레이어 기체)보다 약하다
+        for sup in (False, True):
+            G.build(SRC, TMP/"twins", support=sup); e = enemies(TMP/"twins")
+            for i in range(80152, 80160):
+                a, b = e[str(i)], e[str(i+100)]
+                self.assertLessEqual({k for k in a if a[k] != b[k]}, {"id", "max_hp", "attack"})
+                for r in (a, b):
+                    for k in ("max_hp", "attack"): self.assertLess(int(r[k]), G.MEDIAN[r["class_type"]][k]*3.9)
     def test_enemy_status_skills(self):
         e, a = enemies(OUT), abilities(OUT)
         for i, b in {"80152":"504","80153":"504","80154":"506","80155":"506","80156":"505","80157":"505"}.items():

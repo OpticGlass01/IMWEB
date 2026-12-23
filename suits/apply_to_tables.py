@@ -62,6 +62,8 @@ BUFF = {  # id: (code, target, value_1, keeptime). SIELENCE는 엔진의 철자.
  504: ("STUN","TARGET",0,1), 505: ("SIELENCE","TARGET",0,2), 506: ("ACID","TARGET",0.08,3), 507: ("DAMAGE_REDUCE","ALLY_ALL",0.3,2),
 }
 RATE = {"COMMON": (0.60,0.72), "ELITE": (0.95,0.92)}  # 등급 → (생명, 공격) 배율
+RATE_1001 = {"COMMON": (0.80,0.90), "ELITE": (0.95,0.95)}  # 미션 1001(적 12기)의 배율 = commander 학습의 _AI_MULT
+TWIN = 100  # 미션 1001의 적 id = 아래 id + 100 (80252~80259). 생명·공격만 다르다
 ENEMY = {  # id: (병종, 등급, 모델, 일반공격, 스킬1)
  80152: ("ASSAULT","ELITE",785,80010,80011), 80153: ("ASSAULT","COMMON",786,80010,80011),
  80154: ("BOMBARD","ELITE",424,80020,80021), 80155: ("BOMBARD","COMMON",424,80020,80021),
@@ -91,6 +93,8 @@ def dataset(name):
     assert r["레벨"] == LEVEL, name
     return {"max_mp": r["마나"], "move_range": r["이동"], **{v: round(r[k]/SCALE) for k, v in MUL.items()}, **{v: round(r[k]/100, 4) for k, v in PCT.items()}}
 
+def hp_attack(cls, rate): return {k: round(MEDIAN[cls][k]*SCALE*r) for k, r in zip(("max_hp","attack"), rate)}
+
 def build(src, out, support=None):
     support = VERIFIED_SUPPORT if support is None else support
     link = lambda i: 0 if i in SUPPORT_ABIL and not support else i
@@ -112,12 +116,13 @@ def build(src, out, support=None):
     e, new = t["enemy_tbl.xml"], []
     for i, (cls, grade, model, basic, extra) in ENEMY.items():
         # 엔진은 적을 enemy_lv와 상관없이 1레벨로 읽는다(Unit.cs:906) → 표에 Lv30 값을 넣는다
-        m = {k: round(v*SCALE) if k in MUL.values() else v for k, v in MEDIAN[cls].items()}; hp, atk = RATE[grade]
-        kv = {**m, **RESIST, "max_hp": round(MEDIAN[cls]["max_hp"]*SCALE*hp), "attack": round(MEDIAN[cls]["attack"]*SCALE*atk), "max_mp": 100, "enemy_lv": LEVEL,
+        m = {k: round(v*SCALE) if k in MUL.values() else v for k, v in MEDIAN[cls].items()}
+        kv = {**m, **RESIST, **hp_attack(cls, RATE[grade]), "max_mp": 100, "enemy_lv": LEVEL,
               "class_type": cls, "enemy_type": grade, "suit_model_id": model, "basic_ability_id": basic, "extra_ability_id_1": link(extra)}
         if f'id="{i}"' in e: e = edit(e, i, kv)
         else: new.append(clone(e, 80153, i, kv))
-    t["enemy_tbl.xml"] = append(e, "enemy_tbl", new)
+    e = append(e, "enemy_tbl", new)
+    t["enemy_tbl.xml"] = append(e, "enemy_tbl", [clone(e, i, i+TWIN, hp_attack(cls, RATE_1001[grade])) for i, (cls, grade, *_) in ENEMY.items()])
     t["player_state.xml"], n = re.subn(r'(<suit uid="\d+"[^>]*? level=")\d+" exp="\d+"', rf'\g<1>{LEVEL}" exp="{LEVEL_EXP}"', t["player_state.xml"])
     assert n, "player suits"
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
