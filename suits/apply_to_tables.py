@@ -24,7 +24,11 @@ SUIT = {  # suit_tbl id: (원본 기체, class_type, 어빌리티)
  2006: ("마가타","ASSAULT",(12040,12041,12042)), 2005: ("타이쉐이","BOMBARD",(4240,4241,4242)),
  2007: ("메카 슬레이어","ASSAULT",(12240,12241,12242)), 907281: ("엠마","SUPPORT",(7840,7841,7842)), 2004: ("쿠사나기","SNIPE",(11840,11841,11842)),
 }
-UNMAPPED = {2001:"ASSAULT", 2002:"ASSAULT", 2003:"ASSAULT", 2008:"SNIPE", 2009:"SNIPE", 2010:"ASSAULT"}
+UNMAPPED = {2001:("ASSAULT",2030), 2002:("ASSAULT",2040), 2003:("ASSAULT",7080), 2008:("SNIPE",2020), 2009:("SNIPE",3160), 2010:("ASSAULT",90010)}  # (병종, 일반공격)
+PENDING = {  # m1·m4·m5: 번들이 게이트를 통과한 뒤 손으로 넣는다. id: (모체 행, 병종, 모델, uid, 어빌리티)
+ 2011: (2003,"ASSAULT",439,11,(7080,)), 2012: (2005,"BOMBARD",1156,12,(80020,7002,7011,7004)), 2013: (907281,"SUPPORT",1026,13,(80040,7002,7003,7004)),
+}
+SLOTS = ("basic_ability_id","extra_ability_id_1","extra_ability_id_2","extra_ability_id_3")
 SUPPORT_ABIL = {7841, 7842, 80041}
 # 사거리 규칙(합성): 병종 → (일반공격, 스킬). 일반공격 = id 끝자리 0
 _R = lambda t, s, e, a, target="ENEMY": dict(target_type=target, range_type=t, distance_start=s, distance_end=e, apply_range_id=a)
@@ -38,6 +42,8 @@ ABIL = {
  12240: ("ASSAULT",7008,"ATTACK_STUN_BOOM",1.10,0.40,0,0,0,0), 12241: ("ASSAULT",7002,"ATTACK",2.10,0,0,30,2,502), 12242: ("ASSAULT",7003,"ATTACK_STUN_BOOM",1.80,0.55,0,30,3,0),
  7840: ("SUPPORT",7001,"ATTACK_SILENCE_BOOM",1.10,0.50,0,0,0,0), 7841: ("SUPPORT",7001,"HEALING",2.00,0,0,25,3,0), 7842: ("SUPPORT",7001,"INJECTION_BUFF",0,0,0,30,3,503),
  11840: ("SNIPE",7009,"ATTACK_WEAK",1.10,0.50,0.40,0,0,0), 11841: ("SNIPE",7012,"ATTACK_STUN_BOOM",1.60,0.55,0,30,3,0), 11842: ("SNIPE",7013,"ATTACK_DISPEL",2.20,0,0,40,4,0),
+ 2030: ("ASSAULT",7007,"ATTACK",1.10,0,0,0,0,0), 2040: ("ASSAULT",7005,"ATTACK",1.10,0,0,0,0,0), 7080: ("ASSAULT",7006,"ATTACK",1.10,0,0,0,0,0), 90010: ("ASSAULT",7006,"ATTACK",1.10,0,0,0,0,0),
+ 2020: ("SNIPE",7001,"ATTACK",1.10,0,0,0,0,0), 3160: ("SNIPE",7009,"ATTACK",1.10,0,0,0,0,0),  # 7008의 투사체는 근접용이라 2020은 7001을 복제
  80010: ("ASSAULT",7008,"ATTACK",1.10,0,0,0,0,0), 80011: ("ASSAULT",7008,"ATTACK",1.75,0,0,30,3,504),
  80020: ("BOMBARD",7010,"ATTACK",1.10,0,0,0,0,0), 80021: ("BOMBARD",7010,"ATTACK",1.65,0,0,30,3,506),
  80030: ("SNIPE",7009,"ATTACK",1.10,0,0,0,0,0), 80031: ("SNIPE",7009,"ATTACK",1.60,0,0,30,3,505),
@@ -86,7 +92,7 @@ def build(src, out, support=None):
     s = t["suit_tbl.xml"]
     for i, (name, cls, ab) in SUIT.items():
         s = edit(s, i, {"rank": "US", "class_type": cls, **dataset(name), **dict(zip(("basic_ability_id","extra_ability_id_1","extra_ability_id_2"), map(link, ab)))})
-    for i, cls in UNMAPPED.items(): s = edit(s, i, {"rank": "US", "class_type": cls, "max_mp": 100, **MEDIAN[cls], **RESIST})
+    for i, (cls, basic) in UNMAPPED.items(): s = edit(s, i, {"rank": "US", "class_type": cls, "max_mp": 100, **MEDIAN[cls], **RESIST, "basic_ability_id": basic})
     t["suit_tbl.xml"] = s
     a, new = t["ability_tbl.xml"], []
     for i, (cls, row, code, v1, v2, v3, mp, cd, buff) in ABIL.items():
@@ -98,8 +104,9 @@ def build(src, out, support=None):
         for i, (c, g, v, n) in BUFF.items()])
     e, new = t["enemy_tbl.xml"], []
     for i, (cls, grade, model, basic, extra) in ENEMY.items():
-        m = MEDIAN[cls]; hp, atk = RATE[grade]
-        kv = {**m, **RESIST, "max_hp": round(m["max_hp"]*hp), "attack": round(m["attack"]*atk), "max_mp": 100, "enemy_lv": LEVEL,
+        # 엔진은 적을 enemy_lv와 상관없이 1레벨로 읽는다(Unit.cs:906) → 표에 Lv30 값을 넣는다
+        m = {k: round(v*SCALE) if k in MUL.values() else v for k, v in MEDIAN[cls].items()}; hp, atk = RATE[grade]
+        kv = {**m, **RESIST, "max_hp": round(MEDIAN[cls]["max_hp"]*SCALE*hp), "attack": round(MEDIAN[cls]["attack"]*SCALE*atk), "max_mp": 100, "enemy_lv": LEVEL,
               "class_type": cls, "enemy_type": grade, "suit_model_id": model, "basic_ability_id": basic, "extra_ability_id_1": link(extra)}
         if f'id="{i}"' in e: e = edit(e, i, kv)
         else: new.append(clone(e, 80153, i, kv))
@@ -108,6 +115,13 @@ def build(src, out, support=None):
     assert n, "player suits"
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
     for f, x in t.items(): (out/f).write_bytes(x.encode("utf-8"))
+
+def pending_rows(out):
+    """생성된 표의 모체 행을 복사해 m1·m4·m5의 suit_tbl 줄과 player_state 줄을 만든다."""
+    s = (pathlib.Path(out)/"suit_tbl.xml").read_text("utf-8")
+    rows = [clone(s, src, i, {"model_id": model, "rank": "US", "class_type": cls, "max_mp": 100, **MEDIAN[cls], **RESIST, **dict(zip(SLOTS, ab))}).strip()
+            for i, (src, cls, model, _, ab) in PENDING.items()]
+    return rows + [f'<suit uid="{uid}" suit_id="{i}" level="{LEVEL}" exp="{LEVEL_EXP}" pixie_uid="0" />' for i, (_, _, _, uid, _) in PENDING.items()]
 
 def _rows(folder, f):
     d = {}
@@ -134,3 +148,4 @@ if __name__ == "__main__":
         bad = check_unchanged(src.parents[2], src)
         if bad: sys.exit("손으로 고친 행이 있어 멈춤: " + ", ".join(bad))
     build(src, out); print("wrote", *TABLES)
+    print("m1·m4·m5 번들이 게이트를 통과한 뒤 넣을 줄:", *pending_rows(out), sep="\n")

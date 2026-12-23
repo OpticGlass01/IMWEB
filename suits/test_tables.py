@@ -23,10 +23,10 @@ LV30 = {  # id: (병종, 생명, 공격, 방어, 명중, 회피)
   "2007": ("ASSAULT", 291349, 61300, 28848, 43020, 40946),
   "907281": ("SUPPORT", 222307, 55430, 19531, 49475, 59814),
   "2004": ("SNIPE", 180480, 79181, 17394, 54646, 31968)}
-ENEMY = {"80152": ("ASSAULT","ELITE","785","71108","14887"), "80153": ("ASSAULT","COMMON","786","44911","11650"),
-  "80154": ("BOMBARD","ELITE","424","49190","16608"), "80155": ("BOMBARD","COMMON","424","31067","12997"),
-  "80156": ("SNIPE","ELITE","1184","41786","18679"), "80157": ("SNIPE","COMMON","1184","26391","14618"),
-  "80158": ("SUPPORT","ELITE","784","55379","12906"), "80159": ("SUPPORT","COMMON","784","34976","10100")}
+ENEMY = {"80152": ("ASSAULT","ELITE","785","277323","58057"), "80153": ("ASSAULT","COMMON","786","175151","45436"),
+  "80154": ("BOMBARD","ELITE","424","191841","64771"), "80155": ("BOMBARD","COMMON","424","121163","50690"),
+  "80156": ("SNIPE","ELITE","1184","162964","72847"), "80157": ("SNIPE","COMMON","1184","102925","57011"),
+  "80158": ("SUPPORT","ELITE","784","215979","50332"), "80159": ("SUPPORT","COMMON","784","136408","39391")}  # 엔진은 적을 1레벨로 읽는다 → Lv30 값
 SLOTS = ("basic_ability_id", "extra_ability_id_1", "extra_ability_id_2", "extra_ability_id_3")
 
 class Task1(unittest.TestCase):
@@ -51,6 +51,13 @@ class Task1(unittest.TestCase):
         for i, cls in {"2001":"ASSAULT","2002":"ASSAULT","2003":"ASSAULT","2008":"SNIPE","2009":"SNIPE","2010":"ASSAULT"}.items():
             r = suits(OUT)[i]
             self.assertEqual((r["class_type"], int(r["max_hp"]), r["resist_stun"]), (cls, G.MEDIAN[cls]["max_hp"], "0.1"))
+    def test_unmapped_basic_attack_follows_class_rule(self):  # MP 0, 재사용 0, 110 %, 확정 치명타 없음
+        s, a = suits(OUT), abilities(OUT); rule = {"ASSAULT": ("1","1"), "SNIPE": ("1","5")}
+        for i in ("2001","2002","2003","2008","2009","2010"):
+            r = a[s[i]["basic_ability_id"]]
+            self.assertEqual(s[i]["basic_ability_id"], s[i]["model_id"] + "0")
+            self.assertEqual([r[k] for k in ("ability_code","value_1","require_mp","cooltime","buff_id","range_type","apply_range_id")], ["ATTACK","1.1","0","0","0","CROSS","1"])
+            self.assertEqual((r["distance_start"], r["distance_end"]), rule[s[i]["class_type"]])
     def test_rerun_is_identical(self):
         G.build(SRC, TMP/"again")
         for f in G.TABLES: self.assertEqual((OUT/f).read_bytes(), (TMP/"again"/f).read_bytes(), f)
@@ -102,11 +109,25 @@ class Task3(unittest.TestCase):
         for i, want in ENEMY.items():
             self.assertEqual(tuple(e[i][k] for k in ("class_type","enemy_type","suit_model_id","max_hp","attack")), want)
             self.assertEqual((e[i]["enemy_lv"], e[i]["max_mp"], e[i]["resist_stun"]), ("30","100","0.1"))
-            self.assertEqual(int(e[i]["defense"]), G.MEDIAN[want[0]]["defense"])
+            for k in ("defense","hit","evade"): self.assertEqual(int(e[i][k]), round(G.MEDIAN[want[0]][k]*3.9))
     def test_enemy_status_skills(self):
         e, a = enemies(OUT), abilities(OUT)
         for i, b in {"80152":"504","80153":"504","80154":"506","80155":"506","80156":"505","80157":"505"}.items():
             self.assertEqual(a[e[i]["extra_ability_id_1"]]["buff_id"], b)
+
+class Pending(unittest.TestCase):  # m1·m4·m5: 번들이 게이트를 통과한 뒤 손으로 넣을 줄
+    def test_rows(self):
+        rows, ab = [ET.fromstring(x).attrib for x in G.pending_rows(OUT)], abilities(OUT)
+        got = {r["id"]: r for r in rows if "id" in r}
+        self.assertEqual({i: (r["model_id"], r["class_type"], r["basic_ability_id"]) for i, r in got.items()},
+                         {"2011": ("439","ASSAULT","7080"), "2012": ("1156","BOMBARD","80020"), "2013": ("1026","SUPPORT","80040")})
+        for i, r in got.items():
+            self.assertNotIn(i, suits(OUT))
+            self.assertEqual({k: float(r[k]) for k in G.MEDIAN[r["class_type"]]}, G.MEDIAN[r["class_type"]])
+            self.assertEqual((r["rank"], r["max_mp"], r["resist_stun"], ab[r["basic_ability_id"]]["ability_code"]), ("US","100","0.1","ATTACK"))
+            self.assertTrue(all(r.get(k, "0") in ("0", *ab) for k in SLOTS), i)
+        self.assertEqual([(r["uid"], r["suit_id"], r["level"], r["exp"]) for r in rows if "uid" in r],
+                         [("11","2011","30","43500"), ("12","2012","30","43500"), ("13","2013","30","43500")])
 
 class Task4(unittest.TestCase):
     def test_player_suits_level_30(self):
