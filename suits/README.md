@@ -20,3 +20,16 @@
   - 알터 SS: 고로리 SS와 생명·공격·방어·명중·회피가 같다.
   - 이오네 S: 공격과 방어가 규칙에서 크게 벗어난다.
   - 샤오첸 C: 명중 157은 B·A 행에서 역산한 값(약 138)보다 14% 높다.
+
+## 게임 테이블 (US Lv30)
+
+| 경로 | 내용 |
+|---|---|
+| `tables/*.xml` | 양쪽 모두 US Lv30 수치로 만든 오프라인 테이블 6종과 `rl_weights.xml`(`net_enabled=0`) |
+| `tables/src/` | 생성기의 입력(수정 전 테이블) |
+| `apply_to_tables.py` | 생성기: `python apply_to_tables.py tables/src <출력 폴더>` |
+| `test_tables.py` | 검사: `python -m unittest test_tables -v` (이 폴더에서 실행, Python 3.12) |
+
+- 사거리·광역 모양, 적 배율, 적의 상태이상 스킬, 부식 피해 0.08은 원본 수치가 아니라 합성값이다. 근거는 `docs/superpowers/specs/`의 설계 문서에 있다.
+- 엠마와 지원형 적의 회복·버프 스킬은 기기에서 확인하기 전까지 꺼져 있다(`VERIFIED_SUPPORT = False`).
+- 아직 기기에서 시험하지 않았다.

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  오프라인 플레이어 상태 (player_state.xml)
+  - 이 파일은 NPACertify가 부팅 시 1회 읽음. 수정 후 push + 앱 재실행만 하면 반영 (리빌드 불필요).
+  - 속성을 지우면 기본값(현재 하드코딩 값과 동일)으로 동작. 파일 자체가 없어도 부팅됨.
+  - 픽시 추가 = <pixie> 한 줄 + 짝이 되는 <suit> 한 줄 추가, 팀에 태우려면 <team>의 pixie_N에 픽시 uid 기입.
+  - uid = 플레이어 보유 인스턴스 번호(임의의 양수, 중복 금지). pixie_id/suit_id = pixie_tbl/suit_tbl의 정의 id.
+  - 이 파일은 시드다. 게임 중 바뀐 값은 files/player_save.xml이 덮어쓴다(슈트 강화·장착, 미션 별, 팀 편성, 아이템 수량).
+    한 번 편성을 저장한 팀은 여기 <team>을 고쳐도 안 바뀜 → player_save.xml의 해당 <team uid=..> 줄을 지우거나 파일 초기화.
+  - <team id>·<item id>는 0, 1, 2처럼 정규형 정수로(저장 덮어쓰기가 문자열로 맞춤). <item id number/> = item_tbl id와 보유 수.
+-->
+<player_state>
+  <!-- tutorial_clear: 1=로비 직행(기본), 0=부팅 시 내장 BattleTutorial(튜토리얼 전투) 진입 -->
+  <stat name="Commander" level="99" exp="999999" credit="9999999" gem="99999" heart="9999" ap="999" max_ap="999" bp="999" max_bp="999" cp="9999" mileage="0" player_pixie_id="1" tutorial_clear="1" />
+  <ticket normal_suit="99" premium_suit="99" ap_charge="99" bp_charge="99" revive_unit="99" />
+  <inventory max_suit="200" parts="0" max_parts="200" temple_exploration="0" max_temple_exploration="5" />
+
+  <!-- 보유 아이템: id = item_tbl의 id. number는 item_tbl max_number(99)보다 작게 — 같으면 미션 시작마다 '아이템 가득' 경고 -->
+  <item id="1" number="10" />
+
+  <!-- 미션 팀: id 0/1/2 = 팀 A/B/C (게임 불변식: 정확히 3팀). pixie_N = 픽시 uid, 빈 슬롯 = 0 -->
+  <team id="0" slot_count="5" pixie_1="1" pixie_2="2" pixie_3="3" pixie_4="4" pixie_5="5" />
+  <team id="1" slot_count="3" pixie_1="0" pixie_2="0" pixie_3="0" />
+  <team id="2" slot_count="3" pixie_1="0" pixie_2="0" pixie_3="0" />
+
+  <!-- 보유 픽시: pixie_id는 pixie_tbl의 id, suit_uid는 아래 <suit>의 uid.
+       *_genic = 특성(육각형) 레벨 6종 — 최종 특성% = pixie_tbl의 property_* × genic 레벨. 생략 시 1.
+       genic_rank = 유전자 시드 랭크(생략 시 0). 스킬레벨은 passive_skill_level_1~3 / ability_skill_level / skill_point (생략 시 0). -->
+  <pixie uid="1" pixie_id="101" suit_uid="1" level="1" exp="0" wakeup="1" wakeup_view="1" ability_skill_level="1" episode_step="1" genic_rank="0" hp_genic="1" mp_genic="1" attack_genic="1" defense_genic="1" hit_genic="1" evade_genic="1" />
+  <pixie uid="2" pixie_id="102" suit_uid="2" level="1" exp="0" wakeup="1" wakeup_view="1" ability_skill_level="1" episode_step="1" genic_rank="0" hp_genic="1" mp_genic="1" attack_genic="1" defense_genic="1" hit_genic="1" evade_genic="1" />
+  <pixie uid="3" pixie_id="103" suit_uid="3" level="1" exp="0" wakeup="1" wakeup_view="1" ability_skill_level="1" episode_step="1" genic_rank="0" hp_genic="1" mp_genic="1" attack_genic="1" defense_genic="1" hit_genic="1" evade_genic="1" />
+  <pixie uid="4" pixie_id="104" suit_uid="4" level="1" exp="0" wakeup="1" wakeup_view="1" ability_skill_level="1" episode_step="1" genic_rank="0" hp_genic="1" mp_genic="1" attack_genic="1" defense_genic="1" hit_genic="1" evade_genic="1" />
+  <pixie uid="5" pixie_id="105" suit_uid="5" level="1" exp="0" wakeup="1" wakeup_view="1" ability_skill_level="1" episode_step="1" genic_rank="0" hp_genic="1" mp_genic="1" attack_genic="1" defense_genic="1" hit_genic="1" evade_genic="1" />
+
+  <!-- 보유 슈트: suit_id는 suit_tbl의 id -->
+  <suit uid="1" suit_id="907281" level="30" exp="43500" pixie_uid="1" />
+  <suit uid="2" suit_id="2002" level="30" exp="43500" pixie_uid="2" />
+  <!-- 424 BOMBARD 검증용 (2026-08-20): suit 2005 = model 424. 되돌리려면 suit_id="2001"(model 203). -->
+  <suit uid="3" suit_id="2005" level="30" exp="43500" pixie_uid="3" />
+  <!-- 708 리그번들 검증용 (2026-07-18): suit 2003 = model 708 -->
+  <suit uid="4" suit_id="2003" level="30" exp="43500" pixie_uid="4" />
+  <!-- 1184 리그번들 검증용 (2026-07-19): suit 2004 = model 1184 -->
+  <suit uid="5" suit_id="2004" level="30" exp="43500" pixie_uid="5" />
+  <!-- 두루미 익스포트 리그번들 4종 (2026-09-28): 격납고 보유만, 팀/픽시 미배정.
+       suit 2006=model 1204 / 2007=1224 / 2008=202 / 2009=316 -->
+  <suit uid="6" suit_id="2006" level="30" exp="43500" pixie_uid="0" />
+  <suit uid="7" suit_id="2007" level="30" exp="43500" pixie_uid="0" />
+  <suit uid="8" suit_id="2008" level="30" exp="43500" pixie_uid="0" />
+  <suit uid="9" suit_id="2009" level="30" exp="43500" pixie_uid="0" />
+  <!-- Crimson Vanguard (2026-10-04): suit 2010 = model 9001 (Blender 메시, 1184 골격 구조 + idle 1184 / 배틀 784 클립), 격납고 보유만 -->
+  <suit uid="10" suit_id="2010" level="30" exp="43500" pixie_uid="0" />
+</player_state>

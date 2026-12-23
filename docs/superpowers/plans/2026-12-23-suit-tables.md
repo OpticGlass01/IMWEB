@@ -1,6 +1,6 @@
 # 원본 슈트 수치 테이블 Implementation Plan (이 PC)
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** 양쪽 모두 US Lv30 수치로 전투가 돌아가도록 오프라인 테이블 6종을 만든다.
 
@@ -42,9 +42,9 @@
 - Produces: `check_unchanged(live: Path, src: Path) -> list[str]`. 생성기가 만들지 않은 차이를 `파일:id` 목록으로 돌려준다.
 - 명령: `PY apply_to_tables.py <src> <out>`
 
-- [ ] **Step 1: 백업.** `shared_tbl`, `suit_tbl`, `ability_tbl`, `buff_battle_tbl`, `enemy_tbl`, `player_state`의 `.xml` 6개를 백업 폴더로 복사하고 `cmp`로 확인한다. `suit_tbl`과 `ability_tbl`의 `src`는 기존 `before_namu_20261223`을 계속 쓰고, 나머지 4개는 새 백업을 쓴다. 두 묶음을 `before_us30_20261223/src/`에 모은다.
+- [x] **Step 1: 백업.** `shared_tbl`, `suit_tbl`, `ability_tbl`, `buff_battle_tbl`, `enemy_tbl`, `player_state`의 `.xml` 6개를 백업 폴더로 복사하고 `cmp`로 확인한다. `suit_tbl`과 `ability_tbl`의 `src`는 기존 `before_namu_20261223`을 계속 쓰고, 나머지 4개는 새 백업을 쓴다. 두 묶음을 `before_us30_20261223/src/`에 모은다.
 
-- [ ] **Step 2: 실패하는 테스트 작성**
+- [x] **Step 2: 실패하는 테스트 작성**
 
 ```python
 def test_growth():
@@ -79,9 +79,9 @@ def test_manual_edit_is_reported(): # suit_tbl의 2009 행 icon을 바꾼 사본
 
 마지막 두 테스트는 주석에 적은 조건 하나만 검사한다.
 
-- [ ] **Step 3: 실행해 실패 확인.** `PY -m unittest test_tables -v` (`SUITS`에서). 기대: `build` 없음으로 실패.
-- [ ] **Step 4: `build`, `MEDIAN`, `check_unchanged` 구현.** 5기는 데이터셋 US Lv30 행을 읽어 환산하고, 나머지 6기는 `MEDIAN`을 쓴다. 저항 4종은 5기만 데이터셋 값, 나머지는 0.10. `main`은 `check_unchanged` 결과가 비어 있지 않으면 목록을 출력하고 종료 코드 1로 멈춘다.
-- [ ] **Step 5: 다시 실행해 통과 확인.**
+- [x] **Step 3: 실행해 실패 확인.** `PY -m unittest test_tables -v` (`SUITS`에서). 기대: `build` 없음으로 실패.
+- [x] **Step 4: `build`, `MEDIAN`, `check_unchanged` 구현.** 5기는 데이터셋 US Lv30 행을 읽어 환산하고, 나머지 6기는 `MEDIAN`을 쓴다. 저항 4종은 5기만 데이터셋 값, 나머지는 0.10. `main`은 `check_unchanged` 결과가 비어 있지 않으면 목록을 출력하고 종료 코드 1로 멈춘다.
+- [x] **Step 5: 다시 실행해 통과 확인.**
 
 ### Task 2: 버프와 플레이어 스킬
 
@@ -132,7 +132,7 @@ def test_manual_edit_is_reported(): # suit_tbl의 2009 행 icon을 바꾼 사본
 
 넣지 않는 효과: 풀링(4242), 대시(12041·12241), 오버히트(11842). 모델 203·204·708·202·316·9001은 기존 스킬 id를 그대로 쓴다.
 
-- [ ] **Step 1: 실패하는 테스트 작성**
+- [x] **Step 1: 실패하는 테스트 작성**
 
 ```python
 def test_codes_known_to_engine():
@@ -156,9 +156,9 @@ def test_emma_support_is_off_until_verified():
     assert suits(OUT)["907281"]["extra_ability_id_1"] == "0" == suits(OUT)["907281"]["extra_ability_id_2"]
 ```
 
-- [ ] **Step 2: 실행해 실패 확인.**
-- [ ] **Step 3: 위 표대로 구현.** 일반공격 여부는 id 끝자리 0으로 판단한다.
-- [ ] **Step 4: 실행해 통과 확인.**
+- [x] **Step 2: 실행해 실패 확인.**
+- [x] **Step 3: 위 표대로 구현.** 일반공격 여부는 id 끝자리 0으로 판단한다.
+- [x] **Step 4: 실행해 통과 확인.**
 
 ### Task 3: 적
 
@@ -187,14 +187,14 @@ def test_emma_support_is_off_until_verified():
 | 80040 | 7001 | ATTACK | 1.10 | 0/0 | 0 | SUPPORT |
 | 80041 | 7001 | INJECTION_BUFF | 0 | 30/3 | 507 | SUPPORT 아군 (`VERIFIED_SUPPORT`일 때만 연결) |
 
-- [ ] **Step 1: 실패하는 테스트.** `test_enemy_rows`: 위 표의 8행에 대해 `(class_type, enemy_type, suit_model_id, max_hp, attack)`가 정확히 같고 `enemy_lv == "30"`. `test_enemy_status_skills`: 강습·포격·저격 적의 `extra_ability_id_1`이 가리키는 스킬의 `buff_id`가 각각 504, 506, 505.
-- [ ] **Step 2: 실패 확인 → Step 3: 구현 → Step 4: 통과 확인.**
+- [x] **Step 1: 실패하는 테스트.** `test_enemy_rows`: 위 표의 8행에 대해 `(class_type, enemy_type, suit_model_id, max_hp, attack)`가 정확히 같고 `enemy_lv == "30"`. `test_enemy_status_skills`: 강습·포격·저격 적의 `extra_ability_id_1`이 가리키는 스킬의 `buff_id`가 각각 504, 506, 505.
+- [x] **Step 2: 실패 확인 → Step 3: 구현 → Step 4: 통과 확인.**
 
 ### Task 4: 플레이어 레벨, 전체 검사, 반영
 
 **Files:** Modify: `SUITS/apply_to_tables.py`, `SUITS/test_tables.py`, `OT/*.xml` 6종, `OT/rl_weights.xml`(없으면 `commander/rl_weights.xml`)
 
-- [ ] **Step 1: 실패하는 테스트**
+- [x] **Step 1: 실패하는 테스트**
 
 ```python
 def test_player_suits_level_30():
@@ -216,10 +216,20 @@ def test_no_duplicate_ids_no_comments():
             assert "<!--" not in text, f
 ```
 
-- [ ] **Step 2: 실패 확인 → Step 3: 구현.** 원본에 이미 있던 주석 때문에 마지막 테스트가 실패하면, 그 파일이 지금 기기에서 정상 로드되는지 확인하고 그 파일만 검사에서 뺀다. 원본 주석은 지우지 않는다.
-- [ ] **Step 4: 전체 테스트 통과 확인.**
-- [ ] **Step 5: 반영.** `net_enabled`를 `0`으로 바꾼다. 결과 6종을 `OT`로 복사하고 `cmp`로 확인한다.
-- [ ] **Step 6: 슈트 최대 레벨 확인.** `shared_tbl.xml`과 `CEInstanceFileShared.cs`에서 US 랭크의 최대 레벨을 찾는다. 30 미만이면 30으로 올리고 `test_growth`에 그 키를 추가한다.
+- [x] **Step 2: 실패 확인 → Step 3: 구현.** 원본에 이미 있던 주석 때문에 마지막 테스트가 실패하면, 그 파일이 지금 기기에서 정상 로드되는지 확인하고 그 파일만 검사에서 뺀다. 원본 주석은 지우지 않는다.
+- [x] **Step 4: 전체 테스트 통과 확인.**
+- [x] **Step 5: 반영.** `net_enabled`를 `0`으로 바꾼다. 결과 6종을 `OT`로 복사하고 `cmp`로 확인한다.
+- [x] **Step 6: 슈트 최대 레벨 확인.** `shared_tbl.xml`과 `CEInstanceFileShared.cs`에서 US 랭크의 최대 레벨을 찾는다. 30 미만이면 30으로 올리고 `test_growth`에 그 키를 추가한다.
+
+## 실행 결과 (2026-12-23, Task 1~4)
+
+테스트 17개 통과, `offline_tables`에 반영함. 기기에는 아직 push하지 않았다. 계획과 다르게 한 것:
+
+- **플레이어 슈트의 `exp`도 43500으로 올렸다**(`suit_growth_tbl`의 Lv30 `us_exp`). 강화하면 레벨을 `exp`로 다시 계산하므로, 0으로 두면 레벨 30이 한 자릿수로 떨어진다.
+- `check_unchanged`는 백업본, 원본, 생성 결과 중 어느 것과도 다른 행을 알린다. 생성기가 쓰는 속성을 손으로 고친 경우도 잡는다.
+- `suit_tbl`에는 `icon` 속성이 없어서 그 테스트는 `model_id`와 `max_hp`로 바꿨다.
+- US 최대 레벨은 `shared_tbl`이 아니라 `suit_rank_tbl`에 있고 이미 60이다. 고치지 않았다.
+- 프로젝트 저장소에는 커밋이 없어 브랜치 대신 백업 폴더로 되돌린다.
 
 ### Task 5: 기기 시험 (원래 AI)
 

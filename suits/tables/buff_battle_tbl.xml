@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<buff_battle_tbl>
+  <data id="501" buff_code="DAMAGE_REDUCE" target="SELF" value_1="0.5" value_2="0" buff_link="0" value_type="FLOAT" keeptime="2" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="502" buff_code="DEFENSE_RATE_UP" target="SELF" value_1="0.5" value_2="0" buff_link="0" value_type="FLOAT" keeptime="2" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="503" buff_code="CRITICAL_CHANCE_UP" target="ALLY_ALL" value_1="0.28" value_2="0" buff_link="0" value_type="FLOAT" keeptime="2" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="504" buff_code="STUN" target="TARGET" value_1="0" value_2="0" buff_link="0" value_type="FLOAT" keeptime="1" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="505" buff_code="SIELENCE" target="TARGET" value_1="0" value_2="0" buff_link="0" value_type="FLOAT" keeptime="2" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="506" buff_code="ACID" target="TARGET" value_1="0.08" value_2="0" buff_link="0" value_type="FLOAT" keeptime="3" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+  <data id="507" buff_code="DAMAGE_REDUCE" target="ALLY_ALL" value_1="0.3" value_2="0" buff_link="0" value_type="FLOAT" keeptime="2" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />
+</buff_battle_tbl>

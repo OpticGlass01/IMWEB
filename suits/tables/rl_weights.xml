@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RL commander weights (commander.dll). Re-read every enemy phase → push only, no restart needed. File missing = commander off.
+     budget_ms: total compute time per enemy phase. hard_missions: comma-separated mission ids the commander plays; empty = original AI everywhere. -->
+<root>
+  <data id="enabled" value="1" />
+  <data id="K" value="10" />
+  <data id="K_ai" value="6" />
+  <data id="w_dmg" value="0.75" />
+  <data id="w_heal" value="1.5" />
+  <data id="w_buff" value="0.5" />
+  <data id="W_SUPPORT" value="4" />
+  <data id="W_SNIPE" value="3" />
+  <data id="W_BOMBARD" value="2" />
+  <data id="W_ASSAULT" value="1" />
+  <data id="W_NONE" value="1" />
+  <data id="beam" value="4" />
+  <data id="chunks_per_unit" value="6" />
+  <data id="budget_ms" value="150" />
+  <data id="hard_missions" value="" />
+  <data id="log" value="1" />
+  <data id="v_weight" value="12.0" />
+  <data id="net_enabled" value="0" />
+  <data id="parity_log" value="0" />
+</root>
