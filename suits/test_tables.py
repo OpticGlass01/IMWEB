@@ -58,6 +58,13 @@ class Task1(unittest.TestCase):
             self.assertEqual(s[i]["basic_ability_id"], s[i]["model_id"] + "0")
             self.assertEqual([r[k] for k in ("ability_code","value_1","require_mp","cooltime","buff_id","range_type","apply_range_id")], ["ATTACK","1.1","0","0","0","CROSS","1"])
             self.assertEqual((r["distance_start"], r["distance_end"]), rule[s[i]["class_type"]])
+    def test_unmapped_skills_are_class_medians(self):  # US 등급 저격 공격 스킬의 중앙값: 160(30/3), 220(40/4)
+        s, a = suits(OUT), abilities(OUT)
+        for i in ("2008","2009"):
+            m = s[i]["model_id"]
+            self.assertEqual([s[i][k] for k in SLOTS], [m+"0", m+"1", m+"2", "7004"])
+            for n, want in ((1, ["ATTACK","1.6","30","3","0","CROSS","1","5","1"]), (2, ["ATTACK","2.2","40","4","0","CROSS","1","5","1"])):
+                self.assertEqual([a[f"{m}{n}"][k] for k in ("ability_code","value_1","require_mp","cooltime","buff_id","range_type","distance_start","distance_end","apply_range_id")], want)
     def test_rerun_is_identical(self):
         G.build(SRC, TMP/"again")
         for f in G.TABLES: self.assertEqual((OUT/f).read_bytes(), (TMP/"again"/f).read_bytes(), f)
@@ -126,6 +133,11 @@ class Pending(unittest.TestCase):  # m1·m4·m5: 번들이 게이트를 통과�
             self.assertEqual({k: float(r[k]) for k in G.MEDIAN[r["class_type"]]}, G.MEDIAN[r["class_type"]])
             self.assertEqual((r["rank"], r["max_mp"], r["resist_stun"], ab[r["basic_ability_id"]]["ability_code"]), ("US","100","0.1","ATTACK"))
             self.assertTrue(all(r.get(k, "0") in ("0", *ab) for k in SLOTS), i)
+        self.assertEqual([got["2012"][k] for k in SLOTS], ["80020","11561","11562","7004"])
+        self.assertEqual([[ab[i][k] for k in ("value_1","require_mp","cooltime","range_type","apply_range_id")] for i in ("11561","11562")], [["1.85","35","3","ROUND","4"], ["1.85","30","3","ROUND","4"]])
+        self.assertEqual([got["2013"][k] for k in SLOTS], ["80040","0","0","7004"])  # 회복·버프는 엠마처럼 꺼 둔다
+        on = {r.get("id"): r for r in (ET.fromstring(x).attrib for x in G.pending_rows(OUT, support=True))}
+        self.assertEqual([on["2013"][k] for k in SLOTS], ["80040","7841","7842","7004"])
         self.assertEqual([(r["uid"], r["suit_id"], r["level"], r["exp"]) for r in rows if "uid" in r],
                          [("11","2011","30","43500"), ("12","2012","30","43500"), ("13","2013","30","43500")])
 
