@@ -1,0 +1,8097 @@
+[
+ {
+  "identity": 71.17278092002752,
+  "grey_max_x_tint": 33.71745427662047,
+  "_tint": [
+   312,
+   221,
+   103
+  ],
+  "grey_luma_x_tint": 33.6927503375597,
+  "colorize": 47.843658227248426,
+  "_colorize_hs": [
+   30,
+   0.8
+  ],
+  "gradient_map": 9.260025420772438,
+  "channel_perm": 71.1545907285683,
+  "_perm": "BGR",
+  "linear_3x3": 27.02641159159118,
+  "src": "Default-Particle",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.015,
+  "corr": 0.99,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 16,
+  "dst_hue": 32,
+  "src_sat": 0.0,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 96.8079601770435,
+  "grey_max_x_tint": 78.74412186793738,
+  "_tint": [
+   379,
+   328,
+   193
+  ],
+  "grey_luma_x_tint": 78.82295428305343,
+  "colorize": 65.5110614508082,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 31.804482470115833,
+  "channel_perm": 96.80072100396698,
+  "_perm": "BRG",
+  "linear_3x3": 38.17398170788715,
+  "src": "Default-Particle",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.031,
+  "corr": 0.965,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 16,
+  "dst_hue": 44,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 79.31096628846757,
+  "grey_max_x_tint": 28.82501887758324,
+  "_tint": [
+   213,
+   142,
+   69
+  ],
+  "grey_luma_x_tint": 28.801286045292894,
+  "colorize": 73.35588356988252,
+  "_colorize_hs": [
+   25,
+   0.65
+  ],
+  "gradient_map": 8.042621667933123,
+  "channel_perm": 79.29971013188633,
+  "_perm": "BGR",
+  "linear_3x3": 25.162167471869182,
+  "src": "Default-Particle",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.035,
+  "corr": 0.978,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 16,
+  "dst_hue": 28,
+  "src_sat": 0.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 94.50406260252905,
+  "grey_max_x_tint": 18.600060414757888,
+  "_tint": [
+   154,
+   15,
+   244
+  ],
+  "grey_luma_x_tint": 18.57418856147481,
+  "colorize": 88.6689454445435,
+  "_colorize_hs": [
+   276,
+   0.97
+  ],
+  "gradient_map": 8.183821516746175,
+  "channel_perm": 94.4975607105011,
+  "_perm": "GRB",
+  "linear_3x3": 14.856387114222048,
+  "src": "Default-Particle",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.037,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 16,
+  "dst_hue": 276,
+  "src_sat": 0.0,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 77.28007602449337,
+  "grey_max_x_tint": 45.79265485120387,
+  "_tint": [
+   139,
+   349,
+   161
+  ],
+  "grey_luma_x_tint": 45.812940075387665,
+  "colorize": 34.32913873809686,
+  "_colorize_hs": [
+   126,
+   0.88
+  ],
+  "gradient_map": 20.42937148515025,
+  "channel_perm": 77.26483667583096,
+  "_perm": "GBR",
+  "linear_3x3": 24.473132653603408,
+  "src": "Default-Particle",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.039,
+  "corr": 0.982,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 16,
+  "dst_hue": 127,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 66.65063776138032,
+  "grey_max_x_tint": 52.77018306714429,
+  "_tint": [
+   230,
+   271,
+   368
+  ],
+  "grey_luma_x_tint": 52.832404526252525,
+  "colorize": 51.927647227047494,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 10.857706774267776,
+  "channel_perm": 66.64928362215996,
+  "_perm": "GRB",
+  "linear_3x3": 14.127401705919882,
+  "src": "Default-Particle",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.04,
+  "corr": 0.985,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 16,
+  "dst_hue": 221,
+  "src_sat": 0.0,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 71.36309741418522,
+  "grey_max_x_tint": 46.74747002466162,
+  "_tint": [
+   140,
+   287,
+   349
+  ],
+  "grey_luma_x_tint": 46.78707175897956,
+  "colorize": 33.61874942843342,
+  "_colorize_hs": [
+   198,
+   0.88
+  ],
+  "gradient_map": 17.91302093962224,
+  "channel_perm": 71.36298276884918,
+  "_perm": "GRB",
+  "linear_3x3": 21.478159886565805,
+  "src": "Default-Particle",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.04,
+  "corr": 0.981,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 16,
+  "dst_hue": 199,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 79.43002294014819,
+  "grey_max_x_tint": 64.4845616793273,
+  "_tint": [
+   221,
+   312,
+   365
+  ],
+  "grey_luma_x_tint": 64.57219892456936,
+  "colorize": 62.178305692396734,
+  "_colorize_hs": [
+   202,
+   0.85
+  ],
+  "gradient_map": 23.966452389194025,
+  "channel_perm": 79.43002294014819,
+  "_perm": "RGB",
+  "linear_3x3": 25.268080192515196,
+  "src": "Default-Particle",
+  "dst": "eff_star_002.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/eff_star_002.png",
+  "d": 0.042,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 16,
+  "dst_hue": 203,
+  "src_sat": 0.0,
+  "dst_sat": 0.86
+ },
+ {
+  "identity": 77.47192187893712,
+  "grey_max_x_tint": 57.460829760916226,
+  "_tint": [
+   176,
+   255,
+   373
+  ],
+  "grey_luma_x_tint": 57.532482549118,
+  "colorize": 52.268105422170336,
+  "_colorize_hs": [
+   215,
+   0.97
+  ],
+  "gradient_map": 25.225631996086477,
+  "channel_perm": 77.47192187893712,
+  "_perm": "RGB",
+  "linear_3x3": 28.659966873544196,
+  "src": "Default-Particle",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.045,
+  "corr": 0.954,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 16,
+  "dst_hue": 217,
+  "src_sat": 0.0,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 109.80947869332056,
+  "grey_max_x_tint": 85.91814122040878,
+  "_tint": [
+   98,
+   234,
+   385
+  ],
+  "grey_luma_x_tint": 85.9866748589174,
+  "colorize": 74.37639847947071,
+  "_colorize_hs": [
+   211,
+   1.0
+  ],
+  "gradient_map": 10.544167886960931,
+  "channel_perm": 109.80435285720311,
+  "_perm": "GRB",
+  "linear_3x3": 33.52759936646514,
+  "src": "Default-Particle",
+  "dst": "raid_particle_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_01.png",
+  "d": 0.047,
+  "corr": 0.928,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 16,
+  "dst_hue": 211,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 110.66010231388029,
+  "grey_max_x_tint": 82.60775617840459,
+  "_tint": [
+   380,
+   167,
+   96
+  ],
+  "grey_luma_x_tint": 82.66681069145271,
+  "colorize": 71.13980682159162,
+  "_colorize_hs": [
+   15,
+   0.99
+  ],
+  "gradient_map": 10.987121005268204,
+  "channel_perm": 110.65100488259172,
+  "_perm": "BRG",
+  "linear_3x3": 36.694023728656894,
+  "src": "Default-Particle",
+  "dst": "raid_particle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_02.png",
+  "d": 0.047,
+  "corr": 0.926,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 16,
+  "dst_hue": 15,
+  "src_sat": 0.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 68.9827735120223,
+  "grey_max_x_tint": 46.06741188956327,
+  "_tint": [
+   326,
+   333,
+   341
+  ],
+  "grey_luma_x_tint": 46.01775761415463,
+  "colorize": 73.34127510326478,
+  "_colorize_hs": [
+   214,
+   0.45
+  ],
+  "gradient_map": 22.718852147346485,
+  "channel_perm": 68.9827735120223,
+  "_perm": "RGB",
+  "linear_3x3": 45.09957219919138,
+  "src": "Default-Particle",
+  "dst": "glow_ball_blue02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball_blue02.png",
+  "d": 0.049,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 16,
+  "dst_hue": 212,
+  "src_sat": 0.0,
+  "dst_sat": 0.16
+ },
+ {
+  "identity": 40.880089728533584,
+  "grey_max_x_tint": 39.84932741862244,
+  "_tint": [
+   270,
+   270,
+   270
+  ],
+  "grey_luma_x_tint": 39.81800255316169,
+  "gradient_map": 34.37206147801358,
+  "channel_perm": 40.880089728533584,
+  "_perm": "RGB",
+  "linear_3x3": 38.987093451792234,
+  "src": "Default-Particle",
+  "dst": "dust_star01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/dust_star01.png",
+  "d": 0.053,
+  "corr": 0.933,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 16,
+  "dst_hue": 240,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 53.67195068167354,
+  "grey_max_x_tint": 37.88422123573779,
+  "_tint": [
+   291,
+   308,
+   337
+  ],
+  "grey_luma_x_tint": 37.90789498061979,
+  "colorize": 54.20788470818021,
+  "_colorize_hs": [
+   218,
+   0.4
+  ],
+  "gradient_map": 31.283686926785517,
+  "channel_perm": 53.670780436708895,
+  "_perm": "GRB",
+  "linear_3x3": 34.40304936507368,
+  "src": "Default-Particle",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.057,
+  "corr": 0.925,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 16,
+  "dst_hue": 218,
+  "src_sat": 0.0,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 91.95211507730778,
+  "grey_max_x_tint": 73.25209269799659,
+  "_tint": [
+   206,
+   344,
+   383
+  ],
+  "grey_luma_x_tint": 73.3375726107706,
+  "colorize": 64.87811942408938,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 11.792012838560595,
+  "channel_perm": 91.95151391741328,
+  "_perm": "GRB",
+  "linear_3x3": 14.774656094628858,
+  "src": "Default-Particle",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.06,
+  "corr": 0.972,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 16,
+  "dst_hue": 194,
+  "src_sat": 0.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 144.6883516582542,
+  "hue_rotate": 14.04237077182313,
+  "_dh_deg": 199,
+  "grey_max_x_tint": 66.03133058146602,
+  "_tint": [
+   109,
+   168,
+   255
+  ],
+  "grey_luma_x_tint": 60.57614344999611,
+  "colorize": 19.08167896631099,
+  "_colorize_hs": [
+   215,
+   0.96
+  ],
+  "gradient_map": 21.610782589383213,
+  "channel_perm": 32.81879026713618,
+  "_perm": "BGR",
+  "linear_3x3": 13.288849077945251,
+  "src": "Dust01_red_01",
+  "dst": "Dust01_Blue_01-CAB-176274ec83bf79c95fa843d7f7009cce-15843594116759637735.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/아이린/Dust01_Blue_01-CAB-176274ec83bf79c95fa843d7f7009cce-15843594116759637735.png",
+  "d": 0.0,
+  "corr": 0.999,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 17,
+  "dst_hue": 216,
+  "src_sat": 0.95,
+  "dst_sat": 0.95
+ },
+ {
+  "identity": 49.24683177269319,
+  "hue_rotate": 21.263101235191634,
+  "_dh_deg": 314,
+  "grey_max_x_tint": 32.495834837525166,
+  "_tint": [
+   219,
+   72,
+   87
+  ],
+  "grey_luma_x_tint": 29.657836499923537,
+  "colorize": 18.321959649468273,
+  "_colorize_hs": [
+   356,
+   0.77
+  ],
+  "gradient_map": 14.33614317519016,
+  "channel_perm": 45.23672604230482,
+  "_perm": "RBG",
+  "linear_3x3": 9.672090175654263,
+  "src": "Flare_Line_03",
+  "dst": "Flare_Line_01-CAB-f93dc2d96414a138456e57e8db672fac-1221742735741594820.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/데비/Flare_Line_01-CAB-f93dc2d96414a138456e57e8db672fac-1221742735741594820.png",
+  "d": 0.043,
+  "corr": 0.986,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 42,
+  "dst_hue": 355,
+  "src_sat": 0.79,
+  "dst_sat": 0.58
+ },
+ {
+  "identity": 47.66994650846802,
+  "grey_max_x_tint": 27.823815536082023,
+  "_tint": [
+   361,
+   145,
+   171
+  ],
+  "grey_luma_x_tint": 27.787749219747393,
+  "colorize": 18.09399521463869,
+  "_colorize_hs": [
+   355,
+   0.76
+  ],
+  "gradient_map": 10.499777770316166,
+  "channel_perm": 47.667397173416205,
+  "_perm": "GRB",
+  "linear_3x3": 19.168253802808596,
+  "src": "Flare_Line_white",
+  "dst": "Flare_Line_01-CAB-f93dc2d96414a138456e57e8db672fac-1221742735741594820.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/데비/Flare_Line_01-CAB-f93dc2d96414a138456e57e8db672fac-1221742735741594820.png",
+  "d": 0.029,
+  "corr": 0.983,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 120,
+  "dst_hue": 355,
+  "src_sat": 0.0,
+  "dst_sat": 0.58
+ },
+ {
+  "identity": 105.03061914954687,
+  "grey_max_x_tint": 53.833196780640996,
+  "_tint": [
+   210,
+   169,
+   87
+  ],
+  "grey_luma_x_tint": 53.86127809487283,
+  "colorize": 104.34995331501919,
+  "_colorize_hs": [
+   40,
+   0.79
+  ],
+  "gradient_map": 40.300531008635375,
+  "channel_perm": 105.03002227463607,
+  "_perm": "RBG",
+  "linear_3x3": 51.4272843419284,
+  "src": "Real_Smoke_VFX",
+  "dst": "ch2_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/ch2_spark_01.png",
+  "d": 0.058,
+  "corr": 0.948,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 300,
+  "dst_hue": 40,
+  "src_sat": 0.0,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 112.23134965461158,
+  "grey_max_x_tint": 51.436708301998834,
+  "_tint": [
+   121,
+   163,
+   185
+  ],
+  "grey_luma_x_tint": 50.76583750872581,
+  "colorize": 112.22406392438931,
+  "_colorize_hs": [
+   201,
+   0.48
+  ],
+  "gradient_map": 34.35746709306475,
+  "channel_perm": 112.18603216044818,
+  "_perm": "BGR",
+  "linear_3x3": 48.49270222814823,
+  "src": "WallofFire001",
+  "dst": "Mystery_Sign_03-CAB-7cd8268099ee6b792563b1b2e05a24bf-8727907982462643490.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/안나/Mystery_Sign_03-CAB-7cd8268099ee6b792563b1b2e05a24bf-8727907982462643490.png",
+  "d": 0.059,
+  "corr": 0.978,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 33,
+  "dst_hue": 201,
+  "src_sat": 0.07,
+  "dst_sat": 0.3
+ },
+ {
+  "identity": 74.93645838345152,
+  "hue_rotate": 33.45946360997429,
+  "_dh_deg": 87,
+  "grey_max_x_tint": 36.645777926977956,
+  "_tint": [
+   246,
+   181,
+   106
+  ],
+  "grey_luma_x_tint": 27.98564122094285,
+  "colorize": 34.58302275286361,
+  "_colorize_hs": [
+   32,
+   0.95
+  ],
+  "gradient_map": 7.739103850056113,
+  "channel_perm": 45.541251344181646,
+  "_perm": "RBG",
+  "linear_3x3": 6.775445551767931,
+  "src": "aw_explosion_05",
+  "dst": "aw_explosion_04-CAB-36f7016d86a325f76f7c8903bff4f5c2-2042053640354833158.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라시스/aw_explosion_04-CAB-36f7016d86a325f76f7c8903bff4f5c2-2042053640354833158.png",
+  "d": 0.019,
+  "corr": 0.995,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 306,
+  "dst_hue": 32,
+  "src_sat": 0.32,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 96.10959070382563,
+  "hue_rotate": 16.10549489171096,
+  "_dh_deg": 143,
+  "grey_max_x_tint": 29.91367425061481,
+  "_tint": [
+   253,
+   122,
+   134
+  ],
+  "grey_luma_x_tint": 31.320945949761626,
+  "colorize": 24.311642754474374,
+  "_colorize_hs": [
+   356,
+   0.77
+  ],
+  "gradient_map": 14.904012468173665,
+  "channel_perm": 29.416736210148002,
+  "_perm": "BRG",
+  "linear_3x3": 13.916556976121099,
+  "src": "back fire01",
+  "dst": "back fire02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/back fire02.png",
+  "d": 0.004,
+  "corr": 0.995,
+  "alpha_same": true,
+  "size": [
+   128,
+   32
+  ],
+  "dst_size": [
+   128,
+   32
+  ],
+  "src_hue": 213,
+  "dst_hue": 356,
+  "src_sat": 0.42,
+  "dst_sat": 0.41
+ },
+ {
+  "identity": 96.10959070382563,
+  "hue_rotate": 16.74356137707271,
+  "_dh_deg": 217,
+  "grey_max_x_tint": 31.436927918603168,
+  "_tint": [
+   120,
+   186,
+   256
+  ],
+  "grey_luma_x_tint": 26.765149111750386,
+  "colorize": 24.140266447753355,
+  "_colorize_hs": [
+   214,
+   0.83
+  ],
+  "gradient_map": 14.669370414495097,
+  "channel_perm": 29.416736210148002,
+  "_perm": "GBR",
+  "linear_3x3": 15.203615228110133,
+  "src": "back fire02",
+  "dst": "back fire01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/back fire01.png",
+  "d": 0.004,
+  "corr": 0.995,
+  "alpha_same": true,
+  "size": [
+   128,
+   32
+  ],
+  "dst_size": [
+   128,
+   32
+  ],
+  "src_hue": 356,
+  "dst_hue": 213,
+  "src_sat": 0.41,
+  "dst_sat": 0.42
+ },
+ {
+  "identity": 128.1568458972762,
+  "grey_max_x_tint": 54.777088059973394,
+  "_tint": [
+   252,
+   218,
+   58
+  ],
+  "grey_luma_x_tint": 54.777088059973394,
+  "colorize": 128.1568458972762,
+  "_colorize_hs": [
+   50,
+   0.98
+  ],
+  "gradient_map": 54.777088059973394,
+  "channel_perm": 128.1568458972762,
+  "_perm": "RGB",
+  "linear_3x3": 54.777088059973394,
+  "src": "basic_circle_001",
+  "dst": "halloween_maineffect.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_mainmenu/halloween_maineffect.png",
+  "d": 0.035,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 50,
+  "src_sat": 0.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 169.72777417335783,
+  "grey_max_x_tint": 77.68128397253686,
+  "_tint": [
+   149,
+   119,
+   59
+  ],
+  "grey_luma_x_tint": 77.68128397253686,
+  "colorize": 169.72777417335783,
+  "_colorize_hs": [
+   40,
+   0.8
+  ],
+  "gradient_map": 77.68128397253686,
+  "channel_perm": 169.72777417335783,
+  "_perm": "RGB",
+  "linear_3x3": 77.68128397253686,
+  "src": "basic_circle_001",
+  "dst": "ch2_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/ch2_spark_01.png",
+  "d": 0.044,
+  "corr": 0.987,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 40,
+  "src_sat": 0.0,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 55.17261029684139,
+  "grey_max_x_tint": 12.42183893316812,
+  "_tint": [
+   161,
+   161,
+   161
+  ],
+  "grey_luma_x_tint": 14.092907111261923,
+  "gradient_map": 7.54235716003953,
+  "channel_perm": 55.17261029684139,
+  "_perm": "RGB",
+  "linear_3x3": 9.326117271579308,
+  "src": "ch2_spark_01",
+  "dst": "glow_ball2_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball2_grey.png",
+  "d": 0.04,
+  "corr": 0.984,
+  "alpha_same": true,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 40,
+  "dst_hue": 0,
+  "src_sat": 0.43,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 170.05594325856313,
+  "grey_max_x_tint": 126.00354436901783,
+  "_tint": [
+   329,
+   329,
+   329
+  ],
+  "grey_luma_x_tint": 138.21980868753292,
+  "gradient_map": 2.9832580539514084e-14,
+  "channel_perm": 170.0559432585631,
+  "_perm": "BRG",
+  "linear_3x3": 1.9209239734515124e-13,
+  "src": "ch2_spark_01",
+  "dst": "basic_circle_001.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_effect/pixie/texture/basic_circle_001.png",
+  "d": 0.044,
+  "corr": 0.986,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 40,
+  "dst_hue": 0,
+  "src_sat": 0.43,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 101.08239943653194,
+  "hue_rotate": 97.3754267893766,
+  "_dh_deg": 10,
+  "grey_max_x_tint": 96.60796664216329,
+  "_tint": [
+   324,
+   288,
+   116
+  ],
+  "grey_luma_x_tint": 103.30927268551932,
+  "colorize": 92.86011945335156,
+  "_colorize_hs": [
+   49,
+   0.99
+  ],
+  "gradient_map": 8.183406041772248,
+  "channel_perm": 101.08239943653194,
+  "_perm": "RGB",
+  "linear_3x3": 17.602540130569757,
+  "src": "ch2_spark_01",
+  "dst": "halloween_maineffect.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_mainmenu/halloween_maineffect.png",
+  "d": 0.047,
+  "corr": 0.971,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 40,
+  "dst_hue": 50,
+  "src_sat": 0.43,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 56.58109882331516,
+  "grey_max_x_tint": 21.58630615633786,
+  "_tint": [
+   216,
+   216,
+   216
+  ],
+  "grey_luma_x_tint": 29.095825097623965,
+  "gradient_map": 8.348123813769776,
+  "channel_perm": 56.58109882331516,
+  "_perm": "RGB",
+  "linear_3x3": 12.831302978110308,
+  "src": "ch2_spark_01",
+  "dst": "glow_ball3_grey-CAB-059fa0a84e873965020cd232b65dd9cb-1062819558091096993.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/노엘/glow_ball3_grey-CAB-059fa0a84e873965020cd232b65dd9cb-1062819558091096993.png",
+  "d": 0.054,
+  "corr": 0.971,
+  "alpha_same": true,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 40,
+  "dst_hue": 0,
+  "src_sat": 0.43,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 105.6432297725471,
+  "grey_max_x_tint": 55.70103676458737,
+  "_tint": [
+   285,
+   285,
+   285
+  ],
+  "grey_luma_x_tint": 70.57835151926213,
+  "gradient_map": 17.16079659100524,
+  "channel_perm": 105.64322977254709,
+  "_perm": "BGR",
+  "linear_3x3": 31.74469790584737,
+  "src": "ch2_spark_01",
+  "dst": "Real_Smoke_VFX.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/Real_Smoke_VFX.png",
+  "d": 0.058,
+  "corr": 0.952,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 40,
+  "dst_hue": 300,
+  "src_sat": 0.43,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 97.43005262866704,
+  "grey_max_x_tint": 72.43269180280136,
+  "_tint": [
+   127,
+   302,
+   144
+  ],
+  "grey_luma_x_tint": 72.43299734219566,
+  "colorize": 80.03647275322633,
+  "_colorize_hs": [
+   126,
+   0.9
+  ],
+  "gradient_map": 32.16022224185511,
+  "channel_perm": 97.43003198871261,
+  "_perm": "RBG",
+  "linear_3x3": 41.27713068425127,
+  "src": "dust_star01",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.045,
+  "corr": 0.929,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 240,
+  "dst_hue": 127,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 93.75131427370128,
+  "grey_max_x_tint": 78.97422688977397,
+  "_tint": [
+   127,
+   251,
+   302
+  ],
+  "grey_luma_x_tint": 78.97456814323013,
+  "colorize": 75.60538866254268,
+  "_colorize_hs": [
+   198,
+   0.9
+  ],
+  "gradient_map": 28.35494558230917,
+  "channel_perm": 93.75131427370128,
+  "_perm": "RGB",
+  "linear_3x3": 36.498368730954226,
+  "src": "dust_star01",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.045,
+  "corr": 0.928,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 240,
+  "dst_hue": 199,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 86.35582261108983,
+  "grey_max_x_tint": 80.61507716078307,
+  "_tint": [
+   199,
+   233,
+   313
+  ],
+  "grey_luma_x_tint": 80.61541490836352,
+  "colorize": 78.48692819084593,
+  "_colorize_hs": [
+   221,
+   0.81
+  ],
+  "gradient_map": 24.258542747123588,
+  "channel_perm": 86.35582261108983,
+  "_perm": "RGB",
+  "linear_3x3": 30.470840050735706,
+  "src": "dust_star01",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.046,
+  "corr": 0.924,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 240,
+  "dst_hue": 221,
+  "src_sat": 0.0,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 98.255657746139,
+  "grey_max_x_tint": 33.260122984753444,
+  "_tint": [
+   182,
+   120,
+   56
+  ],
+  "grey_luma_x_tint": 33.26013004866866,
+  "colorize": 95.79389548723718,
+  "_colorize_hs": [
+   26,
+   0.65
+  ],
+  "gradient_map": 27.99107698903559,
+  "channel_perm": 98.25565563675146,
+  "_perm": "BRG",
+  "linear_3x3": 32.45242258302786,
+  "src": "dust_star01",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.049,
+  "corr": 0.919,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 240,
+  "dst_hue": 28,
+  "src_sat": 0.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 73.04459772436084,
+  "grey_max_x_tint": 31.6188317969965,
+  "_tint": [
+   156,
+   156,
+   156
+  ],
+  "grey_luma_x_tint": 31.61883079772282,
+  "gradient_map": 24.38434305567124,
+  "channel_perm": 73.04459772436084,
+  "_perm": "RGB",
+  "linear_3x3": 31.01197033228701,
+  "src": "dust_star01",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.049,
+  "corr": 0.921,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 240,
+  "dst_hue": 0,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 106.36508533177704,
+  "grey_max_x_tint": 30.913997375225872,
+  "_tint": [
+   133,
+   13,
+   211
+  ],
+  "grey_luma_x_tint": 30.913996588302034,
+  "colorize": 103.06143083698754,
+  "_colorize_hs": [
+   275,
+   0.95
+  ],
+  "gradient_map": 23.098497726204144,
+  "channel_perm": 106.36508533177704,
+  "_perm": "RGB",
+  "linear_3x3": 29.259088737370597,
+  "src": "dust_star01",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.052,
+  "corr": 0.916,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 240,
+  "dst_hue": 276,
+  "src_sat": 0.0,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 50.18637475562291,
+  "grey_max_x_tint": 42.400387496339334,
+  "_tint": [
+   215,
+   215,
+   215
+  ],
+  "grey_luma_x_tint": 42.40040741893462,
+  "gradient_map": 25.85988029321826,
+  "channel_perm": 50.18637475562291,
+  "_perm": "RGB",
+  "linear_3x3": 34.11462000175369,
+  "src": "dust_star01",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.053,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 240,
+  "dst_hue": 16,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 110.50180699205886,
+  "grey_max_x_tint": 103.63129551395639,
+  "_tint": [
+   188,
+   297,
+   328
+  ],
+  "grey_luma_x_tint": 103.6318059372572,
+  "colorize": 93.70522148928072,
+  "_colorize_hs": [
+   194,
+   0.89
+  ],
+  "gradient_map": 17.7534624622732,
+  "channel_perm": 110.50180699205886,
+  "_perm": "RGB",
+  "linear_3x3": 20.823418220756842,
+  "src": "dust_star01",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.053,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 240,
+  "dst_hue": 194,
+  "src_sat": 0.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 61.842722512859055,
+  "grey_max_x_tint": 59.65622455255113,
+  "_tint": [
+   259,
+   272,
+   295
+  ],
+  "grey_luma_x_tint": 59.65622311330862,
+  "colorize": 61.735292608955675,
+  "_colorize_hs": [
+   218,
+   0.4
+  ],
+  "gradient_map": 32.30253241366226,
+  "channel_perm": 61.842722512859055,
+  "_perm": "RGB",
+  "linear_3x3": 46.79703982795706,
+  "src": "dust_star01",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.057,
+  "corr": 0.914,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 240,
+  "dst_hue": 218,
+  "src_sat": 0.0,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 108.25929792405293,
+  "hue_rotate": 27.4661046506676,
+  "_dh_deg": 150,
+  "grey_max_x_tint": 37.03014904928141,
+  "_tint": [
+   258,
+   132,
+   147
+  ],
+  "grey_luma_x_tint": 32.68486806026725,
+  "colorize": 23.369459217795477,
+  "_colorize_hs": [
+   352,
+   0.96
+  ],
+  "gradient_map": 20.24189104119475,
+  "channel_perm": 42.2953473001983,
+  "_perm": "BRG",
+  "linear_3x3": 21.362195872787634,
+  "src": "eff_star_002",
+  "dst": "max_particle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/max_particle_02.png",
+  "d": 0.028,
+  "corr": 0.978,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 203,
+  "dst_hue": 352,
+  "src_sat": 0.86,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 105.34926346251729,
+  "hue_rotate": 24.32416936840122,
+  "_dh_deg": 189,
+  "grey_max_x_tint": 30.953958478340926,
+  "_tint": [
+   259,
+   199,
+   131
+  ],
+  "grey_luma_x_tint": 32.32255973120032,
+  "colorize": 21.950578187977047,
+  "_colorize_hs": [
+   31,
+   0.98
+  ],
+  "gradient_map": 18.961036633721456,
+  "channel_perm": 25.185862677783643,
+  "_perm": "BGR",
+  "linear_3x3": 19.62901759383213,
+  "src": "eff_star_002",
+  "dst": "max_particle_03-CAB-b69e37a1cde6d4db96842ab5123b6e3b-13302578287227935450.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/레아스/max_particle_03-CAB-b69e37a1cde6d4db96842ab5123b6e3b-13302578287227935450.png",
+  "d": 0.028,
+  "corr": 0.978,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 203,
+  "dst_hue": 31,
+  "src_sat": 0.86,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 65.45665796252439,
+  "hue_rotate": 57.59118657045505,
+  "_dh_deg": 130,
+  "grey_max_x_tint": 49.43596846495342,
+  "_tint": [
+   318,
+   220,
+   188
+  ],
+  "grey_luma_x_tint": 50.330442137321334,
+  "colorize": 43.30928601568404,
+  "_colorize_hs": [
+   15,
+   0.98
+  ],
+  "gradient_map": 31.522023061823948,
+  "channel_perm": 57.59638524469344,
+  "_perm": "BRG",
+  "linear_3x3": 42.40693402419624,
+  "src": "flare00_00",
+  "dst": "star_red2.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/star_red2.png",
+  "d": 0.015,
+  "corr": 0.947,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 241,
+  "dst_hue": 15,
+  "src_sat": 0.06,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 35.83005653981981,
+  "grey_max_x_tint": 32.99800619333106,
+  "_tint": [
+   242,
+   242,
+   242
+  ],
+  "grey_luma_x_tint": 34.901655821941745,
+  "gradient_map": 25.51203333165618,
+  "channel_perm": 35.83005653981981,
+  "_perm": "RGB",
+  "linear_3x3": 28.41028813229626,
+  "src": "flare00_00",
+  "dst": "star_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/star_grey.png",
+  "d": 0.015,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 241,
+  "dst_hue": 0,
+  "src_sat": 0.06,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 79.23466018128929,
+  "hue_rotate": 70.98236334062867,
+  "_dh_deg": 152,
+  "grey_max_x_tint": 56.008234193903554,
+  "_tint": [
+   282,
+   200,
+   123
+  ],
+  "grey_luma_x_tint": 57.02961034385946,
+  "colorize": 54.64604187726978,
+  "_colorize_hs": [
+   20,
+   0.97
+  ],
+  "gradient_map": 34.00304020831883,
+  "channel_perm": 70.24342364066356,
+  "_perm": "BRG",
+  "linear_3x3": 46.32985854575809,
+  "src": "flare00_00",
+  "dst": "dust_star04.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/dust_star04.png",
+  "d": 0.016,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 241,
+  "dst_hue": 26,
+  "src_sat": 0.06,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 65.43654163272545,
+  "hue_rotate": 65.94604855326638,
+  "_dh_deg": 332,
+  "grey_max_x_tint": 50.896430269228055,
+  "_tint": [
+   123,
+   204,
+   282
+  ],
+  "grey_luma_x_tint": 51.32999076700633,
+  "colorize": 59.13991014898411,
+  "_colorize_hs": [
+   200,
+   0.97
+  ],
+  "gradient_map": 32.49315246689561,
+  "channel_perm": 65.3008222033812,
+  "_perm": "GRB",
+  "linear_3x3": 45.51594091820856,
+  "src": "flare00_00",
+  "dst": "dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/아이린/dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "d": 0.016,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 241,
+  "dst_hue": 207,
+  "src_sat": 0.06,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 65.93265682707707,
+  "grey_max_x_tint": 14.963231258462704,
+  "_tint": [
+   216,
+   25,
+   338
+  ],
+  "grey_luma_x_tint": 14.963231258462704,
+  "colorize": 39.011115532754395,
+  "_colorize_hs": [
+   276,
+   0.97
+  ],
+  "gradient_map": 5.997012356609935,
+  "channel_perm": 65.93265682707707,
+  "_perm": "RGB",
+  "linear_3x3": 13.91268129416721,
+  "src": "glow_ball1_grey",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.018,
+  "corr": 0.995,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 276,
+  "src_sat": 0.0,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 78.83214900268429,
+  "grey_max_x_tint": 56.68192611278702,
+  "_tint": [
+   199,
+   458,
+   225
+  ],
+  "grey_luma_x_tint": 56.681926112787025,
+  "colorize": 63.944338771743425,
+  "_colorize_hs": [
+   126,
+   0.88
+  ],
+  "gradient_map": 18.664346776387056,
+  "channel_perm": 78.83214900268429,
+  "_perm": "RGB",
+  "linear_3x3": 22.88417222097214,
+  "src": "glow_ball1_grey",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.023,
+  "corr": 0.989,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 127,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 95.27162279516516,
+  "grey_max_x_tint": 70.30703164517931,
+  "_tint": [
+   320,
+   366,
+   477
+  ],
+  "grey_luma_x_tint": 70.30703164517931,
+  "colorize": 96.91596563007327,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 10.360545662320007,
+  "channel_perm": 95.27162279516516,
+  "_perm": "RGB",
+  "linear_3x3": 12.750095191274943,
+  "src": "glow_ball1_grey",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.023,
+  "corr": 0.993,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 221,
+  "src_sat": 0.0,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 46.67398429292182,
+  "grey_max_x_tint": 23.277473539892945,
+  "_tint": [
+   296,
+   204,
+   102
+  ],
+  "grey_luma_x_tint": 23.277473539892945,
+  "colorize": 31.205724411015982,
+  "_colorize_hs": [
+   25,
+   0.65
+  ],
+  "gradient_map": 4.150000352146542,
+  "channel_perm": 46.67398429292182,
+  "_perm": "RGB",
+  "linear_3x3": 22.30153033473883,
+  "src": "glow_ball1_grey",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.024,
+  "corr": 0.987,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 28,
+  "src_sat": 0.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 89.57716557912825,
+  "grey_max_x_tint": 63.05960542076175,
+  "_tint": [
+   200,
+   384,
+   459
+  ],
+  "grey_luma_x_tint": 63.05960542076175,
+  "colorize": 65.66148236621969,
+  "_colorize_hs": [
+   198,
+   0.88
+  ],
+  "gradient_map": 15.971589525151801,
+  "channel_perm": 89.57716557912825,
+  "_perm": "RGB",
+  "linear_3x3": 20.169265728381966,
+  "src": "glow_ball1_grey",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.025,
+  "corr": 0.989,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 199,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 63.61780659546268,
+  "grey_max_x_tint": 30.70499079447359,
+  "_tint": [
+   422,
+   302,
+   144
+  ],
+  "grey_luma_x_tint": 30.704990794473595,
+  "colorize": 24.442098535773706,
+  "_colorize_hs": [
+   29,
+   0.79
+  ],
+  "gradient_map": 6.5225138748408,
+  "channel_perm": 63.61780659546268,
+  "_perm": "RGB",
+  "linear_3x3": 26.13508906610151,
+  "src": "glow_ball1_grey",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.029,
+  "corr": 0.972,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 32,
+  "src_sat": 0.0,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 124.85125082583642,
+  "grey_max_x_tint": 98.60632387115162,
+  "_tint": [
+   494,
+   431,
+   266
+  ],
+  "grey_luma_x_tint": 98.60632387115162,
+  "colorize": 106.97510792638664,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 32.055618746265026,
+  "channel_perm": 124.85125082583642,
+  "_perm": "RGB",
+  "linear_3x3": 37.82579125697521,
+  "src": "glow_ball1_grey",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.034,
+  "corr": 0.957,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 44,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 100.7245596059267,
+  "grey_max_x_tint": 75.56592838978874,
+  "_tint": [
+   241,
+   342,
+   490
+  ],
+  "grey_luma_x_tint": 75.56592838978874,
+  "colorize": 90.39050861230295,
+  "_colorize_hs": [
+   215,
+   0.97
+  ],
+  "gradient_map": 23.466171989590993,
+  "channel_perm": 100.7245596059267,
+  "_perm": "RGB",
+  "linear_3x3": 26.213422998499937,
+  "src": "glow_ball1_grey",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.04,
+  "corr": 0.957,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 217,
+  "src_sat": 0.0,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 112.03255066327088,
+  "grey_max_x_tint": 86.14447900923965,
+  "_tint": [
+   298,
+   413,
+   478
+  ],
+  "grey_luma_x_tint": 86.14447900923965,
+  "colorize": 103.23060302837759,
+  "_colorize_hs": [
+   202,
+   0.85
+  ],
+  "gradient_map": 22.055100460283334,
+  "channel_perm": 112.03255066327088,
+  "_perm": "RGB",
+  "linear_3x3": 23.78247347770378,
+  "src": "glow_ball1_grey",
+  "dst": "eff_star_002.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/eff_star_002.png",
+  "d": 0.043,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 203,
+  "src_sat": 0.0,
+  "dst_sat": 0.86
+ },
+ {
+  "identity": 121.77431454358295,
+  "grey_max_x_tint": 95.16635907481786,
+  "_tint": [
+   286,
+   451,
+   496
+  ],
+  "grey_luma_x_tint": 95.16635907481786,
+  "colorize": 106.8036081707722,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 10.151674361850091,
+  "channel_perm": 121.77431454358295,
+  "_perm": "RGB",
+  "linear_3x3": 13.64790603321097,
+  "src": "glow_ball1_grey",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.043,
+  "corr": 0.991,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 194,
+  "src_sat": 0.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 63.79243435418388,
+  "grey_max_x_tint": 40.453380783878146,
+  "_tint": [
+   370,
+   370,
+   370
+  ],
+  "grey_luma_x_tint": 40.45338078387815,
+  "gradient_map": 32.27895809666653,
+  "channel_perm": 63.79243435418388,
+  "_perm": "RGB",
+  "linear_3x3": 38.777740318317775,
+  "src": "glow_ball1_grey",
+  "dst": "dust_star01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/dust_star01.png",
+  "d": 0.049,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 240,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 105.42739606149065,
+  "grey_max_x_tint": 51.79096215422928,
+  "_tint": [
+   442,
+   451,
+   461
+  ],
+  "grey_luma_x_tint": 51.79096215422928,
+  "colorize": 110.94343465297739,
+  "_colorize_hs": [
+   214,
+   0.45
+  ],
+  "gradient_map": 17.963455872710647,
+  "channel_perm": 105.42739606149065,
+  "_perm": "RGB",
+  "linear_3x3": 47.15717159282882,
+  "src": "glow_ball1_grey",
+  "dst": "glow_ball_blue02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball_blue02.png",
+  "d": 0.05,
+  "corr": 0.924,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 212,
+  "src_sat": 0.0,
+  "dst_sat": 0.16
+ },
+ {
+  "identity": 91.76317285418017,
+  "grey_max_x_tint": 49.67243106780482,
+  "_tint": [
+   398,
+   419,
+   454
+  ],
+  "grey_luma_x_tint": 49.67243106780482,
+  "colorize": 95.03529414821229,
+  "_colorize_hs": [
+   218,
+   0.4
+  ],
+  "gradient_map": 29.67556917094356,
+  "channel_perm": 91.76317285418017,
+  "_perm": "RGB",
+  "linear_3x3": 35.10673850947962,
+  "src": "glow_ball1_grey",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.05,
+  "corr": 0.939,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 218,
+  "src_sat": 0.0,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 120.17879008057729,
+  "grey_max_x_tint": 100.43959965303674,
+  "_tint": [
+   134,
+   308,
+   500
+  ],
+  "grey_luma_x_tint": 100.43959965303674,
+  "colorize": 95.72758838236578,
+  "_colorize_hs": [
+   211,
+   1.0
+  ],
+  "gradient_map": 7.42713097315886,
+  "channel_perm": 120.17879008057729,
+  "_perm": "RGB",
+  "linear_3x3": 30.46705266818975,
+  "src": "glow_ball1_grey",
+  "dst": "raid_particle_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_01.png",
+  "d": 0.055,
+  "corr": 0.916,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 211,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 114.61077643464826,
+  "grey_max_x_tint": 94.92328733058137,
+  "_tint": [
+   494,
+   222,
+   131
+  ],
+  "grey_luma_x_tint": 94.92328733058137,
+  "colorize": 88.91044419007255,
+  "_colorize_hs": [
+   15,
+   0.99
+  ],
+  "gradient_map": 7.067486828530275,
+  "channel_perm": 114.61077643464826,
+  "_perm": "RGB",
+  "linear_3x3": 33.349257860177794,
+  "src": "glow_ball1_grey",
+  "dst": "raid_particle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_02.png",
+  "d": 0.056,
+  "corr": 0.913,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 15,
+  "src_sat": 0.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 125.46006268730933,
+  "grey_max_x_tint": 95.06800055894792,
+  "_tint": [
+   501,
+   452,
+   211
+  ],
+  "grey_luma_x_tint": 95.06800055894792,
+  "colorize": 94.27450389942118,
+  "_colorize_hs": [
+   50,
+   0.98
+  ],
+  "gradient_map": 7.219124123225928,
+  "channel_perm": 125.46006268730933,
+  "_perm": "RGB",
+  "linear_3x3": 31.759077425156775,
+  "src": "glow_ball2_grey",
+  "dst": "halloween_maineffect.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_mainmenu/halloween_maineffect.png",
+  "d": 0.032,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 50,
+  "src_sat": 0.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 53.79289988557019,
+  "grey_max_x_tint": 30.55003770366337,
+  "_tint": [
+   395,
+   327,
+   186
+  ],
+  "grey_luma_x_tint": 30.55003770366337,
+  "colorize": 32.82460252643828,
+  "_colorize_hs": [
+   40,
+   0.79
+  ],
+  "gradient_map": 15.252571793323563,
+  "channel_perm": 53.79289988557019,
+  "_perm": "RGB",
+  "linear_3x3": 25.154083380671267,
+  "src": "glow_ball2_grey",
+  "dst": "ch2_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/ch2_spark_01.png",
+  "d": 0.04,
+  "corr": 0.985,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 40,
+  "src_sat": 0.0,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 64.26676518293574,
+  "grey_max_x_tint": 37.3136653094959,
+  "_tint": [
+   83,
+   228,
+   383
+  ],
+  "grey_luma_x_tint": 37.3136653094959,
+  "colorize": 35.95846538675418,
+  "_colorize_hs": [
+   218,
+   0.9
+  ],
+  "gradient_map": 27.253131985142005,
+  "channel_perm": 64.26676518293574,
+  "_perm": "RGB",
+  "linear_3x3": 35.38045031204835,
+  "src": "glow_ball2_grey",
+  "dst": "Flare_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/Flare_spark_01.png",
+  "d": 0.053,
+  "corr": 0.939,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 214,
+  "src_sat": 0.0,
+  "dst_sat": 0.71
+ },
+ {
+  "identity": 93.02383511808466,
+  "grey_max_x_tint": 51.55250571033564,
+  "_tint": [
+   437,
+   437,
+   437
+  ],
+  "grey_luma_x_tint": 51.55250571033564,
+  "gradient_map": 20.894103346319625,
+  "channel_perm": 93.02383511808466,
+  "_perm": "RGB",
+  "linear_3x3": 29.069847774239033,
+  "src": "glow_ball2_grey",
+  "dst": "smoke04-CAB-a113b139195d7616caf48e65b9c954b4-16001270006763666866.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/메이디/smoke04-CAB-a113b139195d7616caf48e65b9c954b4-16001270006763666866.png",
+  "d": 0.054,
+  "corr": 0.95,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 120,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 107.5239362682132,
+  "grey_max_x_tint": 75.49875534112847,
+  "_tint": [
+   246,
+   431,
+   484
+  ],
+  "grey_luma_x_tint": 75.49875534112847,
+  "colorize": 84.13068417665588,
+  "_colorize_hs": [
+   194,
+   0.88
+  ],
+  "gradient_map": 9.693906340851964,
+  "channel_perm": 107.5239362682132,
+  "_perm": "RGB",
+  "linear_3x3": 15.017494521791159,
+  "src": "glow_ball2_grey",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.057,
+  "corr": 0.972,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 194,
+  "src_sat": 0.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 108.1002156589337,
+  "hue_rotate": 81.93213360508241,
+  "_dh_deg": 131,
+  "grey_max_x_tint": 56.119861537184484,
+  "_tint": [
+   261,
+   188,
+   186
+  ],
+  "grey_luma_x_tint": 45.91058293162887,
+  "colorize": 78.8163882287547,
+  "_colorize_hs": [
+   360,
+   0.7
+  ],
+  "gradient_map": 16.487224960744957,
+  "channel_perm": 74.69143522887929,
+  "_perm": "BGR",
+  "linear_3x3": 28.11905629803698,
+  "src": "glow_ball3_blue",
+  "dst": "glow_hot_red.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_hot_red.png",
+  "d": 0.035,
+  "corr": 0.991,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 228,
+  "dst_hue": 1,
+  "src_sat": 0.63,
+  "dst_sat": 0.31
+ },
+ {
+  "identity": 94.38858556470453,
+  "hue_rotate": 19.791851689395813,
+  "_dh_deg": 250,
+  "grey_max_x_tint": 33.516621291947715,
+  "_tint": [
+   90,
+   234,
+   88
+  ],
+  "grey_luma_x_tint": 27.576243851176415,
+  "colorize": 18.89712221847701,
+  "_colorize_hs": [
+   119,
+   0.78
+  ],
+  "gradient_map": 4.7287754165273626,
+  "channel_perm": 20.239126013617625,
+  "_perm": "GBR",
+  "linear_3x3": 4.546567963931941,
+  "src": "glow_ball3_blue",
+  "dst": "glow_ball3_green-CAB-70a450d54ab8087cac90bc1133aa4405-10356153411361310665.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball3_green-CAB-70a450d54ab8087cac90bc1133aa4405-10356153411361310665.png",
+  "d": 0.047,
+  "corr": 0.995,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 228,
+  "dst_hue": 119,
+  "src_sat": 0.63,
+  "dst_sat": 0.49
+ },
+ {
+  "identity": 95.90683422226532,
+  "hue_rotate": 96.13379926119005,
+  "_dh_deg": 4,
+  "grey_max_x_tint": 61.51909732584668,
+  "_tint": [
+   124,
+   184,
+   277
+  ],
+  "grey_luma_x_tint": 73.70941488180208,
+  "colorize": 92.84370909978281,
+  "_colorize_hs": [
+   216,
+   0.97
+  ],
+  "gradient_map": 34.87864287704714,
+  "channel_perm": 95.90683422226532,
+  "_perm": "RGB",
+  "linear_3x3": 37.068814398022155,
+  "src": "glow_ball_blue02",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.039,
+  "corr": 0.933,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 212,
+  "dst_hue": 217,
+  "src_sat": 0.16,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 89.22437918317192,
+  "hue_rotate": 88.34542998937927,
+  "_dh_deg": 346,
+  "grey_max_x_tint": 50.47480409126564,
+  "_tint": [
+   98,
+   210,
+   258
+  ],
+  "grey_luma_x_tint": 61.595048611630496,
+  "colorize": 83.04785614219391,
+  "_colorize_hs": [
+   198,
+   0.87
+  ],
+  "gradient_map": 26.384125246718327,
+  "channel_perm": 89.22437918317192,
+  "_perm": "RGB",
+  "linear_3x3": 28.719209664266344,
+  "src": "glow_ball_blue02",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.044,
+  "corr": 0.931,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 212,
+  "dst_hue": 199,
+  "src_sat": 0.16,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 112.1552416509665,
+  "hue_rotate": 105.56628613551176,
+  "_dh_deg": 274,
+  "grey_max_x_tint": 49.7960110617175,
+  "_tint": [
+   96,
+   257,
+   114
+  ],
+  "grey_luma_x_tint": 57.57589063204989,
+  "colorize": 101.84362943257506,
+  "_colorize_hs": [
+   126,
+   0.87
+  ],
+  "gradient_map": 30.63330682246312,
+  "channel_perm": 106.46545546731642,
+  "_perm": "RBG",
+  "linear_3x3": 32.668958462436485,
+  "src": "glow_ball_blue02",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.044,
+  "corr": 0.929,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 212,
+  "dst_hue": 127,
+  "src_sat": 0.16,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 165.61592729974154,
+  "hue_rotate": 150.612782208179,
+  "_dh_deg": 152,
+  "grey_max_x_tint": 60.28655399755663,
+  "_tint": [
+   294,
+   69,
+   0
+  ],
+  "grey_luma_x_tint": 73.71109298849495,
+  "colorize": 143.73118053954667,
+  "_colorize_hs": [
+   12,
+   1.0
+  ],
+  "gradient_map": 15.138150970280469,
+  "channel_perm": 151.68066954306136,
+  "_perm": "BGR",
+  "linear_3x3": 18.94505053119141,
+  "src": "glow_ball_blue02",
+  "dst": "max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라헬/max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "d": 0.046,
+  "corr": 0.928,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 12,
+  "src_sat": 0.16,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 136.0915014302968,
+  "hue_rotate": 124.1927863233749,
+  "_dh_deg": 246,
+  "grey_max_x_tint": 65.12212179163562,
+  "_tint": [
+   158,
+   294,
+   34
+  ],
+  "grey_luma_x_tint": 78.75806680874221,
+  "colorize": 116.20831096461393,
+  "_colorize_hs": [
+   93,
+   1.0
+  ],
+  "gradient_map": 25.68628373829413,
+  "channel_perm": 124.17434580452438,
+  "_perm": "GBR",
+  "linear_3x3": 27.641152407354795,
+  "src": "glow_ball_blue02",
+  "dst": "max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "d": 0.047,
+  "corr": 0.926,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 94,
+  "src_sat": 0.16,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 68.9827735120223,
+  "grey_max_x_tint": 28.839808080357255,
+  "_tint": [
+   184,
+   184,
+   184
+  ],
+  "grey_luma_x_tint": 34.64494389766988,
+  "gradient_map": 24.99090830745625,
+  "channel_perm": 68.9827735120223,
+  "_perm": "RGB",
+  "linear_3x3": 27.166706337860386,
+  "src": "glow_ball_blue02",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.049,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 16,
+  "src_sat": 0.16,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 139.96178379609262,
+  "hue_rotate": 138.73927436573297,
+  "_dh_deg": 61,
+  "grey_max_x_tint": 25.438282169525365,
+  "_tint": [
+   112,
+   8,
+   180
+  ],
+  "grey_luma_x_tint": 27.415590251948792,
+  "colorize": 139.9851092819111,
+  "_colorize_hs": [
+   276,
+   0.97
+  ],
+  "gradient_map": 23.26047631757718,
+  "channel_perm": 138.72415789326035,
+  "_perm": "GRB",
+  "linear_3x3": 25.169913107819614,
+  "src": "glow_ball_blue02",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.049,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 276,
+  "src_sat": 0.16,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 105.42739606149065,
+  "grey_max_x_tint": 27.308936578467986,
+  "_tint": [
+   134,
+   134,
+   134
+  ],
+  "grey_luma_x_tint": 27.999786095795024,
+  "gradient_map": 24.923154099069922,
+  "channel_perm": 105.42739606149065,
+  "_perm": "RGB",
+  "linear_3x3": 26.72305114099911,
+  "src": "glow_ball_blue02",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.05,
+  "corr": 0.924,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 0,
+  "src_sat": 0.16,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 73.70967798502681,
+  "hue_rotate": 74.03805306085047,
+  "_dh_deg": 6,
+  "grey_max_x_tint": 54.99014959074626,
+  "_tint": [
+   167,
+   198,
+   271
+  ],
+  "grey_luma_x_tint": 67.12671328365587,
+  "colorize": 71.03937898329806,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 23.76092953569162,
+  "channel_perm": 73.70967798502681,
+  "_perm": "RGB",
+  "linear_3x3": 25.557340783617185,
+  "src": "glow_ball_blue02",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.051,
+  "corr": 0.926,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 212,
+  "dst_hue": 221,
+  "src_sat": 0.16,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 119.3897781300302,
+  "hue_rotate": 114.6755229346039,
+  "_dh_deg": 168,
+  "grey_max_x_tint": 40.72689925074847,
+  "_tint": [
+   236,
+   150,
+   64
+  ],
+  "grey_luma_x_tint": 41.58142022982715,
+  "colorize": 114.9676396956777,
+  "_colorize_hs": [
+   29,
+   0.81
+  ],
+  "gradient_map": 37.85868101209163,
+  "channel_perm": 115.13858319141592,
+  "_perm": "BGR",
+  "linear_3x3": 39.722898821441426,
+  "src": "glow_ball_blue02",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.053,
+  "corr": 0.936,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 32,
+  "src_sat": 0.16,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 92.19134904530613,
+  "hue_rotate": 88.97640663459595,
+  "_dh_deg": 339,
+  "grey_max_x_tint": 73.57668176688279,
+  "_tint": [
+   151,
+   254,
+   283
+  ],
+  "grey_luma_x_tint": 89.6358281570344,
+  "colorize": 81.00408608410899,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 18.697037564698157,
+  "channel_perm": 92.19134904530613,
+  "_perm": "RGB",
+  "linear_3x3": 20.26076190000602,
+  "src": "glow_ball_blue02",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.054,
+  "corr": 0.925,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 212,
+  "dst_hue": 194,
+  "src_sat": 0.16,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 95.90683422226532,
+  "hue_rotate": 96.13379926119005,
+  "_dh_deg": 4,
+  "grey_max_x_tint": 61.51909732584668,
+  "_tint": [
+   124,
+   184,
+   277
+  ],
+  "grey_luma_x_tint": 73.70941488180208,
+  "colorize": 92.84370909978281,
+  "_colorize_hs": [
+   216,
+   0.97
+  ],
+  "gradient_map": 34.87864287704714,
+  "channel_perm": 95.90683422226532,
+  "_perm": "RGB",
+  "linear_3x3": 37.068814398022155,
+  "src": "glow_ball_blue03",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.039,
+  "corr": 0.933,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 212,
+  "dst_hue": 217,
+  "src_sat": 0.16,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 89.22437918317192,
+  "hue_rotate": 88.34542998937927,
+  "_dh_deg": 346,
+  "grey_max_x_tint": 50.47480409126564,
+  "_tint": [
+   98,
+   210,
+   258
+  ],
+  "grey_luma_x_tint": 61.595048611630496,
+  "colorize": 83.04785614219391,
+  "_colorize_hs": [
+   198,
+   0.87
+  ],
+  "gradient_map": 26.384125246718327,
+  "channel_perm": 89.22437918317192,
+  "_perm": "RGB",
+  "linear_3x3": 28.719209664266344,
+  "src": "glow_ball_blue03",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.044,
+  "corr": 0.931,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 212,
+  "dst_hue": 199,
+  "src_sat": 0.16,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 112.1552416509665,
+  "hue_rotate": 105.56628613551176,
+  "_dh_deg": 274,
+  "grey_max_x_tint": 49.7960110617175,
+  "_tint": [
+   96,
+   257,
+   114
+  ],
+  "grey_luma_x_tint": 57.57589063204989,
+  "colorize": 101.84362943257506,
+  "_colorize_hs": [
+   126,
+   0.87
+  ],
+  "gradient_map": 30.63330682246312,
+  "channel_perm": 106.46545546731642,
+  "_perm": "RBG",
+  "linear_3x3": 32.668958462436485,
+  "src": "glow_ball_blue03",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.044,
+  "corr": 0.929,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 212,
+  "dst_hue": 127,
+  "src_sat": 0.16,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 165.61592729974154,
+  "hue_rotate": 150.612782208179,
+  "_dh_deg": 152,
+  "grey_max_x_tint": 60.28655399755663,
+  "_tint": [
+   294,
+   69,
+   0
+  ],
+  "grey_luma_x_tint": 73.71109298849495,
+  "colorize": 143.73118053954667,
+  "_colorize_hs": [
+   12,
+   1.0
+  ],
+  "gradient_map": 15.138150970280469,
+  "channel_perm": 151.68066954306136,
+  "_perm": "BGR",
+  "linear_3x3": 18.94505053119141,
+  "src": "glow_ball_blue03",
+  "dst": "max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라헬/max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "d": 0.046,
+  "corr": 0.928,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 12,
+  "src_sat": 0.16,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 136.0915014302968,
+  "hue_rotate": 124.1927863233749,
+  "_dh_deg": 246,
+  "grey_max_x_tint": 65.12212179163562,
+  "_tint": [
+   158,
+   294,
+   34
+  ],
+  "grey_luma_x_tint": 78.75806680874221,
+  "colorize": 116.20831096461393,
+  "_colorize_hs": [
+   93,
+   1.0
+  ],
+  "gradient_map": 25.68628373829413,
+  "channel_perm": 124.17434580452438,
+  "_perm": "GBR",
+  "linear_3x3": 27.641152407354795,
+  "src": "glow_ball_blue03",
+  "dst": "max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "d": 0.047,
+  "corr": 0.926,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 94,
+  "src_sat": 0.16,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 68.9827735120223,
+  "grey_max_x_tint": 28.839808080357255,
+  "_tint": [
+   184,
+   184,
+   184
+  ],
+  "grey_luma_x_tint": 34.64494389766988,
+  "gradient_map": 24.99090830745625,
+  "channel_perm": 68.9827735120223,
+  "_perm": "RGB",
+  "linear_3x3": 27.166706337860386,
+  "src": "glow_ball_blue03",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.049,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 16,
+  "src_sat": 0.16,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 139.96178379609262,
+  "hue_rotate": 138.73927436573297,
+  "_dh_deg": 61,
+  "grey_max_x_tint": 25.438282169525365,
+  "_tint": [
+   112,
+   8,
+   180
+  ],
+  "grey_luma_x_tint": 27.415590251948792,
+  "colorize": 139.9851092819111,
+  "_colorize_hs": [
+   276,
+   0.97
+  ],
+  "gradient_map": 23.26047631757718,
+  "channel_perm": 138.72415789326035,
+  "_perm": "GRB",
+  "linear_3x3": 25.169913107819614,
+  "src": "glow_ball_blue03",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.049,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 276,
+  "src_sat": 0.16,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 105.42739606149065,
+  "grey_max_x_tint": 27.308936578467986,
+  "_tint": [
+   134,
+   134,
+   134
+  ],
+  "grey_luma_x_tint": 27.999786095795024,
+  "gradient_map": 24.923154099069922,
+  "channel_perm": 105.42739606149065,
+  "_perm": "RGB",
+  "linear_3x3": 26.72305114099911,
+  "src": "glow_ball_blue03",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.05,
+  "corr": 0.924,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 0,
+  "src_sat": 0.16,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 73.70967798502681,
+  "hue_rotate": 74.03805306085047,
+  "_dh_deg": 6,
+  "grey_max_x_tint": 54.99014959074626,
+  "_tint": [
+   167,
+   198,
+   271
+  ],
+  "grey_luma_x_tint": 67.12671328365587,
+  "colorize": 71.03937898329806,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 23.76092953569162,
+  "channel_perm": 73.70967798502681,
+  "_perm": "RGB",
+  "linear_3x3": 25.557340783617185,
+  "src": "glow_ball_blue03",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.051,
+  "corr": 0.926,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 212,
+  "dst_hue": 221,
+  "src_sat": 0.16,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 119.3897781300302,
+  "hue_rotate": 114.6755229346039,
+  "_dh_deg": 168,
+  "grey_max_x_tint": 40.72689925074847,
+  "_tint": [
+   236,
+   150,
+   64
+  ],
+  "grey_luma_x_tint": 41.58142022982715,
+  "colorize": 114.9676396956777,
+  "_colorize_hs": [
+   29,
+   0.81
+  ],
+  "gradient_map": 37.85868101209163,
+  "channel_perm": 115.13858319141592,
+  "_perm": "BGR",
+  "linear_3x3": 39.722898821441426,
+  "src": "glow_ball_blue03",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.053,
+  "corr": 0.936,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 212,
+  "dst_hue": 32,
+  "src_sat": 0.16,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 92.19134904530613,
+  "hue_rotate": 88.97640663459595,
+  "_dh_deg": 339,
+  "grey_max_x_tint": 73.57668176688279,
+  "_tint": [
+   151,
+   254,
+   283
+  ],
+  "grey_luma_x_tint": 89.6358281570344,
+  "colorize": 81.00408608410899,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 18.697037564698157,
+  "channel_perm": 92.19134904530613,
+  "_perm": "RGB",
+  "linear_3x3": 20.26076190000602,
+  "src": "glow_ball_blue03",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.054,
+  "corr": 0.925,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 212,
+  "dst_hue": 194,
+  "src_sat": 0.16,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 108.17906549246625,
+  "hue_rotate": 75.6818059058452,
+  "_dh_deg": 229,
+  "grey_max_x_tint": 21.977929802647022,
+  "_tint": [
+   63,
+   100,
+   245
+  ],
+  "grey_luma_x_tint": 35.30696625200833,
+  "colorize": 71.95508276345193,
+  "_colorize_hs": [
+   228,
+   0.84
+  ],
+  "gradient_map": 10.507887534923475,
+  "channel_perm": 74.79552322202737,
+  "_perm": "BGR",
+  "linear_3x3": 11.326917010652869,
+  "src": "glow_hot_red",
+  "dst": "glow_ball3_blue.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball3_blue.png",
+  "d": 0.035,
+  "corr": 0.991,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 1,
+  "dst_hue": 228,
+  "src_sat": 0.31,
+  "dst_sat": 0.63
+ },
+ {
+  "identity": 100.62903113276892,
+  "hue_rotate": 72.93766089862041,
+  "_dh_deg": 117,
+  "grey_max_x_tint": 34.16227874039927,
+  "_tint": [
+   86,
+   225,
+   84
+  ],
+  "grey_luma_x_tint": 34.2392434008212,
+  "colorize": 69.3443509682425,
+  "_colorize_hs": [
+   119,
+   0.77
+  ],
+  "gradient_map": 15.992663928781742,
+  "channel_perm": 72.58384688839082,
+  "_perm": "BRG",
+  "linear_3x3": 16.267139509098556,
+  "src": "glow_hot_red",
+  "dst": "glow_ball3_green-CAB-70a450d54ab8087cac90bc1133aa4405-10356153411361310665.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball3_green-CAB-70a450d54ab8087cac90bc1133aa4405-10356153411361310665.png",
+  "d": 0.053,
+  "corr": 0.99,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 1,
+  "dst_hue": 119,
+  "src_sat": 0.31,
+  "dst_sat": 0.49
+ },
+ {
+  "identity": 71.17278092002752,
+  "grey_max_x_tint": 21.004557040221265,
+  "_tint": [
+   205,
+   205,
+   205
+  ],
+  "grey_luma_x_tint": 24.331517800432135,
+  "gradient_map": 4.813434161295505,
+  "channel_perm": 71.1545907285683,
+  "_perm": "BGR",
+  "linear_3x3": 6.500456185988466,
+  "src": "glow_point3_yellow",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.015,
+  "corr": 0.99,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 32,
+  "dst_hue": 16,
+  "src_sat": 0.64,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 63.61780659546268,
+  "grey_max_x_tint": 21.470311588699772,
+  "_tint": [
+   149,
+   149,
+   149
+  ],
+  "grey_luma_x_tint": 8.84226007981464,
+  "gradient_map": 4.2307069766838294,
+  "channel_perm": 63.61780659546268,
+  "_perm": "RGB",
+  "linear_3x3": 5.574557669574224,
+  "src": "glow_point3_yellow",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.029,
+  "corr": 0.972,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 32,
+  "dst_hue": 0,
+  "src_sat": 0.64,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 135.66382140307712,
+  "hue_rotate": 92.43645585563645,
+  "_dh_deg": 173,
+  "grey_max_x_tint": 71.37629557596013,
+  "_tint": [
+   175,
+   245,
+   286
+  ],
+  "grey_luma_x_tint": 84.52998923211366,
+  "colorize": 89.51649798939607,
+  "_colorize_hs": [
+   202,
+   0.84
+  ],
+  "gradient_map": 15.255529165594158,
+  "channel_perm": 97.65093764367342,
+  "_perm": "BGR",
+  "linear_3x3": 16.298333102347353,
+  "src": "glow_point3_yellow",
+  "dst": "eff_star_002.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/eff_star_002.png",
+  "d": 0.041,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 32,
+  "dst_hue": 203,
+  "src_sat": 0.64,
+  "dst_sat": 0.86
+ },
+ {
+  "identity": 107.48860873495818,
+  "hue_rotate": 100.32594435347904,
+  "_dh_deg": 18,
+  "grey_max_x_tint": 90.06683885681868,
+  "_tint": [
+   300,
+   259,
+   152
+  ],
+  "grey_luma_x_tint": 99.36625176698996,
+  "colorize": 96.91180195115538,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 34.354377166929496,
+  "channel_perm": 107.48860873495818,
+  "_perm": "RGB",
+  "linear_3x3": 35.1867433644708,
+  "src": "glow_point3_yellow",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.042,
+  "corr": 0.943,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 32,
+  "dst_hue": 44,
+  "src_sat": 0.64,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 137.62407462863868,
+  "hue_rotate": 78.04998749443641,
+  "_dh_deg": 187,
+  "grey_max_x_tint": 63.64835061612609,
+  "_tint": [
+   138,
+   200,
+   292
+  ],
+  "grey_luma_x_tint": 73.76508554706241,
+  "colorize": 76.77014210270738,
+  "_colorize_hs": [
+   215,
+   0.97
+  ],
+  "gradient_map": 19.695789970067075,
+  "channel_perm": 76.12069846015586,
+  "_perm": "BGR",
+  "linear_3x3": 20.311734600150828,
+  "src": "glow_point3_yellow",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.045,
+  "corr": 0.954,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 32,
+  "dst_hue": 217,
+  "src_sat": 0.64,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 109.73607623522133,
+  "hue_rotate": 52.72648825454356,
+  "_dh_deg": 248,
+  "grey_max_x_tint": 20.941675069941088,
+  "_tint": [
+   124,
+   11,
+   196
+  ],
+  "grey_luma_x_tint": 17.226329173488985,
+  "colorize": 54.59631508953418,
+  "_colorize_hs": [
+   276,
+   0.97
+  ],
+  "gradient_map": 7.007816082702412,
+  "channel_perm": 49.42088883139043,
+  "_perm": "GBR",
+  "linear_3x3": 8.979077549504893,
+  "src": "glow_point3_yellow",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.046,
+  "corr": 0.957,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 32,
+  "dst_hue": 276,
+  "src_sat": 0.64,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 102.49986538991635,
+  "hue_rotate": 56.90558315655486,
+  "_dh_deg": 98,
+  "grey_max_x_tint": 53.066595462432204,
+  "_tint": [
+   112,
+   276,
+   129
+  ],
+  "grey_luma_x_tint": 57.62066629613405,
+  "colorize": 55.202733471616334,
+  "_colorize_hs": [
+   126,
+   0.88
+  ],
+  "gradient_map": 18.150766464034245,
+  "channel_perm": 57.50911200951529,
+  "_perm": "BRG",
+  "linear_3x3": 20.736259433211362,
+  "src": "glow_point3_yellow",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.05,
+  "corr": 0.965,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 32,
+  "dst_hue": 127,
+  "src_sat": 0.64,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 129.39977999810802,
+  "hue_rotate": 62.42212617808189,
+  "_dh_deg": 170,
+  "grey_max_x_tint": 55.81188404221795,
+  "_tint": [
+   112,
+   228,
+   276
+  ],
+  "grey_luma_x_tint": 64.69608091429626,
+  "colorize": 57.00967928814642,
+  "_colorize_hs": [
+   198,
+   0.88
+  ],
+  "gradient_map": 15.664277516952772,
+  "channel_perm": 67.74043381984968,
+  "_perm": "BGR",
+  "linear_3x3": 18.566318125839203,
+  "src": "glow_point3_yellow",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.052,
+  "corr": 0.965,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 32,
+  "dst_hue": 199,
+  "src_sat": 0.64,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 121.42447203040878,
+  "hue_rotate": 89.54768905851488,
+  "_dh_deg": 197,
+  "grey_max_x_tint": 63.30297006267886,
+  "_tint": [
+   185,
+   216,
+   290
+  ],
+  "grey_luma_x_tint": 71.84137526729144,
+  "colorize": 86.06824592093942,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 10.252719037336073,
+  "channel_perm": 83.98426115364725,
+  "_perm": "BGR",
+  "linear_3x3": 11.868981030939407,
+  "src": "glow_point3_yellow",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.052,
+  "corr": 0.967,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 32,
+  "dst_hue": 221,
+  "src_sat": 0.64,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 112.43259825869164,
+  "hue_rotate": 105.04110400720192,
+  "_dh_deg": 197,
+  "grey_max_x_tint": 40.020836136488256,
+  "_tint": [
+   232,
+   245,
+   268
+  ],
+  "grey_luma_x_tint": 53.8824013777387,
+  "colorize": 85.5461358975693,
+  "_colorize_hs": [
+   218,
+   0.4
+  ],
+  "gradient_map": 26.244928042857936,
+  "channel_perm": 96.90541011620648,
+  "_perm": "BGR",
+  "linear_3x3": 27.72141053680259,
+  "src": "glow_point3_yellow",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.052,
+  "corr": 0.932,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 32,
+  "dst_hue": 218,
+  "src_sat": 0.64,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 119.3897781300302,
+  "hue_rotate": 119.78717923262978,
+  "_dh_deg": 192,
+  "grey_max_x_tint": 33.46587201946522,
+  "_tint": [
+   261,
+   267,
+   272
+  ],
+  "grey_luma_x_tint": 58.592417153000135,
+  "colorize": 101.55016103235904,
+  "_colorize_hs": [
+   214,
+   0.46
+  ],
+  "gradient_map": 16.08852113655973,
+  "channel_perm": 115.13858319141592,
+  "_perm": "BGR",
+  "linear_3x3": 31.924476784833203,
+  "src": "glow_point3_yellow",
+  "dst": "glow_ball_blue02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball_blue02.png",
+  "d": 0.053,
+  "corr": 0.936,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 32,
+  "dst_hue": 212,
+  "src_sat": 0.64,
+  "dst_sat": 0.16
+ },
+ {
+  "identity": 34.16965413644436,
+  "hue_rotate": 8.283921820019124,
+  "_dh_deg": 225,
+  "grey_max_x_tint": 24.203796525397514,
+  "_tint": [
+   201,
+   214,
+   252
+  ],
+  "grey_luma_x_tint": 16.64069979115602,
+  "colorize": 18.76387747638442,
+  "_colorize_hs": [
+   225,
+   0.62
+  ],
+  "gradient_map": 7.914353055902431,
+  "channel_perm": 9.548469120956828,
+  "_perm": "GBR",
+  "linear_3x3": 8.001795877273741,
+  "src": "glowring01",
+  "dst": "glowring02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glowring02.png",
+  "d": 0.003,
+  "corr": 0.997,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 0,
+  "dst_hue": 225,
+  "src_sat": 0.31,
+  "dst_sat": 0.32
+ },
+ {
+  "identity": 177.02307393196645,
+  "hue_rotate": 167.52351017281467,
+  "_dh_deg": 145,
+  "grey_max_x_tint": 124.31072677570306,
+  "_tint": [
+   401,
+   458,
+   426
+  ],
+  "grey_luma_x_tint": 161.619290633437,
+  "colorize": 171.45590957858266,
+  "_colorize_hs": [
+   145,
+   0.99
+  ],
+  "gradient_map": 9.040690001999984,
+  "channel_perm": 173.47513535425017,
+  "_perm": "GRB",
+  "linear_3x3": 12.474641192554524,
+  "src": "glowring01",
+  "dst": "battle_bottom_circle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/battle_bottom_circle_02.png",
+  "d": 0.02,
+  "corr": 0.906,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 146,
+  "src_sat": 0.31,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 29.034293247897157,
+  "grey_max_x_tint": 14.198885920211652,
+  "_tint": [
+   198,
+   198,
+   198
+  ],
+  "grey_luma_x_tint": 17.512538314028898,
+  "gradient_map": 8.931134170196081,
+  "channel_perm": 29.034293247897157,
+  "_perm": "RGB",
+  "linear_3x3": 12.527496833869769,
+  "src": "glowring01",
+  "dst": "glowring_white-CAB-02df8cd06c4eea8b22a7b0539da6b207-11719799874006203564.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/glowring_white-CAB-02df8cd06c4eea8b22a7b0539da6b207-11719799874006203564.png",
+  "d": 0.028,
+  "corr": 0.979,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 0,
+  "src_sat": 0.31,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 34.16965413644436,
+  "hue_rotate": 8.511341340047716,
+  "_dh_deg": 135,
+  "grey_max_x_tint": 24.416670985255127,
+  "_tint": [
+   256,
+   206,
+   206
+  ],
+  "grey_luma_x_tint": 18.657141885091164,
+  "colorize": 19.927042594329414,
+  "_colorize_hs": [
+   0,
+   0.58
+  ],
+  "gradient_map": 8.113925399413178,
+  "channel_perm": 9.548469120956828,
+  "_perm": "BRG",
+  "linear_3x3": 7.812973139902253,
+  "src": "glowring02",
+  "dst": "glowring01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glowring01.png",
+  "d": 0.003,
+  "corr": 0.997,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 225,
+  "dst_hue": 0,
+  "src_sat": 0.32,
+  "dst_sat": 0.31
+ },
+ {
+  "identity": 173.5420080205504,
+  "hue_rotate": 170.13915814488962,
+  "_dh_deg": 279,
+  "grey_max_x_tint": 127.25621877989913,
+  "_tint": [
+   402,
+   458,
+   427
+  ],
+  "grey_luma_x_tint": 166.8910994896567,
+  "colorize": 173.3750007449818,
+  "_colorize_hs": [
+   145,
+   0.99
+  ],
+  "gradient_map": 9.79127954690165,
+  "channel_perm": 172.009724905462,
+  "_perm": "RBG",
+  "linear_3x3": 12.242341739202107,
+  "src": "glowring02",
+  "dst": "battle_bottom_circle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/battle_bottom_circle_02.png",
+  "d": 0.02,
+  "corr": 0.901,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 225,
+  "dst_hue": 146,
+  "src_sat": 0.32,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 28.34285694100316,
+  "grey_max_x_tint": 13.968665741820583,
+  "_tint": [
+   200,
+   200,
+   200
+  ],
+  "grey_luma_x_tint": 19.696956184911393,
+  "gradient_map": 9.134352844826122,
+  "channel_perm": 28.34285694100316,
+  "_perm": "RGB",
+  "linear_3x3": 12.72157440311689,
+  "src": "glowring02",
+  "dst": "glowring_white-CAB-02df8cd06c4eea8b22a7b0539da6b207-11719799874006203564.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/glowring_white-CAB-02df8cd06c4eea8b22a7b0539da6b207-11719799874006203564.png",
+  "d": 0.026,
+  "corr": 0.981,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 225,
+  "dst_hue": 0,
+  "src_sat": 0.32,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 124.64338298730533,
+  "grey_max_x_tint": 6.3920381380046924,
+  "_tint": [
+   256,
+   256,
+   256
+  ],
+  "grey_luma_x_tint": 25.3090359602086,
+  "gradient_map": 4.711011467149165,
+  "channel_perm": 124.64338298730533,
+  "_perm": "RGB",
+  "linear_3x3": 4.710918418459079,
+  "src": "halloween_maineffect",
+  "dst": "simpleFlash_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/simpleFlash_01.png",
+  "d": 0.027,
+  "corr": 0.992,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 125.77291659860398,
+  "grey_max_x_tint": 53.11907886258512,
+  "_tint": [
+   101,
+   101,
+   101
+  ],
+  "grey_luma_x_tint": 45.10900015338388,
+  "gradient_map": 28.3735007353986,
+  "channel_perm": 125.77291659860398,
+  "_perm": "RGB",
+  "linear_3x3": 30.582057119370617,
+  "src": "halloween_maineffect",
+  "dst": "glow_ball2_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball2_grey.png",
+  "d": 0.032,
+  "corr": 0.987,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 127.89335965718557,
+  "grey_max_x_tint": 4.090089502569846,
+  "_tint": [
+   256,
+   256,
+   256
+  ],
+  "grey_luma_x_tint": 24.012543204749985,
+  "gradient_map": 3.2492972877588805e-13,
+  "channel_perm": 127.89335965718557,
+  "_perm": "RGB",
+  "linear_3x3": 5.582377663586493e-14,
+  "src": "halloween_maineffect",
+  "dst": "basic_circle_001.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_effect/pixie/texture/basic_circle_001.png",
+  "d": 0.035,
+  "corr": 0.986,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 152.81501168184093,
+  "hue_rotate": 36.381284671859646,
+  "_dh_deg": 145,
+  "grey_max_x_tint": 39.89016656880836,
+  "_tint": [
+   96,
+   210,
+   246
+  ],
+  "grey_luma_x_tint": 35.62105500786816,
+  "colorize": 31.30307427476312,
+  "_colorize_hs": [
+   194,
+   0.89
+  ],
+  "gradient_map": 19.276164856535075,
+  "channel_perm": 37.04214418736983,
+  "_perm": "BGR",
+  "linear_3x3": 20.331793761446836,
+  "src": "halloween_maineffect",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.039,
+  "corr": 0.987,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 50,
+  "dst_hue": 194,
+  "src_sat": 0.98,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 101.08239943653194,
+  "hue_rotate": 90.02683727600558,
+  "_dh_deg": 350,
+  "grey_max_x_tint": 77.73098634173776,
+  "_tint": [
+   157,
+   125,
+   62
+  ],
+  "grey_luma_x_tint": 69.20394462523042,
+  "colorize": 79.8665636234919,
+  "_colorize_hs": [
+   40,
+   0.8
+  ],
+  "gradient_map": 42.033840027786134,
+  "channel_perm": 101.08239943653194,
+  "_perm": "RGB",
+  "linear_3x3": 44.559596799880865,
+  "src": "halloween_maineffect",
+  "dst": "ch2_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/ch2_spark_01.png",
+  "d": 0.047,
+  "corr": 0.971,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 40,
+  "src_sat": 0.98,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 155.45520489516818,
+  "hue_rotate": 43.02659569631415,
+  "_dh_deg": 171,
+  "grey_max_x_tint": 56.813390887705935,
+  "_tint": [
+   98,
+   140,
+   230
+  ],
+  "grey_luma_x_tint": 48.52392340980517,
+  "colorize": 33.59470943277496,
+  "_colorize_hs": [
+   221,
+   0.82
+  ],
+  "gradient_map": 25.555322422319882,
+  "channel_perm": 65.22350291943019,
+  "_perm": "BGR",
+  "linear_3x3": 28.117810680159803,
+  "src": "halloween_maineffect",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.054,
+  "corr": 0.984,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 50,
+  "dst_hue": 221,
+  "src_sat": 0.98,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 158.0116163911645,
+  "hue_rotate": 54.4948874733473,
+  "_dh_deg": 151,
+  "grey_max_x_tint": 54.06407903645333,
+  "_tint": [
+   60,
+   164,
+   214
+  ],
+  "grey_luma_x_tint": 46.606525505199755,
+  "colorize": 51.43285052664225,
+  "_colorize_hs": [
+   199,
+   0.91
+  ],
+  "gradient_map": 35.431878108305234,
+  "channel_perm": 62.92160970501334,
+  "_perm": "BGR",
+  "linear_3x3": 35.63838433407943,
+  "src": "halloween_maineffect",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.058,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 199,
+  "src_sat": 0.98,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 105.749876795458,
+  "grey_max_x_tint": 56.98903146632485,
+  "_tint": [
+   185,
+   185,
+   185
+  ],
+  "grey_luma_x_tint": 49.98100153496373,
+  "gradient_map": 46.63339763793941,
+  "channel_perm": 105.73816470156596,
+  "_perm": "GRB",
+  "linear_3x3": 46.50950955102573,
+  "src": "halloween_maineffect",
+  "dst": "smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "d": 0.058,
+  "corr": 0.923,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 120,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 127.54668342090524,
+  "hue_rotate": 61.26504160010561,
+  "_dh_deg": 79,
+  "grey_max_x_tint": 59.18538232323649,
+  "_tint": [
+   60,
+   214,
+   79
+  ],
+  "grey_luma_x_tint": 53.60745273093482,
+  "colorize": 57.4530874321659,
+  "_colorize_hs": [
+   127,
+   0.91
+  ],
+  "gradient_map": 41.07356171723082,
+  "channel_perm": 100.64643442673612,
+  "_perm": "BRG",
+  "linear_3x3": 41.10582421987514,
+  "src": "halloween_maineffect",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.059,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 127,
+  "src_sat": 0.98,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 3.0975016522846195,
+  "grey_max_x_tint": 3.0976240823232293,
+  "_tint": [
+   255,
+   255,
+   255
+  ],
+  "grey_luma_x_tint": 3.097569792330418,
+  "gradient_map": 2.6911678877561185,
+  "channel_perm": 3.0975016522846195,
+  "_perm": "RGB",
+  "linear_3x3": 3.062167131498146,
+  "src": "hart01",
+  "dst": "hart01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.E/마스터 오브 이터니티_1.0.12_APKPure/assets/Texture2D/hart01.png",
+  "d": 0.004,
+  "corr": 0.999,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 60,
+  "dst_hue": 0,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 117.35434960724731,
+  "grey_max_x_tint": 67.30024623489948,
+  "_tint": [
+   251,
+   72,
+   219
+  ],
+  "grey_luma_x_tint": 67.30024623489948,
+  "colorize": 109.37682930205285,
+  "_colorize_hs": [
+   310,
+   0.88
+  ],
+  "gradient_map": 28.356378669957902,
+  "channel_perm": 117.35434960724731,
+  "_perm": "RGB",
+  "linear_3x3": 28.984854433268467,
+  "src": "hart02",
+  "dst": "hart04.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/hart04.png",
+  "d": 0.047,
+  "corr": 0.979,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 311,
+  "src_sat": 0.0,
+  "dst_sat": 0.83
+ },
+ {
+  "identity": 117.35434960724731,
+  "grey_max_x_tint": 76.27544372246966,
+  "_tint": [
+   230,
+   230,
+   230
+  ],
+  "grey_luma_x_tint": 86.56143218609772,
+  "gradient_map": 33.01290255971507,
+  "channel_perm": 117.35434960724731,
+  "_perm": "RGB",
+  "linear_3x3": 56.90336381447448,
+  "src": "hart04",
+  "dst": "hart02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/hart02.png",
+  "d": 0.047,
+  "corr": 0.979,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 311,
+  "dst_hue": 0,
+  "src_sat": 0.83,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 47.904371573661535,
+  "hue_rotate": 6.476549738008595,
+  "_dh_deg": 39,
+  "grey_max_x_tint": 48.10278463019606,
+  "_tint": [
+   255,
+   197,
+   132
+  ],
+  "grey_luma_x_tint": 52.63535840027733,
+  "colorize": 8.745809868551465,
+  "_colorize_hs": [
+   31,
+   0.98
+  ],
+  "gradient_map": 5.645559834450851,
+  "channel_perm": 40.56692371177396,
+  "_perm": "RBG",
+  "linear_3x3": 4.918136653277381,
+  "src": "max_particle_02",
+  "dst": "max_particle_03-CAB-b69e37a1cde6d4db96842ab5123b6e3b-13302578287227935450.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/레아스/max_particle_03-CAB-b69e37a1cde6d4db96842ab5123b6e3b-13302578287227935450.png",
+  "d": 0.0,
+  "corr": 1.0,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 352,
+  "dst_hue": 31,
+  "src_sat": 0.97,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 119.72287676139618,
+  "hue_rotate": 9.308275110324045,
+  "_dh_deg": 218,
+  "grey_max_x_tint": 56.25248774362012,
+  "_tint": [
+   135,
+   192,
+   254
+  ],
+  "grey_luma_x_tint": 50.62092033345499,
+  "colorize": 11.82296616434531,
+  "_colorize_hs": [
+   211,
+   0.97
+  ],
+  "gradient_map": 8.6837835906111,
+  "channel_perm": 31.851948312206225,
+  "_perm": "GBR",
+  "linear_3x3": 8.483246744675066,
+  "src": "max_particle_02",
+  "dst": "max_particle_01-CAB-90dfe3c296b38acf258c8d429f108252-12735039264269828550.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로디/max_particle_01-CAB-90dfe3c296b38acf258c8d429f108252-12735039264269828550.png",
+  "d": 0.001,
+  "corr": 0.998,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 352,
+  "dst_hue": 211,
+  "src_sat": 0.97,
+  "dst_sat": 0.95
+ },
+ {
+  "identity": 123.72306836929468,
+  "hue_rotate": 48.7191215256209,
+  "_dh_deg": 209,
+  "grey_max_x_tint": 30.597929774068433,
+  "_tint": [
+   136,
+   204,
+   248
+  ],
+  "grey_luma_x_tint": 64.72581748253856,
+  "colorize": 44.348453398248914,
+  "_colorize_hs": [
+   202,
+   0.85
+  ],
+  "gradient_map": 25.78414380018456,
+  "channel_perm": 71.54164551605122,
+  "_perm": "GBR",
+  "linear_3x3": 27.44288153431109,
+  "src": "max_particle_02",
+  "dst": "eff_star_002.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/eff_star_002.png",
+  "d": 0.028,
+  "corr": 0.925,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 352,
+  "dst_hue": 203,
+  "src_sat": 0.97,
+  "dst_sat": 0.86
+ },
+ {
+  "identity": 130.7935605078898,
+  "hue_rotate": 113.22610644445017,
+  "_dh_deg": 161,
+  "grey_max_x_tint": 51.68421618935184,
+  "_tint": [
+   121,
+   76,
+   35
+  ],
+  "grey_luma_x_tint": 32.84832007917702,
+  "colorize": 112.67325824355996,
+  "_colorize_hs": [
+   25,
+   0.66
+  ],
+  "gradient_map": 13.137703870615802,
+  "channel_perm": 111.38222185161666,
+  "_perm": "BGR",
+  "linear_3x3": 24.69976182022144,
+  "src": "max_shock_02",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.016,
+  "corr": 0.989,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 221,
+  "dst_hue": 28,
+  "src_sat": 0.75,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 107.44897945091849,
+  "hue_rotate": 53.88694159827151,
+  "_dh_deg": 265,
+  "grey_max_x_tint": 49.0874285017811,
+  "_tint": [
+   73,
+   235,
+   92
+  ],
+  "grey_luma_x_tint": 43.78008753747975,
+  "colorize": 51.75843176030662,
+  "_colorize_hs": [
+   126,
+   0.89
+  ],
+  "gradient_map": 25.562690041758287,
+  "channel_perm": 60.94153668542249,
+  "_perm": "RBG",
+  "linear_3x3": 26.358694418922923,
+  "src": "max_shock_02",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.02,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 221,
+  "dst_hue": 127,
+  "src_sat": 0.75,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 45.697476079438324,
+  "hue_rotate": 22.271378141667537,
+  "_dh_deg": 332,
+  "grey_max_x_tint": 34.516972062045575,
+  "_tint": [
+   120,
+   232,
+   265
+  ],
+  "grey_luma_x_tint": 58.76159453857203,
+  "colorize": 22.173230548517644,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 13.163609775429036,
+  "channel_perm": 45.697476079438324,
+  "_perm": "RGB",
+  "linear_3x3": 14.01452643007596,
+  "src": "max_shock_02",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.02,
+  "corr": 0.995,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 221,
+  "dst_hue": 194,
+  "src_sat": 0.75,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 44.3956280627434,
+  "hue_rotate": 47.45022923174099,
+  "_dh_deg": 337,
+  "grey_max_x_tint": 44.77731573057081,
+  "_tint": [
+   73,
+   185,
+   235
+  ],
+  "grey_luma_x_tint": 42.483724670381946,
+  "colorize": 47.23502329077698,
+  "_colorize_hs": [
+   198,
+   0.89
+  ],
+  "gradient_map": 23.77731949420848,
+  "channel_perm": 44.3956280627434,
+  "_perm": "RGB",
+  "linear_3x3": 24.695435562908546,
+  "src": "max_shock_02",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.021,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 221,
+  "dst_hue": 199,
+  "src_sat": 0.75,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 118.21035512580221,
+  "hue_rotate": 120.84812331199967,
+  "_dh_deg": 53,
+  "grey_max_x_tint": 46.82310731910579,
+  "_tint": [
+   88,
+   7,
+   140
+  ],
+  "grey_luma_x_tint": 24.536081795113052,
+  "colorize": 124.16786499205412,
+  "_colorize_hs": [
+   276,
+   0.95
+  ],
+  "gradient_map": 12.159758405679893,
+  "channel_perm": 112.77683319600358,
+  "_perm": "GRB",
+  "linear_3x3": 15.912790949923087,
+  "src": "max_shock_02",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.021,
+  "corr": 0.99,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 276,
+  "src_sat": 0.75,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 95.25301727445061,
+  "grey_max_x_tint": 52.82327548028034,
+  "_tint": [
+   105,
+   105,
+   105
+  ],
+  "grey_luma_x_tint": 25.39065038714596,
+  "gradient_map": 11.097777385575826,
+  "channel_perm": 95.25301727445061,
+  "_perm": "RGB",
+  "linear_3x3": 11.679417113113896,
+  "src": "max_shock_02",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.023,
+  "corr": 0.993,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 0,
+  "src_sat": 0.75,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 120.01077505903619,
+  "grey_max_x_tint": 25.203712372509933,
+  "_tint": [
+   277,
+   277,
+   277
+  ],
+  "grey_luma_x_tint": 91.48340222689372,
+  "gradient_map": 1.8965361726289938,
+  "channel_perm": 120.01077505903619,
+  "_perm": "RGB",
+  "linear_3x3": 1.897757228342631,
+  "src": "max_shock_02",
+  "dst": "simpleFlash_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/simpleFlash_01.png",
+  "d": 0.032,
+  "corr": 0.991,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 0,
+  "src_sat": 0.75,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 138.04211809440957,
+  "hue_rotate": 49.037875955073964,
+  "_dh_deg": 182,
+  "grey_max_x_tint": 54.597201635575445,
+  "_tint": [
+   272,
+   225,
+   99
+  ],
+  "grey_luma_x_tint": 72.74661904616814,
+  "colorize": 45.83432947620857,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 40.60824237976319,
+  "channel_perm": 60.41714620524434,
+  "_perm": "BGR",
+  "linear_3x3": 42.84214161130486,
+  "src": "max_shock_02",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.04,
+  "corr": 0.95,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 221,
+  "dst_hue": 44,
+  "src_sat": 0.75,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 66.80533068649677,
+  "grey_max_x_tint": 54.220602257314624,
+  "_tint": [
+   153,
+   153,
+   153
+  ],
+  "grey_luma_x_tint": 19.32049228327207,
+  "gradient_map": 12.92792978457679,
+  "channel_perm": 66.80275374426634,
+  "_perm": "GRB",
+  "linear_3x3": 12.78999249809695,
+  "src": "max_shock_02",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.04,
+  "corr": 0.986,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 16,
+  "src_sat": 0.75,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 52.70142310847618,
+  "hue_rotate": 51.559744578639055,
+  "_dh_deg": 354,
+  "grey_max_x_tint": 44.095155361682295,
+  "_tint": [
+   115,
+   176,
+   273
+  ],
+  "grey_luma_x_tint": 65.76177003937792,
+  "colorize": 52.27572786169214,
+  "_colorize_hs": [
+   214,
+   0.98
+  ],
+  "gradient_map": 33.78977324654676,
+  "channel_perm": 52.70142310847618,
+  "_perm": "RGB",
+  "linear_3x3": 35.12711192650459,
+  "src": "max_shock_02",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.045,
+  "corr": 0.941,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 221,
+  "dst_hue": 217,
+  "src_sat": 0.75,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 83.42127243630345,
+  "grey_max_x_tint": 80.11617974363533,
+  "_tint": [
+   148,
+   148,
+   148
+  ],
+  "grey_luma_x_tint": 49.11677138171155,
+  "gradient_map": 41.3011469813878,
+  "channel_perm": 83.42127243630345,
+  "_perm": "RGB",
+  "linear_3x3": 41.7736466485996,
+  "src": "max_shock_02",
+  "dst": "dust_star01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/dust_star01.png",
+  "d": 0.046,
+  "corr": 0.94,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 221,
+  "dst_hue": 240,
+  "src_sat": 0.75,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 62.57291331264107,
+  "hue_rotate": 63.657560543169474,
+  "_dh_deg": 350,
+  "grey_max_x_tint": 45.422855824038656,
+  "_tint": [
+   41,
+   153,
+   276
+  ],
+  "grey_luma_x_tint": 65.86779065573793,
+  "colorize": 58.37567055385104,
+  "_colorize_hs": [
+   211,
+   1.0
+  ],
+  "gradient_map": 12.688459223799633,
+  "channel_perm": 62.57291331264107,
+  "_perm": "RGB",
+  "linear_3x3": 27.99174455515304,
+  "src": "max_shock_02",
+  "dst": "raid_particle_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_01.png",
+  "d": 0.05,
+  "corr": 0.925,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 221,
+  "dst_hue": 211,
+  "src_sat": 0.75,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 158.06908543819395,
+  "hue_rotate": 72.18769779567432,
+  "_dh_deg": 154,
+  "grey_max_x_tint": 49.88958376078332,
+  "_tint": [
+   274,
+   97,
+   39
+  ],
+  "grey_luma_x_tint": 65.7356075750304,
+  "colorize": 65.02797985408783,
+  "_colorize_hs": [
+   15,
+   0.99
+  ],
+  "gradient_map": 14.002349729904074,
+  "channel_perm": 72.98181737769686,
+  "_perm": "BGR",
+  "linear_3x3": 31.621292981402657,
+  "src": "max_shock_02",
+  "dst": "raid_particle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_02.png",
+  "d": 0.051,
+  "corr": 0.921,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 221,
+  "dst_hue": 15,
+  "src_sat": 0.75,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 71.5926017801146,
+  "hue_rotate": 71.52228959257928,
+  "_dh_deg": 354,
+  "grey_max_x_tint": 82.53208520497718,
+  "_tint": [
+   190,
+   200,
+   212
+  ],
+  "grey_luma_x_tint": 50.377770561155984,
+  "colorize": 60.19477371757674,
+  "_colorize_hs": [
+   215,
+   0.41
+  ],
+  "gradient_map": 29.100388654397175,
+  "channel_perm": 71.5926017801146,
+  "_perm": "RGB",
+  "linear_3x3": 43.20697880097516,
+  "src": "max_shock_02",
+  "dst": "glow_ball_blue02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball_blue02.png",
+  "d": 0.051,
+  "corr": 0.934,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 212,
+  "src_sat": 0.75,
+  "dst_sat": 0.16
+ },
+ {
+  "identity": 121.5404071660575,
+  "hue_rotate": 86.2958626253971,
+  "_dh_deg": 163,
+  "grey_max_x_tint": 67.10918351586866,
+  "_tint": [
+   184,
+   119,
+   52
+  ],
+  "grey_luma_x_tint": 38.772941038164674,
+  "colorize": 89.18242329828216,
+  "_colorize_hs": [
+   29,
+   0.8
+  ],
+  "gradient_map": 15.935797502476971,
+  "channel_perm": 83.98199248810852,
+  "_perm": "BGR",
+  "linear_3x3": 24.675341431020488,
+  "src": "max_shock_02",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.052,
+  "corr": 0.968,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 32,
+  "src_sat": 0.75,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 173.8886478805442,
+  "hue_rotate": 97.01622864823389,
+  "_dh_deg": 148,
+  "grey_max_x_tint": 24.786291362335138,
+  "_tint": [
+   270,
+   54,
+   0
+  ],
+  "grey_luma_x_tint": 47.02932498222887,
+  "colorize": 91.3038876614148,
+  "_colorize_hs": [
+   12,
+   1.0
+  ],
+  "gradient_map": 13.851072024539373,
+  "channel_perm": 101.87253484022759,
+  "_perm": "BGR",
+  "linear_3x3": 16.32298880665202,
+  "src": "max_shock_02",
+  "dst": "max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라헬/max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "d": 0.054,
+  "corr": 0.97,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 12,
+  "src_sat": 0.75,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 154.8598152462765,
+  "hue_rotate": 41.41147723681955,
+  "_dh_deg": 189,
+  "grey_max_x_tint": 56.51174495748663,
+  "_tint": [
+   279,
+   244,
+   79
+  ],
+  "grey_luma_x_tint": 80.1737552113878,
+  "colorize": 33.72062630437836,
+  "_colorize_hs": [
+   50,
+   0.98
+  ],
+  "gradient_map": 14.489535612321413,
+  "channel_perm": 63.86970676408223,
+  "_perm": "BGR",
+  "linear_3x3": 21.80067719674445,
+  "src": "max_shock_02",
+  "dst": "halloween_maineffect.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_mainmenu/halloween_maineffect.png",
+  "d": 0.054,
+  "corr": 0.983,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 221,
+  "dst_hue": 50,
+  "src_sat": 0.75,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 77.31699241636511,
+  "grey_max_x_tint": 34.31080452813878,
+  "_tint": [
+   217,
+   217,
+   217
+  ],
+  "grey_luma_x_tint": 50.43883317690352,
+  "gradient_map": 23.310395786028927,
+  "channel_perm": 77.29835103557208,
+  "_perm": "RBG",
+  "linear_3x3": 23.959646924623627,
+  "src": "max_shock_02",
+  "dst": "smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "d": 0.054,
+  "corr": 0.903,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 120,
+  "src_sat": 0.75,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 141.99097036157164,
+  "hue_rotate": 71.87988246712139,
+  "_dh_deg": 234,
+  "grey_max_x_tint": 36.21758104287032,
+  "_tint": [
+   132,
+   270,
+   24
+  ],
+  "grey_luma_x_tint": 50.003452192403245,
+  "colorize": 67.66055687646852,
+  "_colorize_hs": [
+   93,
+   1.0
+  ],
+  "gradient_map": 18.447307769366788,
+  "channel_perm": 69.52776443974574,
+  "_perm": "GBR",
+  "linear_3x3": 22.655884327245463,
+  "src": "max_shock_02",
+  "dst": "max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "d": 0.055,
+  "corr": 0.969,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 221,
+  "dst_hue": 94,
+  "src_sat": 0.75,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 66.23866758921385,
+  "hue_rotate": 66.34543366322664,
+  "_dh_deg": 356,
+  "grey_max_x_tint": 76.14988687398265,
+  "_tint": [
+   168,
+   182,
+   205
+  ],
+  "grey_luma_x_tint": 49.53956309831323,
+  "colorize": 54.66169459586747,
+  "_colorize_hs": [
+   218,
+   0.41
+  ],
+  "gradient_map": 41.808046481423744,
+  "channel_perm": 66.23866758921385,
+  "_perm": "RGB",
+  "linear_3x3": 42.08387466193337,
+  "src": "max_shock_02",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.056,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 221,
+  "dst_hue": 218,
+  "src_sat": 0.75,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 52.561388133382486,
+  "hue_rotate": 53.781031588109904,
+  "_dh_deg": 344,
+  "grey_max_x_tint": 47.888009946522104,
+  "_tint": [
+   67,
+   173,
+   221
+  ],
+  "grey_luma_x_tint": 50.51472079119629,
+  "colorize": 54.476023904621286,
+  "_colorize_hs": [
+   198,
+   0.88
+  ],
+  "gradient_map": 32.092615102369976,
+  "channel_perm": 52.561388133382486,
+  "_perm": "RGB",
+  "linear_3x3": 39.145981604043364,
+  "src": "passive_light_01",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.035,
+  "corr": 0.952,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 217,
+  "dst_hue": 199,
+  "src_sat": 0.97,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 116.76326465429436,
+  "hue_rotate": 59.81176531619085,
+  "_dh_deg": 272,
+  "grey_max_x_tint": 51.45694455772754,
+  "_tint": [
+   66,
+   221,
+   85
+  ],
+  "grey_luma_x_tint": 50.872934000751265,
+  "colorize": 58.53701248412998,
+  "_colorize_hs": [
+   126,
+   0.88
+  ],
+  "gradient_map": 34.75153486813627,
+  "channel_perm": 69.35984876720771,
+  "_perm": "RBG",
+  "linear_3x3": 41.31751620957463,
+  "src": "passive_light_01",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.036,
+  "corr": 0.951,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 217,
+  "dst_hue": 127,
+  "src_sat": 0.97,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 123.70677993826655,
+  "hue_rotate": 122.6167564471741,
+  "_dh_deg": 61,
+  "grey_max_x_tint": 48.14557726660865,
+  "_tint": [
+   84,
+   6,
+   135
+  ],
+  "grey_luma_x_tint": 38.299726365928436,
+  "colorize": 119.76637412857782,
+  "_colorize_hs": [
+   276,
+   0.96
+  ],
+  "gradient_map": 32.320299040196254,
+  "channel_perm": 111.84856045886116,
+  "_perm": "GRB",
+  "linear_3x3": 36.88869672547657,
+  "src": "passive_light_01",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.037,
+  "corr": 0.942,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 276,
+  "src_sat": 0.97,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 101.68957216891305,
+  "hue_rotate": 101.3115734952374,
+  "_dh_deg": 358,
+  "grey_max_x_tint": 88.1175270870045,
+  "_tint": [
+   183,
+   192,
+   203
+  ],
+  "grey_luma_x_tint": 86.1436780817003,
+  "colorize": 85.92584994954112,
+  "_colorize_hs": [
+   215,
+   0.41
+  ],
+  "gradient_map": 62.41319544740284,
+  "channel_perm": 101.68957216891305,
+  "_perm": "RGB",
+  "linear_3x3": 83.10775595372492,
+  "src": "passive_light_01",
+  "dst": "glow_ball_blue02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball_blue02.png",
+  "d": 0.039,
+  "corr": 0.93,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 212,
+  "src_sat": 0.97,
+  "dst_sat": 0.16
+ },
+ {
+  "identity": 104.19769996004388,
+  "grey_max_x_tint": 53.427243615635696,
+  "_tint": [
+   105,
+   105,
+   105
+  ],
+  "grey_luma_x_tint": 41.54082517251982,
+  "gradient_map": 35.468739002081946,
+  "channel_perm": 104.19769996004388,
+  "_perm": "RGB",
+  "linear_3x3": 39.95980457433478,
+  "src": "passive_light_01",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.04,
+  "corr": 0.946,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 0,
+  "src_sat": 0.97,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 82.98510508862624,
+  "hue_rotate": 83.32220568577137,
+  "_dh_deg": 2,
+  "grey_max_x_tint": 73.79450977424595,
+  "_tint": [
+   166,
+   179,
+   203
+  ],
+  "grey_luma_x_tint": 68.80204428439235,
+  "colorize": 67.35108672225876,
+  "_colorize_hs": [
+   218,
+   0.41
+  ],
+  "gradient_map": 54.886988077754516,
+  "channel_perm": 82.98510508862624,
+  "_perm": "RGB",
+  "linear_3x3": 65.63137947258353,
+  "src": "passive_light_01",
+  "dst": "shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/리타/shockwave_01-CAB-b66f37a11a49b54f6b2820702d160e1c-589191959378603464.png",
+  "d": 0.041,
+  "corr": 0.901,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 217,
+  "dst_hue": 218,
+  "src_sat": 0.97,
+  "dst_sat": 0.34
+ },
+ {
+  "identity": 138.9808851566843,
+  "hue_rotate": 85.16110954692229,
+  "_dh_deg": 175,
+  "grey_max_x_tint": 65.262802624618,
+  "_tint": [
+   194,
+   124,
+   53
+  ],
+  "grey_luma_x_tint": 53.35739749600747,
+  "colorize": 81.70561742424013,
+  "_colorize_hs": [
+   30,
+   0.81
+  ],
+  "gradient_map": 43.55563519225438,
+  "channel_perm": 78.45601989963015,
+  "_perm": "BGR",
+  "linear_3x3": 49.542598806136255,
+  "src": "passive_light_01",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.045,
+  "corr": 0.944,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 32,
+  "src_sat": 0.97,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 52.70142310847618,
+  "hue_rotate": 53.56017191469132,
+  "_dh_deg": 6,
+  "grey_max_x_tint": 53.09046932886043,
+  "_tint": [
+   118,
+   155,
+   237
+  ],
+  "grey_luma_x_tint": 60.229883028525144,
+  "colorize": 49.47326772364962,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 36.320705378348364,
+  "channel_perm": 52.70142310847618,
+  "_perm": "RGB",
+  "linear_3x3": 47.22669009756441,
+  "src": "passive_light_01",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.045,
+  "corr": 0.941,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 217,
+  "dst_hue": 221,
+  "src_sat": 0.97,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 82.42764823167384,
+  "grey_max_x_tint": 56.128347425526336,
+  "_tint": [
+   152,
+   152,
+   152
+  ],
+  "grey_luma_x_tint": 45.85258191237385,
+  "gradient_map": 38.43139133607641,
+  "channel_perm": 82.42613680774808,
+  "_perm": "GRB",
+  "linear_3x3": 44.60368389521269,
+  "src": "passive_light_01",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.045,
+  "corr": 0.943,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 16,
+  "src_sat": 0.97,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 144.63518935337933,
+  "hue_rotate": 48.175102563554006,
+  "_dh_deg": 188,
+  "grey_max_x_tint": 53.029024268267825,
+  "_tint": [
+   256,
+   211,
+   94
+  ],
+  "grey_luma_x_tint": 66.78867935702571,
+  "colorize": 47.70855510856145,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 42.85799732180528,
+  "channel_perm": 58.47313431168169,
+  "_perm": "BGR",
+  "linear_3x3": 46.36299662828464,
+  "src": "passive_light_01",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.046,
+  "corr": 0.917,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 217,
+  "dst_hue": 44,
+  "src_sat": 0.97,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 53.23562519732048,
+  "hue_rotate": 38.90114913434911,
+  "_dh_deg": 339,
+  "grey_max_x_tint": 36.674310345813154,
+  "_tint": [
+   107,
+   215,
+   247
+  ],
+  "grey_luma_x_tint": 58.501213841174426,
+  "colorize": 36.96064195389743,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 24.51660663430024,
+  "channel_perm": 53.23562519732048,
+  "_perm": "RGB",
+  "linear_3x3": 32.5925070625234,
+  "src": "passive_light_01",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.048,
+  "corr": 0.94,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 217,
+  "dst_hue": 194,
+  "src_sat": 0.97,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 149.00169841491547,
+  "hue_rotate": 125.4792029137831,
+  "_dh_deg": 170,
+  "grey_max_x_tint": 53.646556157150485,
+  "_tint": [
+   109,
+   67,
+   31
+  ],
+  "grey_luma_x_tint": 46.951522660611,
+  "colorize": 120.04124127956796,
+  "_colorize_hs": [
+   25,
+   0.65
+  ],
+  "gradient_map": 37.40590941577613,
+  "channel_perm": 122.78588353531423,
+  "_perm": "BGR",
+  "linear_3x3": 46.23523678078069,
+  "src": "passive_light_01",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.056,
+  "corr": 0.921,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 217,
+  "dst_hue": 28,
+  "src_sat": 0.97,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 186.13155035141372,
+  "hue_rotate": 83.46741257958791,
+  "_dh_deg": 156,
+  "grey_max_x_tint": 22.606223050633155,
+  "_tint": [
+   255,
+   49,
+   0
+  ],
+  "grey_luma_x_tint": 41.54526802663935,
+  "colorize": 80.51924337249825,
+  "_colorize_hs": [
+   12,
+   1.0
+  ],
+  "gradient_map": 15.850818422694955,
+  "channel_perm": 91.53701164427675,
+  "_perm": "BGR",
+  "linear_3x3": 17.750286540919447,
+  "src": "passive_light_01",
+  "dst": "max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라헬/max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "d": 0.056,
+  "corr": 0.933,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 12,
+  "src_sat": 0.97,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 151.13422172399865,
+  "hue_rotate": 60.88297403346224,
+  "_dh_deg": 237,
+  "grey_max_x_tint": 36.0219615756698,
+  "_tint": [
+   123,
+   255,
+   21
+  ],
+  "grey_luma_x_tint": 46.64696830372929,
+  "colorize": 61.58887757271452,
+  "_colorize_hs": [
+   93,
+   1.0
+  ],
+  "gradient_map": 23.136749472353358,
+  "channel_perm": 59.51807703245281,
+  "_perm": "GBR",
+  "linear_3x3": 27.23773086681783,
+  "src": "passive_light_01",
+  "dst": "max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "d": 0.057,
+  "corr": 0.932,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 217,
+  "dst_hue": 94,
+  "src_sat": 0.97,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 104.07940789621397,
+  "grey_max_x_tint": 6.508130487478591,
+  "_tint": [
+   135,
+   135,
+   135
+  ],
+  "grey_luma_x_tint": 6.380237429599714,
+  "gradient_map": 2.681444902942236,
+  "channel_perm": 104.07312725393908,
+  "_perm": "GRB",
+  "linear_3x3": 2.0648416960633047,
+  "src": "point_01",
+  "dst": "point_03.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/point_03.png",
+  "d": 0.015,
+  "corr": 0.998,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 47,
+  "dst_hue": 120,
+  "src_sat": 0.95,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 100.9232569138808,
+  "grey_max_x_tint": 20.459502936108244,
+  "_tint": [
+   141,
+   141,
+   141
+  ],
+  "grey_luma_x_tint": 11.322835425159692,
+  "gradient_map": 4.597498257913834,
+  "channel_perm": 100.91054819783687,
+  "_perm": "GRB",
+  "linear_3x3": 3.6290270126288227,
+  "src": "point_02",
+  "dst": "point_04.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/point_04.png",
+  "d": 0.047,
+  "corr": 0.984,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 45,
+  "dst_hue": 120,
+  "src_sat": 0.99,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 104.07940789621397,
+  "grey_max_x_tint": 14.758749328955073,
+  "_tint": [
+   479,
+   389,
+   31
+  ],
+  "grey_luma_x_tint": 14.74555381043001,
+  "colorize": 14.736313766824694,
+  "_colorize_hs": [
+   48,
+   0.98
+  ],
+  "gradient_map": 7.276235384777846,
+  "channel_perm": 104.07312725393908,
+  "_perm": "GRB",
+  "linear_3x3": 8.880380703527205,
+  "src": "point_03",
+  "dst": "point_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/point_01.png",
+  "d": 0.015,
+  "corr": 0.998,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 120,
+  "dst_hue": 47,
+  "src_sat": 0.0,
+  "dst_sat": 0.95
+ },
+ {
+  "identity": 100.9232569138808,
+  "grey_max_x_tint": 32.279926781754284,
+  "_tint": [
+   452,
+   357,
+   56
+  ],
+  "grey_luma_x_tint": 32.29113213364083,
+  "colorize": 14.841679924536184,
+  "_colorize_hs": [
+   46,
+   0.99
+  ],
+  "gradient_map": 8.781728696090271,
+  "channel_perm": 100.91054819783687,
+  "_perm": "GRB",
+  "linear_3x3": 12.268178882543497,
+  "src": "point_04",
+  "dst": "point_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/point_02.png",
+  "d": 0.047,
+  "corr": 0.984,
+  "alpha_same": true,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 120,
+  "dst_hue": 45,
+  "src_sat": 0.0,
+  "dst_sat": 0.99
+ },
+ {
+  "identity": 191.54606489837684,
+  "hue_rotate": 2.592000922489088,
+  "_dh_deg": 164,
+  "grey_max_x_tint": 58.09052964343366,
+  "_tint": [
+   253,
+   89,
+   37
+  ],
+  "grey_luma_x_tint": 65.4262305608644,
+  "colorize": 2.8257245817766448,
+  "_colorize_hs": [
+   15,
+   1.0
+  ],
+  "gradient_map": 1.5917209171796696,
+  "channel_perm": 32.110363721095695,
+  "_perm": "BGR",
+  "linear_3x3": 0.9266100789491364,
+  "src": "raid_particle_01",
+  "dst": "raid_particle_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_02.png",
+  "d": 0.001,
+  "corr": 1.0,
+  "alpha_same": true,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 211,
+  "dst_hue": 15,
+  "src_sat": 1.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 148.99140226751436,
+  "hue_rotate": 106.23753309690375,
+  "_dh_deg": 172,
+  "grey_max_x_tint": 51.29201776038001,
+  "_tint": [
+   99,
+   62,
+   29
+  ],
+  "grey_luma_x_tint": 36.770930205622754,
+  "colorize": 90.04528105820712,
+  "_colorize_hs": [
+   25,
+   0.63
+  ],
+  "gradient_map": 29.102132986189346,
+  "channel_perm": 110.68373471993029,
+  "_perm": "BGR",
+  "linear_3x3": 23.706209448480795,
+  "src": "raid_particle_01",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.039,
+  "corr": 0.92,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 211,
+  "dst_hue": 28,
+  "src_sat": 1.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 109.58221497196136,
+  "grey_max_x_tint": 46.665076164610404,
+  "_tint": [
+   98,
+   98,
+   98
+  ],
+  "grey_luma_x_tint": 30.397814598036028,
+  "gradient_map": 24.69748307635086,
+  "channel_perm": 109.58221497196136,
+  "_perm": "RGB",
+  "linear_3x3": 20.02416651686942,
+  "src": "raid_particle_01",
+  "dst": "electric_spark-CAB-285e5911e3ac41f0f0f85cef09d9bc1f-2349620786754983716.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/퓨리스/electric_spark-CAB-285e5911e3ac41f0f0f85cef09d9bc1f-2349620786754983716.png",
+  "d": 0.059,
+  "corr": 0.963,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 211,
+  "dst_hue": 300,
+  "src_sat": 1.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 191.54606489837684,
+  "hue_rotate": 3.4381076382737796,
+  "_dh_deg": 196,
+  "grey_max_x_tint": 51.90446948347245,
+  "_tint": [
+   38,
+   143,
+   257
+  ],
+  "grey_luma_x_tint": 59.41331653245575,
+  "colorize": 2.304205712906855,
+  "_colorize_hs": [
+   211,
+   1.0
+  ],
+  "gradient_map": 0.6790239443274307,
+  "channel_perm": 32.110363721095695,
+  "_perm": "BGR",
+  "linear_3x3": 0.5391551996327976,
+  "src": "raid_particle_02",
+  "dst": "raid_particle_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_raidselect/raid_particle_01.png",
+  "d": 0.001,
+  "corr": 1.0,
+  "alpha_same": true,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 15,
+  "dst_hue": 211,
+  "src_sat": 0.98,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 101.63930956606676,
+  "hue_rotate": 105.13184404207415,
+  "_dh_deg": 8,
+  "grey_max_x_tint": 51.28970907066326,
+  "_tint": [
+   100,
+   62,
+   29
+  ],
+  "grey_luma_x_tint": 37.81136456169752,
+  "colorize": 88.82653851970566,
+  "_colorize_hs": [
+   25,
+   0.63
+  ],
+  "gradient_map": 23.653874674354068,
+  "channel_perm": 101.63930956606676,
+  "_perm": "RGB",
+  "linear_3x3": 23.16585934494165,
+  "src": "raid_particle_02",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.039,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 15,
+  "dst_hue": 28,
+  "src_sat": 0.98,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 107.05374391255715,
+  "grey_max_x_tint": 46.80396276507969,
+  "_tint": [
+   99,
+   99,
+   99
+  ],
+  "grey_luma_x_tint": 29.52388177526336,
+  "gradient_map": 19.753045369537745,
+  "channel_perm": 107.05374391255715,
+  "_perm": "RGB",
+  "linear_3x3": 19.77412933463091,
+  "src": "raid_particle_02",
+  "dst": "electric_spark-CAB-285e5911e3ac41f0f0f85cef09d9bc1f-2349620786754983716.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/퓨리스/electric_spark-CAB-285e5911e3ac41f0f0f85cef09d9bc1f-2349620786754983716.png",
+  "d": 0.058,
+  "corr": 0.963,
+  "alpha_same": false,
+  "size": [
+   16,
+   16
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 15,
+  "dst_hue": 300,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 99.4278284769578,
+  "grey_max_x_tint": 59.07477946788198,
+  "_tint": [
+   147,
+   147,
+   147
+  ],
+  "grey_luma_x_tint": 49.28704320132854,
+  "gradient_map": 42.50941443446192,
+  "channel_perm": 99.42682638406019,
+  "_perm": "RBG",
+  "linear_3x3": 45.24736799502973,
+  "src": "shop_effect02",
+  "dst": "Default-Particle #3.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/Default-Particle #3.png",
+  "d": 0.031,
+  "corr": 0.955,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 44,
+  "dst_hue": 16,
+  "src_sat": 1.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 126.9842525669489,
+  "grey_max_x_tint": 56.029299763593905,
+  "_tint": [
+   99,
+   99,
+   99
+  ],
+  "grey_luma_x_tint": 48.76474925497573,
+  "gradient_map": 39.601056604461434,
+  "channel_perm": 126.9842525669489,
+  "_perm": "RGB",
+  "linear_3x3": 42.61849683354986,
+  "src": "shop_effect02",
+  "dst": "glow_ball1_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball1_grey.png",
+  "d": 0.034,
+  "corr": 0.946,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 44,
+  "dst_hue": 0,
+  "src_sat": 1.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 124.91001356973534,
+  "hue_rotate": 68.7136319963149,
+  "_dh_deg": 84,
+  "grey_max_x_tint": 53.81588619351701,
+  "_tint": [
+   67,
+   221,
+   86
+  ],
+  "grey_luma_x_tint": 49.386688065429524,
+  "colorize": 66.83563099254175,
+  "_colorize_hs": [
+   126,
+   0.9
+  ],
+  "gradient_map": 39.5653378230909,
+  "channel_perm": 93.62149061259566,
+  "_perm": "BRG",
+  "linear_3x3": 43.21477262076621,
+  "src": "shop_effect02",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.035,
+  "corr": 0.947,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 44,
+  "dst_hue": 127,
+  "src_sat": 1.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 149.1382323497492,
+  "hue_rotate": 60.68776449287882,
+  "_dh_deg": 155,
+  "grey_max_x_tint": 49.33183675221901,
+  "_tint": [
+   68,
+   173,
+   221
+  ],
+  "grey_luma_x_tint": 44.47034361736311,
+  "colorize": 58.38237737750987,
+  "_colorize_hs": [
+   198,
+   0.9
+  ],
+  "gradient_map": 36.93716512034281,
+  "channel_perm": 61.88682868676096,
+  "_perm": "BGR",
+  "linear_3x3": 39.72599922598882,
+  "src": "shop_effect02",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.036,
+  "corr": 0.945,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 44,
+  "dst_hue": 199,
+  "src_sat": 1.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 165.5418463932748,
+  "hue_rotate": 126.90449663520192,
+  "_dh_deg": 232,
+  "grey_max_x_tint": 48.792487097123036,
+  "_tint": [
+   81,
+   6,
+   130
+  ],
+  "grey_luma_x_tint": 42.90077124819231,
+  "colorize": 125.77236944407542,
+  "_colorize_hs": [
+   276,
+   0.96
+  ],
+  "gradient_map": 36.06194053344916,
+  "channel_perm": 133.42926647560517,
+  "_perm": "GBR",
+  "linear_3x3": 38.47351353211232,
+  "src": "shop_effect02",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.038,
+  "corr": 0.94,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 44,
+  "dst_hue": 276,
+  "src_sat": 1.0,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 141.39228562320181,
+  "hue_rotate": 60.033695223151945,
+  "_dh_deg": 178,
+  "grey_max_x_tint": 53.04786283943051,
+  "_tint": [
+   116,
+   153,
+   235
+  ],
+  "grey_luma_x_tint": 47.70812581697217,
+  "colorize": 52.8319180895445,
+  "_colorize_hs": [
+   222,
+   0.81
+  ],
+  "gradient_map": 39.217744642545114,
+  "channel_perm": 64.56225820353744,
+  "_perm": "BGR",
+  "linear_3x3": 41.48374093714662,
+  "src": "shop_effect02",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.04,
+  "corr": 0.939,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 44,
+  "dst_hue": 221,
+  "src_sat": 1.0,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 139.58459365898972,
+  "hue_rotate": 123.17363711403183,
+  "_dh_deg": 339,
+  "grey_max_x_tint": 53.496249759360566,
+  "_tint": [
+   107,
+   66,
+   31
+  ],
+  "grey_luma_x_tint": 47.42687221110098,
+  "colorize": 115.58537608150438,
+  "_colorize_hs": [
+   26,
+   0.65
+  ],
+  "gradient_map": 34.080354715913586,
+  "channel_perm": 139.58459365898972,
+  "_perm": "RGB",
+  "linear_3x3": 38.59595811885144,
+  "src": "shop_effect02",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.04,
+  "corr": 0.94,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 44,
+  "dst_hue": 28,
+  "src_sat": 1.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 108.08174859347604,
+  "hue_rotate": 95.8002423949857,
+  "_dh_deg": 342,
+  "grey_max_x_tint": 70.02601094164265,
+  "_tint": [
+   178,
+   116,
+   51
+  ],
+  "grey_luma_x_tint": 62.28742663083989,
+  "colorize": 94.12864473538913,
+  "_colorize_hs": [
+   30,
+   0.8
+  ],
+  "gradient_map": 51.46635244235787,
+  "channel_perm": 108.08174859347604,
+  "_perm": "RGB",
+  "linear_3x3": 55.19430490829118,
+  "src": "shop_effect02",
+  "dst": "glow_point3_yellow.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_point3_yellow.png",
+  "d": 0.042,
+  "corr": 0.934,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 44,
+  "dst_hue": 32,
+  "src_sat": 1.0,
+  "dst_sat": 0.64
+ },
+ {
+  "identity": 147.62609275956044,
+  "hue_rotate": 60.601780618258125,
+  "_dh_deg": 174,
+  "grey_max_x_tint": 45.21464101637195,
+  "_tint": [
+   100,
+   155,
+   245
+  ],
+  "grey_luma_x_tint": 43.46350451088589,
+  "colorize": 59.214941092555634,
+  "_colorize_hs": [
+   216,
+   0.97
+  ],
+  "gradient_map": 37.438349312252114,
+  "channel_perm": 64.98190124661792,
+  "_perm": "BGR",
+  "linear_3x3": 39.65195368034922,
+  "src": "shop_effect02",
+  "dst": "passive_light_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/passive_light_01.png",
+  "d": 0.046,
+  "corr": 0.924,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 44,
+  "dst_hue": 217,
+  "src_sat": 1.0,
+  "dst_sat": 0.97
+ },
+ {
+  "identity": 144.4546122940182,
+  "hue_rotate": 49.66758006027594,
+  "_dh_deg": 150,
+  "grey_max_x_tint": 36.0534945054516,
+  "_tint": [
+   107,
+   214,
+   246
+  ],
+  "grey_luma_x_tint": 37.12740390746918,
+  "colorize": 45.83654436605765,
+  "_colorize_hs": [
+   193,
+   0.89
+  ],
+  "gradient_map": 27.400919633293615,
+  "channel_perm": 50.0885298126368,
+  "_perm": "BGR",
+  "linear_3x3": 29.115965251160485,
+  "src": "shop_effect02",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.049,
+  "corr": 0.932,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 44,
+  "dst_hue": 194,
+  "src_sat": 1.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 122.03959918155114,
+  "grey_max_x_tint": 3.3972824553529795e-13,
+  "_tint": [
+   255,
+   255,
+   255
+  ],
+  "grey_luma_x_tint": 31.774708450621052,
+  "gradient_map": 3.731080243065994e-13,
+  "channel_perm": 122.03959918155114,
+  "_perm": "RGB",
+  "linear_3x3": 2.1985402520073596e-13,
+  "src": "shop_effect02",
+  "dst": "simpleFlash_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/simpleFlash_01.png",
+  "d": 0.059,
+  "corr": 0.933,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 44,
+  "dst_hue": 0,
+  "src_sat": 1.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 100.25747642086216,
+  "grey_max_x_tint": 39.607253208667096,
+  "_tint": [
+   102,
+   211,
+   244
+  ],
+  "grey_luma_x_tint": 39.607253208667096,
+  "colorize": 100.25747642086216,
+  "_colorize_hs": [
+   193,
+   0.88
+  ],
+  "gradient_map": 39.607253208667096,
+  "channel_perm": 100.25747642086216,
+  "_perm": "RGB",
+  "linear_3x3": 39.607253208667096,
+  "src": "simpleFlash_01",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.017,
+  "corr": 0.996,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 0,
+  "dst_hue": 194,
+  "src_sat": 0.0,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 124.11564763464281,
+  "grey_max_x_tint": 55.13928702058401,
+  "_tint": [
+   253,
+   221,
+   65
+  ],
+  "grey_luma_x_tint": 55.13928702058401,
+  "colorize": 124.11564763464281,
+  "_colorize_hs": [
+   50,
+   0.98
+  ],
+  "gradient_map": 55.13928702058401,
+  "channel_perm": 124.11564763464281,
+  "_perm": "RGB",
+  "linear_3x3": 55.13928702058401,
+  "src": "simpleFlash_01",
+  "dst": "halloween_maineffect.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_mainmenu/halloween_maineffect.png",
+  "d": 0.027,
+  "corr": 0.993,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 50,
+  "src_sat": 0.0,
+  "dst_sat": 0.98
+ },
+ {
+  "identity": 120.59727004849093,
+  "grey_max_x_tint": 54.99848544173248,
+  "_tint": [
+   106,
+   146,
+   231
+  ],
+  "grey_luma_x_tint": 54.99848544173248,
+  "colorize": 120.59727004849093,
+  "_colorize_hs": [
+   221,
+   0.81
+  ],
+  "gradient_map": 54.99848544173248,
+  "channel_perm": 120.59727004849093,
+  "_perm": "RGB",
+  "linear_3x3": 54.99848544173248,
+  "src": "simpleFlash_01",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.032,
+  "corr": 0.992,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 221,
+  "src_sat": 0.0,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 203.8070498721541,
+  "grey_max_x_tint": 53.80301404535681,
+  "_tint": [
+   71,
+   5,
+   114
+  ],
+  "grey_luma_x_tint": 53.80301404535681,
+  "colorize": 203.8070498721541,
+  "_colorize_hs": [
+   276,
+   0.96
+  ],
+  "gradient_map": 53.80301404535681,
+  "channel_perm": 203.8070498721541,
+  "_perm": "RGB",
+  "linear_3x3": 53.80301404535681,
+  "src": "simpleFlash_01",
+  "dst": "glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/카나/glow_ball1_purple-CAB-16996484c8a8eced1cb073b72c13ca9b-638793004187726216.png",
+  "d": 0.037,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 276,
+  "src_sat": 0.0,
+  "dst_sat": 0.91
+ },
+ {
+  "identity": 200.87578832865958,
+  "grey_max_x_tint": 53.118921180404506,
+  "_tint": [
+   101,
+   62,
+   28
+  ],
+  "grey_luma_x_tint": 53.11892118040451,
+  "colorize": 200.87578832865958,
+  "_colorize_hs": [
+   25,
+   0.65
+  ],
+  "gradient_map": 53.118921180404506,
+  "channel_perm": 200.87578832865958,
+  "_perm": "RGB",
+  "linear_3x3": 53.118921180404506,
+  "src": "simpleFlash_01",
+  "dst": "glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라비/glow_point2_yellow-CAB-0f6daa889f5d8d533b2620cef78bdd7f-14630154811764900744.png",
+  "d": 0.038,
+  "corr": 0.991,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 0,
+  "dst_hue": 28,
+  "src_sat": 0.0,
+  "dst_sat": 0.55
+ },
+ {
+  "identity": 139.87080481931062,
+  "grey_max_x_tint": 53.30642740801041,
+  "_tint": [
+   56,
+   162,
+   210
+  ],
+  "grey_luma_x_tint": 53.30642740801041,
+  "colorize": 139.87080481931062,
+  "_colorize_hs": [
+   198,
+   0.9
+  ],
+  "gradient_map": 53.30642740801041,
+  "channel_perm": 139.87080481931062,
+  "_perm": "RGB",
+  "linear_3x3": 53.30642740801041,
+  "src": "simpleFlash_01",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.039,
+  "corr": 0.982,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 199,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 166.34491937601078,
+  "grey_max_x_tint": 54.832189812520525,
+  "_tint": [
+   56,
+   210,
+   75
+  ],
+  "grey_luma_x_tint": 54.832189812520525,
+  "colorize": 166.34491937601078,
+  "_colorize_hs": [
+   127,
+   0.9
+  ],
+  "gradient_map": 54.832189812520525,
+  "channel_perm": 166.34491937601078,
+  "_perm": "RGB",
+  "linear_3x3": 54.832189812520525,
+  "src": "simpleFlash_01",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.04,
+  "corr": 0.982,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 127,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 81.22062521882903,
+  "grey_max_x_tint": 51.173310696705514,
+  "_tint": [
+   192,
+   192,
+   192
+  ],
+  "grey_luma_x_tint": 51.173310696705514,
+  "gradient_map": 51.173310696705514,
+  "channel_perm": 81.22062521882903,
+  "_perm": "RGB",
+  "linear_3x3": 51.173310696705514,
+  "src": "simpleFlash_01",
+  "dst": "smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "d": 0.049,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 120,
+  "src_sat": 0.0,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 188.71970370170732,
+  "grey_max_x_tint": 31.36000251789794,
+  "_tint": [
+   255,
+   52,
+   4
+  ],
+  "grey_luma_x_tint": 31.360002517897936,
+  "colorize": 188.71970370170732,
+  "_colorize_hs": [
+   11,
+   1.0
+  ],
+  "gradient_map": 31.36000251789794,
+  "channel_perm": 188.71970370170732,
+  "_perm": "RGB",
+  "linear_3x3": 31.36000251789794,
+  "src": "simpleFlash_01",
+  "dst": "max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/라헬/max_bullet_fire_01-CAB-272ef916581fd5ca5327f3af6aedc6e6-11111359507105756227.png",
+  "d": 0.051,
+  "corr": 0.976,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 12,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 158.7033170850798,
+  "grey_max_x_tint": 39.186828791800515,
+  "_tint": [
+   122,
+   255,
+   24
+  ],
+  "grey_luma_x_tint": 39.186828791800515,
+  "colorize": 158.7033170850798,
+  "_colorize_hs": [
+   94,
+   1.0
+  ],
+  "gradient_map": 39.186828791800515,
+  "channel_perm": 158.7033170850798,
+  "_perm": "RGB",
+  "linear_3x3": 39.186828791800515,
+  "src": "simpleFlash_01",
+  "dst": "max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/max_bullet_fire_05-CAB-70a450d54ab8087cac90bc1133aa4405-16617439480803690633.png",
+  "d": 0.052,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 94,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 121.39048836649387,
+  "grey_max_x_tint": 58.02556781857304,
+  "_tint": [
+   250,
+   203,
+   78
+  ],
+  "grey_luma_x_tint": 58.02556781857304,
+  "colorize": 121.39048836649387,
+  "_colorize_hs": [
+   43,
+   1.0
+  ],
+  "gradient_map": 58.02556781857304,
+  "channel_perm": 121.39048836649387,
+  "_perm": "RGB",
+  "linear_3x3": 58.025567818573045,
+  "src": "simpleFlash_01",
+  "dst": "shop_effect02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/shop_effect02.png",
+  "d": 0.059,
+  "corr": 0.946,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 0,
+  "dst_hue": 44,
+  "src_sat": 0.0,
+  "dst_sat": 1.0
+ },
+ {
+  "identity": 57.886941204605904,
+  "grey_max_x_tint": 44.85443175019151,
+  "_tint": [
+   321,
+   232,
+   203
+  ],
+  "grey_luma_x_tint": 44.85443175019151,
+  "colorize": 10.116955100613437,
+  "_colorize_hs": [
+   15,
+   1.0
+  ],
+  "gradient_map": 1.4429118569552617,
+  "channel_perm": 57.886941204605904,
+  "_perm": "RGB",
+  "linear_3x3": 23.62904875332157,
+  "src": "star_grey",
+  "dst": "star_red2.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/star_red2.png",
+  "d": 0.007,
+  "corr": 0.978,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 0,
+  "dst_hue": 15,
+  "src_sat": 0.0,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 74.99783718184624,
+  "grey_max_x_tint": 49.28190546405409,
+  "_tint": [
+   288,
+   211,
+   130
+  ],
+  "grey_luma_x_tint": 49.28190546405409,
+  "colorize": 48.38895265233397,
+  "_colorize_hs": [
+   25,
+   0.94
+  ],
+  "gradient_map": 17.975356482667493,
+  "channel_perm": 74.99783718184624,
+  "_perm": "RGB",
+  "linear_3x3": 37.41189448380991,
+  "src": "star_grey",
+  "dst": "dust_star04.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/dust_star04.png",
+  "d": 0.009,
+  "corr": 0.963,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 26,
+  "src_sat": 0.0,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 73.10314207507669,
+  "grey_max_x_tint": 45.63889800035393,
+  "_tint": [
+   130,
+   207,
+   288
+  ],
+  "grey_luma_x_tint": 45.63889800035393,
+  "colorize": 50.39815187081656,
+  "_colorize_hs": [
+   206,
+   0.94
+  ],
+  "gradient_map": 15.591123232119669,
+  "channel_perm": 73.10314207507669,
+  "_perm": "RGB",
+  "linear_3x3": 37.336758193460476,
+  "src": "star_grey",
+  "dst": "dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/아이린/dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "d": 0.009,
+  "corr": 0.963,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 207,
+  "src_sat": 0.0,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 39.21372507439976,
+  "grey_max_x_tint": 35.712904185927755,
+  "_tint": [
+   224,
+   224,
+   254
+  ],
+  "grey_luma_x_tint": 35.712904185927755,
+  "colorize": 41.79244711235761,
+  "_colorize_hs": [
+   245,
+   0.36
+  ],
+  "gradient_map": 22.113758448097823,
+  "channel_perm": 39.21372507439976,
+  "_perm": "RGB",
+  "linear_3x3": 24.256825813343916,
+  "src": "star_grey",
+  "dst": "flare00_00.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/flare00_00.png",
+  "d": 0.015,
+  "corr": 0.922,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 0,
+  "dst_hue": 241,
+  "src_sat": 0.0,
+  "dst_sat": 0.06
+ },
+ {
+  "identity": 121.56408171269493,
+  "hue_rotate": 59.74971984613828,
+  "_dh_deg": 187,
+  "grey_max_x_tint": 59.18137944512712,
+  "_tint": [
+   81,
+   154,
+   217
+  ],
+  "grey_luma_x_tint": 45.62149745723148,
+  "colorize": 58.108580082266506,
+  "_colorize_hs": [
+   205,
+   0.94
+  ],
+  "gradient_map": 16.585935390414388,
+  "channel_perm": 54.193425844769784,
+  "_perm": "BGR",
+  "linear_3x3": 29.656448240540637,
+  "src": "star_red2",
+  "dst": "dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/아이린/dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "d": 0.002,
+  "corr": 0.988,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 15,
+  "dst_hue": 207,
+  "src_sat": 0.7,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 57.886941204605904,
+  "grey_max_x_tint": 44.959366251589344,
+  "_tint": [
+   190,
+   190,
+   190
+  ],
+  "grey_luma_x_tint": 0.2673970586728303,
+  "gradient_map": 1.1299737534696679,
+  "channel_perm": 57.886941204605904,
+  "_perm": "RGB",
+  "linear_3x3": 0.14605293843583994,
+  "src": "star_red2",
+  "dst": "star_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/star_grey.png",
+  "d": 0.007,
+  "corr": 0.978,
+  "alpha_same": true,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 15,
+  "dst_hue": 0,
+  "src_sat": 0.7,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 68.54871688037181,
+  "hue_rotate": 64.3403760070213,
+  "_dh_deg": 230,
+  "grey_max_x_tint": 39.92456313024813,
+  "_tint": [
+   168,
+   167,
+   189
+  ],
+  "grey_luma_x_tint": 34.732290614171056,
+  "colorize": 41.15564212179352,
+  "_colorize_hs": [
+   245,
+   0.35
+  ],
+  "gradient_map": 23.058519656408844,
+  "channel_perm": 61.060470316145846,
+  "_perm": "GBR",
+  "linear_3x3": 25.046870794208317,
+  "src": "star_red2",
+  "dst": "flare00_00.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/flare00_00.png",
+  "d": 0.015,
+  "corr": 0.934,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 15,
+  "dst_hue": 241,
+  "src_sat": 0.7,
+  "dst_sat": 0.06
+ },
+ {
+  "identity": 124.12204549210678,
+  "hue_rotate": 0.9629871557308932,
+  "_dh_deg": 180,
+  "grey_max_x_tint": 51.44784551376118,
+  "_tint": [
+   107,
+   180,
+   255
+  ],
+  "grey_luma_x_tint": 50.9095020972449,
+  "colorize": 16.76595420218804,
+  "_colorize_hs": [
+   205,
+   0.96
+  ],
+  "gradient_map": 2.6358188228735213,
+  "channel_perm": 31.948394050574535,
+  "_perm": "BGR",
+  "linear_3x3": 0.9498132303203557,
+  "src": "dust_star04",
+  "dst": "dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/아이린/dust_star05-CAB-176274ec83bf79c95fa843d7f7009cce-791387150789407343.png",
+  "d": 0.0,
+  "corr": 1.0,
+  "alpha_same": true,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 26,
+  "dst_hue": 207,
+  "src_sat": 0.52,
+  "dst_sat": 0.52
+ },
+ {
+  "identity": 77.23867107747532,
+  "grey_max_x_tint": 15.766422017550518,
+  "_tint": [
+   222,
+   222,
+   222
+  ],
+  "grey_luma_x_tint": 35.098908537804675,
+  "gradient_map": 5.604145898456758,
+  "channel_perm": 77.23867107747532,
+  "_perm": "RGB",
+  "linear_3x3": 6.745150567235641,
+  "src": "dust_star04",
+  "dst": "star_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/star_grey.png",
+  "d": 0.009,
+  "corr": 0.974,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 26,
+  "dst_hue": 0,
+  "src_sat": 0.52,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 79.23466018128929,
+  "hue_rotate": 75.17600562787953,
+  "_dh_deg": 208,
+  "grey_max_x_tint": 31.555013772749444,
+  "_tint": [
+   196,
+   195,
+   222
+  ],
+  "grey_luma_x_tint": 47.904752568890416,
+  "colorize": 56.38601594358351,
+  "_colorize_hs": [
+   244,
+   0.47
+  ],
+  "gradient_map": 17.52007149979515,
+  "channel_perm": 70.24342364066358,
+  "_perm": "GBR",
+  "linear_3x3": 21.687650315903806,
+  "src": "dust_star04",
+  "dst": "flare00_00.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/flare00_00.png",
+  "d": 0.016,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 26,
+  "dst_hue": 241,
+  "src_sat": 0.52,
+  "dst_sat": 0.06
+ },
+ {
+  "identity": 109.30731956187469,
+  "grey_max_x_tint": 62.48252539767297,
+  "_tint": [
+   245,
+   245,
+   245
+  ],
+  "grey_luma_x_tint": 72.31518053420595,
+  "gradient_map": 31.907179775235658,
+  "channel_perm": 109.30664952575462,
+  "_perm": "BRG",
+  "linear_3x3": 52.97761998705954,
+  "src": "ring03_01_6",
+  "dst": "ROUND-CAB-90dfe3c296b38acf258c8d429f108252-10889238829615300382.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로디/ROUND-CAB-90dfe3c296b38acf258c8d429f108252-10889238829615300382.png",
+  "d": 0.06,
+  "corr": 0.918,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 39,
+  "dst_hue": 120,
+  "src_sat": 0.52,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 111.45702270750863,
+  "grey_max_x_tint": 50.79953571048791,
+  "_tint": [
+   122,
+   164,
+   186
+  ],
+  "grey_luma_x_tint": 50.39783151029521,
+  "colorize": 111.46799122384762,
+  "_colorize_hs": [
+   201,
+   0.48
+  ],
+  "gradient_map": 29.03182155040393,
+  "channel_perm": 111.38371173258882,
+  "_perm": "BGR",
+  "linear_3x3": 46.4788603214735,
+  "src": "attack_target_node",
+  "dst": "Mystery_Sign_03-CAB-7cd8268099ee6b792563b1b2e05a24bf-8727907982462643490.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/안나/Mystery_Sign_03-CAB-7cd8268099ee6b792563b1b2e05a24bf-8727907982462643490.png",
+  "d": 0.059,
+  "corr": 0.978,
+  "alpha_same": false,
+  "size": [
+   64,
+   64
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 50,
+  "dst_hue": 201,
+  "src_sat": 0.1,
+  "dst_sat": 0.3
+ },
+ {
+  "identity": 124.64338298730533,
+  "grey_max_x_tint": 6.3920381380046924,
+  "_tint": [
+   256,
+   256,
+   256
+  ],
+  "grey_luma_x_tint": 25.3090359602086,
+  "gradient_map": 4.711011467149165,
+  "channel_perm": 124.64338298730533,
+  "_perm": "RGB",
+  "linear_3x3": 4.710918418459079,
+  "src": "EventGachaEffect1",
+  "dst": "simpleFlash_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/simpleFlash_01.png",
+  "d": 0.027,
+  "corr": 0.992,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 125.77291659860398,
+  "grey_max_x_tint": 53.11907886258512,
+  "_tint": [
+   101,
+   101,
+   101
+  ],
+  "grey_luma_x_tint": 45.10900015338388,
+  "gradient_map": 28.3735007353986,
+  "channel_perm": 125.77291659860398,
+  "_perm": "RGB",
+  "linear_3x3": 30.582057119370617,
+  "src": "EventGachaEffect1",
+  "dst": "glow_ball2_grey.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glow_ball2_grey.png",
+  "d": 0.032,
+  "corr": 0.987,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 127.89335965718557,
+  "grey_max_x_tint": 4.090089502569846,
+  "_tint": [
+   256,
+   256,
+   256
+  ],
+  "grey_luma_x_tint": 24.012543204749985,
+  "gradient_map": 3.2492972877588805e-13,
+  "channel_perm": 127.89335965718557,
+  "_perm": "RGB",
+  "linear_3x3": 5.582377663586493e-14,
+  "src": "EventGachaEffect1",
+  "dst": "basic_circle_001.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Resources/_effect/pixie/texture/basic_circle_001.png",
+  "d": 0.035,
+  "corr": 0.986,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 50,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 152.81501168184093,
+  "hue_rotate": 36.381284671859646,
+  "_dh_deg": 145,
+  "grey_max_x_tint": 39.89016656880836,
+  "_tint": [
+   96,
+   210,
+   246
+  ],
+  "grey_luma_x_tint": 35.62105500786816,
+  "colorize": 31.30307427476312,
+  "_colorize_hs": [
+   194,
+   0.89
+  ],
+  "gradient_map": 19.276164856535075,
+  "channel_perm": 37.04214418736983,
+  "_perm": "BGR",
+  "linear_3x3": 20.331793761446836,
+  "src": "EventGachaEffect1",
+  "dst": "eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/마들렌/eff_star_001-CAB-18fb3deba1dcbf7d8bfd026b9403882a-12551627497439795989.png",
+  "d": 0.039,
+  "corr": 0.987,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   16,
+   16
+  ],
+  "src_hue": 50,
+  "dst_hue": 194,
+  "src_sat": 0.98,
+  "dst_sat": 0.89
+ },
+ {
+  "identity": 101.08239943653194,
+  "hue_rotate": 90.02683727600558,
+  "_dh_deg": 350,
+  "grey_max_x_tint": 77.73098634173776,
+  "_tint": [
+   157,
+   125,
+   62
+  ],
+  "grey_luma_x_tint": 69.20394462523042,
+  "colorize": 79.8665636234919,
+  "_colorize_hs": [
+   40,
+   0.8
+  ],
+  "gradient_map": 42.033840027786134,
+  "channel_perm": 101.08239943653194,
+  "_perm": "RGB",
+  "linear_3x3": 44.559596799880865,
+  "src": "EventGachaEffect1",
+  "dst": "ch2_spark_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/ch2_spark_01.png",
+  "d": 0.047,
+  "corr": 0.971,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 40,
+  "src_sat": 0.98,
+  "dst_sat": 0.43
+ },
+ {
+  "identity": 155.45520489516818,
+  "hue_rotate": 43.02659569631415,
+  "_dh_deg": 171,
+  "grey_max_x_tint": 56.813390887705935,
+  "_tint": [
+   98,
+   140,
+   230
+  ],
+  "grey_luma_x_tint": 48.52392340980517,
+  "colorize": 33.59470943277496,
+  "_colorize_hs": [
+   221,
+   0.82
+  ],
+  "gradient_map": 25.555322422319882,
+  "channel_perm": 65.22350291943019,
+  "_perm": "BGR",
+  "linear_3x3": 28.117810680159803,
+  "src": "EventGachaEffect1",
+  "dst": "max_shock_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/max_shock_02.png",
+  "d": 0.054,
+  "corr": 0.984,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   128,
+   128
+  ],
+  "src_hue": 50,
+  "dst_hue": 221,
+  "src_sat": 0.98,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 158.0116163911645,
+  "hue_rotate": 54.4948874733473,
+  "_dh_deg": 151,
+  "grey_max_x_tint": 54.06407903645333,
+  "_tint": [
+   60,
+   164,
+   214
+  ],
+  "grey_luma_x_tint": 46.606525505199755,
+  "colorize": 51.43285052664225,
+  "_colorize_hs": [
+   199,
+   0.91
+  ],
+  "gradient_map": 35.431878108305234,
+  "channel_perm": 62.92160970501334,
+  "_perm": "BGR",
+  "linear_3x3": 35.63838433407943,
+  "src": "EventGachaEffect1",
+  "dst": "glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/로시난테/glow_ball_blue-CAB-252c16829208c6d49f12b58e111a4a59-14213373103442922619.png",
+  "d": 0.058,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 199,
+  "src_sat": 0.98,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 105.749876795458,
+  "grey_max_x_tint": 56.98903146632485,
+  "_tint": [
+   185,
+   185,
+   185
+  ],
+  "grey_luma_x_tint": 49.98100153496373,
+  "gradient_map": 46.63339763793941,
+  "channel_perm": 105.73816470156596,
+  "_perm": "GRB",
+  "linear_3x3": 46.50950955102573,
+  "src": "EventGachaEffect1",
+  "dst": "smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/네이즈/smoke06-CAB-02df8cd06c4eea8b22a7b0539da6b207-8439322593293594121.png",
+  "d": 0.058,
+  "corr": 0.923,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   64,
+   64
+  ],
+  "src_hue": 50,
+  "dst_hue": 120,
+  "src_sat": 0.98,
+  "dst_sat": 0.0
+ },
+ {
+  "identity": 127.54668342090524,
+  "hue_rotate": 61.26504160010561,
+  "_dh_deg": 79,
+  "grey_max_x_tint": 59.18538232323649,
+  "_tint": [
+   60,
+   214,
+   79
+  ],
+  "grey_luma_x_tint": 53.60745273093482,
+  "colorize": 57.4530874321659,
+  "_colorize_hs": [
+   127,
+   0.91
+  ],
+  "gradient_map": 41.07356171723082,
+  "channel_perm": 100.64643442673612,
+  "_perm": "BRG",
+  "linear_3x3": 41.10582421987514,
+  "src": "EventGachaEffect1",
+  "dst": "glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove/일러스트/픽시/오리지널/율리아/glow_ball_green-CAB-70a450d54ab8087cac90bc1133aa4405-14617855945888315794.png",
+  "d": 0.059,
+  "corr": 0.975,
+  "alpha_same": false,
+  "size": [
+   32,
+   32
+  ],
+  "dst_size": [
+   32,
+   32
+  ],
+  "src_hue": 50,
+  "dst_hue": 127,
+  "src_sat": 0.98,
+  "dst_sat": 0.7
+ },
+ {
+  "identity": 170.10515087433015,
+  "hue_rotate": 165.127722670648,
+  "_dh_deg": 81,
+  "grey_max_x_tint": 62.16634117801042,
+  "_tint": [
+   53,
+   63,
+   93
+  ],
+  "grey_luma_x_tint": 59.5167364282572,
+  "colorize": 166.9232461310857,
+  "_colorize_hs": [
+   225,
+   0.56
+  ],
+  "gradient_map": 33.22097608706316,
+  "channel_perm": 168.56741597171262,
+  "_perm": "RBG",
+  "linear_3x3": 40.48943865550954,
+  "src": "battle_bottom_circle_02",
+  "dst": "glowring02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glowring02.png",
+  "d": 0.02,
+  "corr": 0.934,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 146,
+  "dst_hue": 225,
+  "src_sat": 0.98,
+  "dst_sat": 0.32
+ },
+ {
+  "identity": 173.72210689659525,
+  "hue_rotate": 163.3459484934275,
+  "_dh_deg": 214,
+  "grey_max_x_tint": 62.17179520503905,
+  "_tint": [
+   95,
+   55,
+   55
+  ],
+  "grey_luma_x_tint": 59.58988228047667,
+  "colorize": 166.20934769548697,
+  "_colorize_hs": [
+   0,
+   0.53
+  ],
+  "gradient_map": 33.35576815657472,
+  "channel_perm": 170.12954654908262,
+  "_perm": "GRB",
+  "linear_3x3": 40.822643653211955,
+  "src": "battle_bottom_circle_02",
+  "dst": "glowring01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/glowring01.png",
+  "d": 0.02,
+  "corr": 0.937,
+  "alpha_same": false,
+  "size": [
+   128,
+   128
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 146,
+  "dst_hue": 0,
+  "src_sat": 0.98,
+  "dst_sat": 0.31
+ },
+ {
+  "identity": 63.17269922589386,
+  "hue_rotate": 38.720113543056,
+  "_dh_deg": 144,
+  "grey_max_x_tint": 25.74160962818143,
+  "_tint": [
+   221,
+   153,
+   233
+  ],
+  "grey_luma_x_tint": 25.981733761173384,
+  "colorize": 39.10978148431687,
+  "_colorize_hs": [
+   291,
+   0.51
+  ],
+  "gradient_map": 22.674965428617487,
+  "channel_perm": 36.584065130504825,
+  "_perm": "BRG",
+  "linear_3x3": 23.913022138708634,
+  "src": "vr_bottom",
+  "dst": "showroom_bg_flare01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.E/마스터 오브 이터니티_1.0.12_APKPure/assets/Texture2D/showroom_bg_flare01.png",
+  "d": 0.037,
+  "corr": 0.996,
+  "alpha_same": false,
+  "size": [
+   512,
+   512
+  ],
+  "dst_size": [
+   88,
+   88
+  ],
+  "src_hue": 147,
+  "dst_hue": 291,
+  "src_sat": 0.64,
+  "dst_sat": 0.51
+ },
+ {
+  "identity": 129.54273884885714,
+  "hue_rotate": 15.009369803060006,
+  "_dh_deg": 197,
+  "grey_max_x_tint": 50.75619285969683,
+  "_tint": [
+   242,
+   200,
+   120
+  ],
+  "grey_luma_x_tint": 53.9597538243187,
+  "colorize": 21.696579306838025,
+  "_colorize_hs": [
+   31,
+   0.69
+  ],
+  "gradient_map": 6.316752829007586,
+  "channel_perm": 24.625534371286037,
+  "_perm": "BGR",
+  "linear_3x3": 7.3007581442261165,
+  "src": "hangar effect_01",
+  "dst": "suits remodel effect_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/suits remodel effect_01.png",
+  "d": 0.01,
+  "corr": 0.998,
+  "alpha_same": false,
+  "size": [
+   346,
+   352
+  ],
+  "dst_size": [
+   288,
+   293
+  ],
+  "src_hue": 202,
+  "dst_hue": 39,
+  "src_sat": 0.9,
+  "dst_sat": 0.75
+ },
+ {
+  "identity": 139.06826943192726,
+  "hue_rotate": 17.291170117219874,
+  "_dh_deg": 197,
+  "grey_max_x_tint": 50.17967650992522,
+  "_tint": [
+   241,
+   197,
+   106
+  ],
+  "grey_luma_x_tint": 56.563025278209786,
+  "colorize": 21.060187588302078,
+  "_colorize_hs": [
+   33,
+   0.71
+  ],
+  "gradient_map": 8.390022953220948,
+  "channel_perm": 26.272903805567925,
+  "_perm": "BGR",
+  "linear_3x3": 9.536211680774278,
+  "src": "hangar effect_02",
+  "dst": "suits remodel effect_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/suits remodel effect_02.png",
+  "d": 0.013,
+  "corr": 0.995,
+  "alpha_same": false,
+  "size": [
+   222,
+   221
+  ],
+  "dst_size": [
+   185,
+   184
+  ],
+  "src_hue": 204,
+  "dst_hue": 40,
+  "src_sat": 0.92,
+  "dst_sat": 0.76
+ },
+ {
+  "identity": 129.46611489327165,
+  "hue_rotate": 13.510904298283721,
+  "_dh_deg": 164,
+  "grey_max_x_tint": 57.875251441803336,
+  "_tint": [
+   117,
+   211,
+   268
+  ],
+  "grey_luma_x_tint": 51.70735017299004,
+  "colorize": 20.65878906951195,
+  "_colorize_hs": [
+   195,
+   0.82
+  ],
+  "gradient_map": 7.042565570577602,
+  "channel_perm": 22.94561889639807,
+  "_perm": "BGR",
+  "linear_3x3": 7.4052404643451295,
+  "src": "suits remodel effect_01",
+  "dst": "hangar effect_01.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/hangar effect_01.png",
+  "d": 0.01,
+  "corr": 0.998,
+  "alpha_same": false,
+  "size": [
+   288,
+   293
+  ],
+  "dst_size": [
+   346,
+   352
+  ],
+  "src_hue": 39,
+  "dst_hue": 202,
+  "src_sat": 0.75,
+  "dst_sat": 0.9
+ },
+ {
+  "identity": 139.22383459630987,
+  "hue_rotate": 15.835628306305843,
+  "_dh_deg": 164,
+  "grey_max_x_tint": 57.411592594313504,
+  "_tint": [
+   101,
+   203,
+   269
+  ],
+  "grey_luma_x_tint": 52.08002630886657,
+  "colorize": 20.070921696946275,
+  "_colorize_hs": [
+   197,
+   0.85
+  ],
+  "gradient_map": 9.532281347204227,
+  "channel_perm": 24.19052462792143,
+  "_perm": "BGR",
+  "linear_3x3": 10.498145190486945,
+  "src": "suits remodel effect_02",
+  "dst": "hangar effect_02.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/hangar effect_02.png",
+  "d": 0.013,
+  "corr": 0.995,
+  "alpha_same": false,
+  "size": [
+   185,
+   184
+  ],
+  "dst_size": [
+   222,
+   221
+  ],
+  "src_hue": 40,
+  "dst_hue": 204,
+  "src_sat": 0.76,
+  "dst_sat": 0.92
+ },
+ {
+  "identity": 216.92639668502792,
+  "hue_rotate": 41.01160010107702,
+  "_dh_deg": 177,
+  "grey_max_x_tint": 38.15299463879132,
+  "_tint": [
+   1,
+   221,
+   197
+  ],
+  "grey_luma_x_tint": 39.6661024908978,
+  "colorize": 45.79675182057153,
+  "_colorize_hs": [
+   174,
+   0.99
+  ],
+  "gradient_map": 20.534601257365498,
+  "channel_perm": 112.29985669804958,
+  "_perm": "GRB",
+  "linear_3x3": 12.8246255862475,
+  "src": "mark_lock_enemy",
+  "dst": "mark_lock_player.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/mark_lock_player.png",
+  "d": 0.008,
+  "corr": 0.997,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 357,
+  "dst_hue": 173,
+  "src_sat": 1.0,
+  "dst_sat": 0.99
+ },
+ {
+  "identity": 216.92639668502792,
+  "hue_rotate": 44.325172939169335,
+  "_dh_deg": 183,
+  "grey_max_x_tint": 11.272795148238343,
+  "_tint": [
+   255,
+   1,
+   15
+  ],
+  "grey_luma_x_tint": 16.11915487937788,
+  "colorize": 11.146980660081203,
+  "_colorize_hs": [
+   357,
+   1.0
+  ],
+  "gradient_map": 7.817595689436013,
+  "channel_perm": 112.29985669804958,
+  "_perm": "GRB",
+  "linear_3x3": 7.466695814699044,
+  "src": "mark_lock_player",
+  "dst": "mark_lock_enemy.png",
+  "dst_path": "C:/Users/SungHa/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/두루미/ExportedProject/Assets/Texture2D/mark_lock_enemy.png",
+  "d": 0.008,
+  "corr": 0.997,
+  "alpha_same": false,
+  "size": [
+   256,
+   256
+  ],
+  "dst_size": [
+   256,
+   256
+  ],
+  "src_hue": 173,
+  "dst_hue": 357,
+  "src_sat": 0.99,
+  "dst_sat": 1.0
+ }
+]

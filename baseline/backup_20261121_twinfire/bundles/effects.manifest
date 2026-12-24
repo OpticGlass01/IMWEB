@@ -1,0 +1,109 @@
+ManifestFileVersion: 0
+CRC: 1270654629
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6c02efb7c2a756522ea97fdbff48a189
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c7137392ea1a56954ad9da61a8b6664b
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: a8d434216704e664fb61ca7ff66599fd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d6ce45b2a7176adc2e152cedc2fd6252, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 582350477757f5147baa3fe177ea6450, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 64641e78e876e8043b3537915b5c01cf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7418c7f88f14a2df9451bc1488734ddb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 706147b7bd52ea06e41ecd0c28b1c7a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a4b7001cada409d6cae21b53f33c2e22, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 168102fc4bf0a2058ddf9bd5b9585f21, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+Assets:
+- Assets/fx_battle/Custom/knockback_hit.prefab
+- Assets/fx_battle/Custom/purple_laser_heavy.prefab
+- Assets/fx_battle/Avatar/GameObject/mp_drop.prefab
+- Assets/fx_battle/Custom/purple_laser.prefab
+- Assets/fx_battle/Custom/arc_laser.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_action_purple.prefab
+- Assets/fx_battle/Custom/424_missile_attack_action.prefab
+- Assets/fx_battle/Custom/ref_hit/hit_red_laser_sparkle.prefab
+- Assets/fx_battle/Avatar/GameObject/784_bullet_attack_action.prefab
+- Assets/fx_battle/Avatar/GameObject/dash_ally_sonic_boom.prefab
+- Assets/fx_battle/Custom/big_spike_hit_orange.prefab
+- Assets/laser/laser_beam.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_hit_orange.prefab
+- Assets/missile/missile_02.prefab
+- Assets/fx_battle/Avatar/GameObject/death_suit_boss.prefab
+- Assets/laser/laser_beam_purple.prefab
+- Assets/ult_hand/hand_attack.prefab
+- Assets/fx_battle/Avatar/GameObject/dash_enemy_sonic_boom.prefab
+- Assets/fx_battle/Avatar/GameObject/784_bullet_attack_projectile.prefab
+- Assets/fx_battle/Avatar/GameObject/booster_ally.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_hit.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_hit_purple.prefab
+- Assets/fx_battle/Avatar/GameObject/306_melee_attack_action.prefab
+- Assets/fx_battle/Avatar/GameObject/level_up.prefab
+- Assets/laser/laser_beam_orange.prefab
+- Assets/fx_battle/Avatar/GameObject/mp_apply.prefab
+- Assets/fx_battle/Avatar/GameObject/battle_check_off.prefab
+- Assets/fx_battle/Avatar/GameObject/dash_ally_booster.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_action_red.prefab
+- Assets/fx_battle/Avatar/GameObject/204_melee_attack_action.prefab
+- Assets/fx_battle/Avatar/GameObject/battle_check_on.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_action_orange.prefab
+- Assets/1184suit/GameObject/1184_beam_attack_action.prefab
+- Assets/fx_battle/Avatar/GameObject/708_melee_attack_action.prefab
+- Assets/fx_battle/Avatar/GameObject/dash_enemy_booster.prefab
+- Assets/ult_hand/hand_charge.prefab
+- Assets/fx_battle/Custom/ref_hit/hit_blue_beam_sparkle.prefab
+- Assets/fx_battle/Avatar/GameObject/hp_script_healing_hit.prefab
+- Assets/fx_battle/Custom/1184_beam_attack_hit_red.prefab
+- Assets/fx_battle/Custom/big_x_burst_orange.prefab
+- Assets/fx_battle/Custom/424_missile_attack_hit.prefab
+- Assets/fx_battle/Custom/purple_laser_hit.prefab
+- Assets/fx_battle/Avatar/GameObject/death_suit.prefab
+- Assets/laser/laser_beam_red.prefab
+- Assets/fx_battle/Avatar/GameObject/booster_enemy.prefab
+- Assets/fx_battle/Avatar/GameObject/784_bullet_attack_hit.prefab
+- Assets/fx_battle/Custom/big_fire_explosion.prefab
+- Assets/fx_battle/Custom/424_missile_attack_hit_alt.prefab
+Dependencies: []

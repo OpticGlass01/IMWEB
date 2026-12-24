@@ -1,0 +1,237 @@
+
+== PAIR dash_ally_sonic_boom|dash_enemy_sonic_boom
+   Particle System {'tex': ['glowring02', 'glowring01']}
+   Particle System/Particle System {'color': [[255, 255, 255, 162], [255, 208, 173, 162]]}
+   Particle System/dash_sonic_boom {'colorOverLife': [{'grad': {'c': [[0, [77, 115, 255]], [100, [81, 58, 255]]], 'a': [[0, 0], [3, 255], [25, 255], [51, 56], [100, 0]]}}, {'grad': {'c': [[0, [255, 0, 0]], [44, [255, 69, 0]]], 'a': [[0, 0], [9, 255], [75, 202], [100, 0]]}}]}
+   Particle System/dust {'shape': [{'type': 'ConeShell', 'radius': 0.2, 'angle': 31.04, 'box': [1.0, 1.0, 1.0], 'randomDir': False}, {'type': 'ConeShell', 'radius': 0.6, 'angle': 21.89, 'box': [1.0, 1.0, 1.0], 'randomDir': False}], 'size': [[0.5, 0.8], [1.0, 0.8]], 'speed': [6.76, 4.0], 'tex': ['glow_ball3_blue', 'glow_point3_yellow']}
+   Particle System/dust02 {'tex': ['glow_ball3_blue', 'glow_point3_yellow']}
+
+== PAIR dash_ally_booster|dash_enemy_booster
+   dash_X_booster {'tex': ['back fire01', 'back fire02']}
+   dash_X_booster/Particle System {'color': [[66, 83, 255, 255], [255, 66, 66, 255]]}
+   dash_X_booster/Particle System {'tex': ['back fire01', 'back fire02']}
+
+== PAIR booster_ally|booster_enemy
+   Top Glow {'color': [[84, 219, 255, 255], [255, 84, 88, 255]], 'life': [[0.2, 0.15], [0.25, 0.15]], 'r.velocityScale': [0.28, 0.26], 'shape': [{'type': 'Sphere', 'radius': 0.06, 'angle': 25.0, 'box': [1.0, 1.0, 1.0], 'randomDir': False}, {'type': 'Sphere', 'radius': 0.1, 'angle': 25.0, 'box': [1.0, 1.0, 1.0], 'randomDir': False}], 'size': [0.7, 1.18], 'sizeOverLife': [{'curve': [0.583, 0.689, 0.173]}, {'curve': [1.0, 0.808, 0.065]}]}
+   Top Glow/Top Spark booster_ally
+   Top Glow/shockwave booster_ally
+   Top Spark booster_enemy
+
+== PAIR death_suit|death_suit_boss
+   fireExplosion {'duration': [1.5, 2.5], 'size': [15.0, 30.0]}
+   fireExplosion/Particle System death_suit_boss
+   fireExplosion/arrowSparks {'bursts': [[[0.0, 25]], [[0.0, 20]]]}
+   fireExplosion/arrowSparks02 death_suit_boss
+   fireExplosion/explosion death_suit
+   fireExplosion/explosionShockwave {}
+   fireExplosion/innerFire {'life': [[0.4, 0.6], [0.8, 0.6]], 'size': [[2.0, 3.0], [2.5, 3.5]], 'velocity': [None, [0.0, 1.0, 0.0, 'Local']]}
+   fireExplosion/smoke {'duration': [1.0, 2.0], 'life': [[0.9, 1.2], [2.0, 1.2]]}
+   fireExplosion/sparks {'delay': [0.0, 0.2]}
+
+== DONOR TEXTURES -> uncovered same-shape variants (thr 0.05)
+  784_effect_1           hue=0 users=prefab_model  variants=493 normal_tex 1.png(h240 d0.000) | 202_normal_tex 1.png(h240 d0.000) | basic_white.png(h0 d0.000) | white.png(h0 d0.000) | abc_list_divider_mtrl_alpha.(h0 d0.000) | abc_list_longpressed_holo.9.(h195 d0.000)
+  784_effect_2           hue=137 users=prefab_model  variants=0 
+  Default-Particle       hue=16 users=Scene_Main,booster_ally,booster_enemy,effect_pixie_wake_up_0  variants=5 glow_point2_yellow-CAB-0f6da(h28 d0.035) | glow_ball1_purple-CAB-169964(h276 d0.037) | glow_ball_green-CAB-70a450d5(h127 d0.039) | glow_ball_blue-CAB-252c16829(h199 d0.040) | shockwave02_02-CAB-02df8cd06(h120 d0.047)
+  Dust01_red_01          hue=17 users=effect_pixie_wake_up_001  variants=144 Dust01_red_01-CAB-02df8cd06c(h16 d0.000) | Dust01_Blue_01-CAB-176274ec8(h216 d0.000) | Dust01_red-CAB-590856e55521a(h22 d0.029) | scale_002.png(h0 d0.036) | abc_ab_share_pack_mtrl_alpha(h0 d0.036) | abc_btn_check_to_on_mtrl_000(h0 d0.036)
+  Flare03                hue=215 users=Scene_GachaDirection,gacha_effect_02  variants=0 
+  Flare_Blue_02          hue=215 users=mp_apply  variants=0 
+  Flare_Line_03          hue=42 users=level_up  variants=1 Flare_Line_01-CAB-f93dc2d964(h355 d0.043)
+  Flare_Line_white       hue=120 users=effect_pixie_wake_up_001  variants=1 Flare_Line_01-CAB-f93dc2d964(h355 d0.029)
+  Flare_spark_01         hue=214 users=mp_apply  variants=0 
+  Real_Smoke_VFX         hue=300 users=death_suit,death_suit_boss  variants=0 
+  Smoke04_32f            hue=None users=gacha_container_01  variants=0 
+  Soap_Bubble_001        hue=0 users=effect_pixie_wake_up_001  variants=0 
+  WallofFire001          hue=33 users=204_melee_attack_action,dash_ally_sonic_boom,dash_enemy_soni  variants=1 attack_target_node.png(h50 d0.002)
+  aw_explosion_05        hue=306 users=784_bullet_attack_hit  variants=2 aw_explosion_05_gray.png(h0 d0.000) | aw_explosion_04-CAB-36f7016d(h32 d0.019)
+  back fire01            hue=213 users=dash_ally_booster  variants=0 
+  back fire02            hue=356 users=dash_enemy_booster  variants=0 
+  basic_circle_001       hue=0 users=effect_pixie_wake_up_001  variants=1 glow_ball3_grey-CAB-059fa0a8(h0 d0.048)
+  basic_circle_002       hue=0 users=effect_pixie_wake_up_001  variants=0 
+  beam                   hue=313 users=784_bullet_attack_projectile  variants=147 btn_arrow_gcs_48.png(h0 d0.045) | btn_arrow_gcs_72.png(h0 d0.045) | cf_btn_more_best.png(h0 d0.045) | abc_scrubber_track_mtrl_alph(h0 d0.045) | max_op_01-CAB-29b10d14de1404(h216 d0.045) | dust_star04.png(h26 d0.046)
+  ch2_spark_01           hue=40 users=gacha_container_01  variants=0 
+  dust_star01            hue=240 users=effect_pixie_wake_up_001,hp_script_healing_hit  variants=3 glow_ball_blue-CAB-252c16829(h199 d0.045) | glow_ball_green-CAB-70a450d5(h127 d0.045) | glow_point2_yellow-CAB-0f6da(h28 d0.049)
+  eff_star_002           hue=203 users=hp_script_healing_hit  variants=6 max_particle_03-CAB-b69e37a1(h31 d0.028) | max_particle_01-CAB-90dfe3c2(h211 d0.028) | max_particle_02_gray.png(h0 d0.028) | glow_ball1_purple-CAB-169964(h276 d0.044) | glow_ball_green-CAB-70a450d5(h127 d0.047) | glow_ball_blue-CAB-252c16829(h199 d0.048)
+  flare00_00             hue=241 users=Scene_MakingDirection,Scene_SuitEvolveDirection  variants=178 dust_star04.png(h26 d0.016) | dust_star05-CAB-176274ec83bf(h207 d0.016) | electric_spark-CAB-285e5911e(h300 d0.022) | max_op_01-CAB-29b10d14de1404(h216 d0.029) | scale_002.png(h0 d0.031) | abc_ab_share_pack_mtrl_alpha(h0 d0.031)
+  glow_ball1_grey        hue=0 users=784_bullet_attack_action,booster_ally,booster_enemy,death_su  variants=5 glow_ball1_purple-CAB-169964(h276 d0.018) | glow_ball_green-CAB-70a450d5(h127 d0.023) | glow_point2_yellow-CAB-0f6da(h28 d0.024) | glow_ball_blue-CAB-252c16829(h199 d0.025) | eff_star_001-CAB-18fb3deba1d(h194 d0.043)
+  glow_ball2_grey        hue=0 users=dash_ally_booster,dash_enemy_booster  variants=1 glow_ball3_grey-CAB-059fa0a8(h0 d0.042)
+  glow_ball3_blue        hue=228 users=dash_ally_sonic_boom  variants=1 glow_ball3_green-CAB-70a450d(h119 d0.047)
+  glow_ball_blue02       hue=212 users=306_melee_attack_action  variants=6 shockwave_01-CAB-b66f37a11a4(h218 d0.039) | glow_ball_blue-CAB-252c16829(h199 d0.044) | glow_ball_green-CAB-70a450d5(h127 d0.044) | max_bullet_fire_01-CAB-272ef(h12 d0.046) | max_bullet_fire_05-CAB-70a45(h94 d0.047) | glow_ball1_purple-CAB-169964(h276 d0.049)
+  glow_ball_blue03       hue=212 users=Scene_ShowRoom_VR,VR  variants=6 shockwave_01-CAB-b66f37a11a4(h218 d0.039) | glow_ball_blue-CAB-252c16829(h199 d0.044) | glow_ball_green-CAB-70a450d5(h127 d0.044) | max_bullet_fire_01-CAB-272ef(h12 d0.046) | max_bullet_fire_05-CAB-70a45(h94 d0.047) | glow_ball1_purple-CAB-169964(h276 d0.049)
+  glow_blue_001          hue=204 users=mp_drop  variants=0 
+  glow_blue_002_2x1      hue=204 users=mp_drop  variants=0 
+  glow_hot_red           hue=1 users=node  variants=0 
+  glow_point3_yellow     hue=32 users=dash_enemy_sonic_boom  variants=10 shockwave02_02-CAB-02df8cd06(h120 d0.040) | dust_star04.png(h26 d0.042) | dust_star05-CAB-176274ec83bf(h207 d0.042) | suit_306_front.png(h218 d0.044) | item_Anna_battery-CAB-9220ad(h189 d0.046) | glow_point2_yellow-CAB-0f6da(h28 d0.046)
+  glowring01             hue=0 users=dash_enemy_sonic_boom  variants=2 battle_bottom_circle_02.png(h146 d0.020) | glowring_white-CAB-02df8cd06(h0 d0.028)
+  glowring02             hue=225 users=booster_ally,dash_ally_sonic_boom  variants=2 battle_bottom_circle_02.png(h146 d0.020) | glowring_white-CAB-02df8cd06(h0 d0.026)
+  halloween_maineffect   hue=50 users=Scene_BattleRaid,Scene_Main,Scene_Making,SuitRecipeItem  variants=1 eff_star_001-CAB-18fb3deba1d(h194 d0.039)
+  hart01                 hue=60 users=EpiHart02,hart01,hart02,hart03  variants=0 
+  hart02                 hue=0 users=EpiHart02,hart01,hart02,hart03  variants=0 
+  hart03                 hue=316 users=EpiHart02,hart02,hart03  variants=0 
+  hart04                 hue=311 users=EpiHart02,hart02,hart03  variants=0 
+  hart05                 hue=337 users=hart03  variants=0 
+  heal                   hue=0 users=hp_script_healing_hit  variants=0 
+  heart_08               hue=306 users=Showroom_guage  variants=0 
+  hit_3x2                hue=120 users=hart03  variants=142 scale_002.png(h0 d0.038) | abc_ab_share_pack_mtrl_alpha(h0 d0.038) | abc_btn_check_to_on_mtrl_000(h0 d0.038) | abc_btn_check_to_on_mtrl_015(h0 d0.038) | abc_btn_radio_to_on_mtrl_000(h0 d0.038) | abc_btn_radio_to_on_mtrl_015(h0 d0.038)
+  levelup_effect_03      hue=50 users=level_up  variants=1 gl_icon_menu_new.png(h357 d0.043)
+  levelup_text           hue=49 users=level_up  variants=0 
+  max_bullet_fire_04     hue=353 users=784_bullet_attack_hit  variants=1 max_bullet_fire_04_gray.png(h0 d0.000)
+  max_particle_02        hue=352 users=784_bullet_attack_hit  variants=3 max_particle_03-CAB-b69e37a1(h31 d0.000) | max_particle_02_gray.png(h0 d0.000) | max_particle_01-CAB-90dfe3c2(h211 d0.001)
+  max_shock_02           hue=221 users=Scene_GachaDirection,gacha_change_00,gacha_effect_02  variants=5 glow_point2_yellow-CAB-0f6da(h28 d0.016) | eff_star_001-CAB-18fb3deba1d(h194 d0.020) | glow_ball_green-CAB-70a450d5(h127 d0.020) | glow_ball_blue-CAB-252c16829(h199 d0.021) | glow_ball1_purple-CAB-169964(h276 d0.021)
+  passive_light_01       hue=217 users=gacha_change_00,gacha_effect_02  variants=5 glow_ball_blue-CAB-252c16829(h199 d0.035) | glow_ball_green-CAB-70a450d5(h127 d0.036) | glow_ball1_purple-CAB-169964(h276 d0.037) | shockwave_01-CAB-b66f37a11a4(h218 d0.041) | eff_star_001-CAB-18fb3deba1d(h194 d0.048)
+  point_01               hue=47 users=battle_check_on   variants=0 
+  point_02               hue=45 users=battle_check_on   variants=0 
+  point_03               hue=120 users=battle_check_off  variants=0 
+  point_04               hue=120 users=battle_check_off  variants=0 
+  raid_particle_01       hue=211 users=Scene_RaidSelect  variants=1 glow_point2_yellow-CAB-0f6da(h28 d0.039)
+  raid_particle_02       hue=15 users=Scene_RaidSelect  variants=1 glow_point2_yellow-CAB-0f6da(h28 d0.039)
+  sf_round_01            hue=58 users=hp_script_healing_hit  variants=0 
+  shockwave01_03         hue=120 users=hart03  variants=0 
+  shockwave07            hue=132 users=dash_ally_sonic_boom,dash_enemy_sonic_boom  variants=0 
+  shop_effect02          hue=44 users=Scene_ShopAndGacha  variants=5 glow_ball_green-CAB-70a450d5(h127 d0.035) | glow_ball_blue-CAB-252c16829(h199 d0.036) | glow_ball1_purple-CAB-169964(h276 d0.038) | glow_point2_yellow-CAB-0f6da(h28 d0.040) | eff_star_001-CAB-18fb3deba1d(h194 d0.049)
+  simpleArrow_01         hue=0 users=death_suit,death_suit_boss  variants=0 
+  simpleFlash_01         hue=0 users=death_suit,death_suit_boss  variants=6 eff_star_001-CAB-18fb3deba1d(h194 d0.017) | glow_ball1_purple-CAB-169964(h276 d0.037) | glow_point2_yellow-CAB-0f6da(h28 d0.038) | glow_ball_blue-CAB-252c16829(h199 d0.039) | glow_ball_green-CAB-70a450d5(h127 d0.040) | smoke06-CAB-02df8cd06c4eea8b(h120 d0.049)
+  smoke01                hue=0 users=death_suit,death_suit_boss  variants=0 
+  smoke02                hue=0 users=death_suit  variants=0 
+  smoke03                hue=63 users=Scene_MakingDirection,Scene_SuitEvolveDirection,Scene_SuitRe  variants=0 
+  smokyRing_01           hue=0 users=death_suit,death_suit_boss,hp_script_healing_hit  variants=0 
+  star_grey              hue=0 users=Scene_MakingDirection,Scene_SuitEvolveDirection,Scene_SuitUp  variants=187 dust_star04.png(h26 d0.009) | dust_star05-CAB-176274ec83bf(h207 d0.009) | max_op_01-CAB-29b10d14de1404(h216 d0.018) | scale_002.png(h0 d0.021) | abc_ab_share_pack_mtrl_alpha(h0 d0.021) | abc_btn_check_to_on_mtrl_000(h0 d0.021)
+  star_red2              hue=15 users=Scene_SuitUpgrade  variants=185 dust_star04.png(h26 d0.002) | dust_star05-CAB-176274ec83bf(h207 d0.002) | max_op_01-CAB-29b10d14de1404(h216 d0.023) | gl_btn_back_dimmed.png(h0 d0.027) | scale_002.png(h0 d0.029) | abc_ab_share_pack_mtrl_alpha(h0 d0.029)
+  sword_01               hue=120 users=204_melee_attack_action,708_melee_attack_action  variants=0 
+  tex_Heart_02           hue=0 users=Scene_ShowRoom  variants=0 
+  thickFlashAdd_01       hue=0 users=death_suit,death_suit_boss  variants=6 defualt_round-CAB-0f6daa889f(h0 d0.038) | cf_blt_radio_off.png(h0 d0.046) | gl_icon_home_normal.png(h138 d0.047) | gl_icon_home_press.png(h138 d0.047) | gl_icon_write_normal.png(h138 d0.047) | gl_icon_write_press.png(h138 d0.047)
+  vr_ring                hue=142 users=Scene_ShowRoom_VR,VR  variants=1 glowring_white-CAB-02df8cd06(h0 d0.045)
+
+== VERSIONS
+   1012 {'ps': 109, 'roots': 30, 'new_vs_117': [], 'gone_vs_117': ['204_melee_attack_action', '306_melee_attack_action', '708_melee_attack_action', '784_bullet_attack_action', '784_bullet_attack_hit', '784_bullet_attack_projectile', 'GiftItem', 'Scene_BattleRaid', 'Scene_Making', 'Scene_MakingDirection', 'Scene_RaidSelect', 'SuitRecipeItem', 'battle_check_off', 'battle_check_on ', 'hp_script_healing_hit', 'prefab_model'], 'changed_vs_117': ['Scene_ShowRoom', 'Scene_SuitEvolveDirection']}
+   1140 {'ps': 167, 'roots': 41, 'new_vs_117': ['Scene_Laboratory', 'SelectTempleObjectHard', 'eff_laboratory'], 'gone_vs_117': ['204_melee_attack_action', '306_melee_attack_action', '708_melee_attack_action', '784_bullet_attack_action', '784_bullet_attack_hit', '784_bullet_attack_projectile', 'Scene_ShowRoom_VR', 'prefab_model'], 'changed_vs_117': ['Scene_BattleRaid', 'Scene_Main', 'Showroom_guage']}
+   131 {'ps': 154, 'roots': 38, 'new_vs_117': [], 'gone_vs_117': ['204_melee_attack_action', '306_melee_attack_action', '708_melee_attack_action', '784_bullet_attack_action', '784_bullet_attack_hit', '784_bullet_attack_projectile', 'Scene_ShowRoom_VR', 'prefab_model'], 'changed_vs_117': ['Showroom_guage']}
+   181 {'ps': 164, 'roots': 40, 'new_vs_117': ['Scene_Laboratory', 'eff_laboratory'], 'gone_vs_117': ['204_melee_attack_action', '306_melee_attack_action', '708_melee_attack_action', '784_bullet_attack_action', '784_bullet_attack_hit', '784_bullet_attack_projectile', 'Scene_ShowRoom_VR', 'prefab_model'], 'changed_vs_117': ['Showroom_guage']}
+
+== OUR BUNDLE vs ORIGINAL RECIPES (ps_catalog_custom.json)
+  identical      204_melee_attack_action      puch_R/Particle System/Particle Sy <- 204_melee_attack_action/puch_R/Particle System/Par 
+  authored       laser_beam                   muzzle_glow                        <- death_suit_boss/fireExplosion ['colorOverLife', 'duration', 'life', 'max', 'r.lengthScale', 'r.maxSize', 'rate', 'rot', 'scaling', 'size', 'sizeOverLife', 'tex', 'trs']
+  identical      mp_apply                     effect                             <- mp_apply/effect 
+  identical      booster_ally                 Top Glow/shockwave                 <- booster_ally/Top Glow/shockwave 
+  identical      hp_script_healing_hit        rotate/star                        <- hp_script_healing_hit/rotate/star 
+  authored       hand_attack                  dust                               <- death_suit_boss/fireExplosion ['bursts', 'color', 'colorOverLife', 'delay', 'duration', 'life', 'max', 'r.lengthScale', 'r.maxSize', 'scaling', 'shape', 'size', 'sizeOverLife', 'speed', 'tex', 'trs']
+  identical      784_bullet_attack_projectile Particle System                    <- 784_bullet_attack_projectile/Particle System 
+  identical      death_suit                   fireExplosion/explosionShockwave   <- death_suit/fireExplosion/explosionShockwave 
+  authored       knockback_hit                dust_ring                          <- death_suit_boss/fireExplosion/explosionShockwave ['bursts', 'color', 'colorOverLife', 'life', 'max', 'r.lengthScale', 'rot', 'scaling', 'size', 'trs']
+  color-variant  mp_drop                      ANIMATION                          <- mp_drop/ANIMATION ['shader']
+  authored       knockback_hit                ring                               <- death_suit_boss/fireExplosion/explosionShockwave ['bursts', 'color', 'colorOverLife', 'max', 'r.lengthScale', 'rot', 'scaling', 'size', 'sizeOverLife', 'tex', 'trs']
+  identical      death_suit                   fireExplosion/innerFire            <- death_suit/fireExplosion/innerFire 
+  authored       424_missile_attack_hit       fx/innerFire                       <- death_suit/fireExplosion/innerFire ['gravity', 'scaling']
+  identical      784_bullet_attack_action     mid/right                          <- 784_bullet_attack_action/mid/right 
+  authored       missile_02                   exhaust                            <- dash_enemy_booster/dash_ally_booster ['colorOverLife', 'max', 'r.lengthScale', 'r.maxSize', 'r.velocityScale', 'scaling', 'size', 'sizeOverLife', 'speed', 'tint', 'trs']
+  identical      dash_enemy_sonic_boom        Particle System/Particle System    <- dash_enemy_sonic_boom/Particle System/Particle Sys 
+  identical      level_up                     holyMiddleStars2                   <- level_up/holyMiddleStars2 
+  identical      708_melee_attack_action      swing_L                            <- 708_melee_attack_action/swing_L 
+  identical      hp_script_healing_hit        aura/ground                        <- hp_script_healing_hit/aura/ground 
+  identical      784_bullet_attack_hit        Particle_01                        <- 784_bullet_attack_hit/Particle_01 
+  identical      hp_script_healing_hit        aura/shape aura                    <- hp_script_healing_hit/aura/shape aura 
+  identical      dash_ally_booster            dash_ally_booster/Particle System  <- dash_ally_booster/dash_ally_booster/Particle Syste 
+  identical      mp_drop                      ANIMATION/Big Dust2                <- mp_drop/ANIMATION/Big Dust2 
+  identical      306_melee_attack_action      add_dust/add_dust (2)              <- 306_melee_attack_action/add_dust/add_dust (2) 
+  authored       424_missile_attack_hit       fx/explosion                       <- death_suit/fireExplosion/explosion ['scaling']
+  authored       1184_beam_attack_action      lines                              <- death_suit/fireExplosion/explosion ['bursts', 'color', 'colorOverLife', 'life', 'r.lengthScale', 'r.maxSize', 'rot', 'scaling', 'shape', 'sheet', 'size', 'sizeOverLife', 'speed', 'tex', 'tint', 'trs']
+  identical      204_melee_attack_action      puch_R                             <- 204_melee_attack_action/puch_R 
+  authored       knockback_hit                fx/rays                            <- death_suit_boss/fireExplosion/explosionShockwave ['bursts', 'color', 'colorOverLife', 'life', 'max', 'r.lengthScale', 'r.mode', 'scaling', 'size', 'sizeOverLife', 'tex', 'trs']
+  authored       1184_beam_attack_hit         fx/z1                              <- 784_bullet_attack_hit/z1 ['color', 'scaling', 'tex']
+  identical      death_suit_boss              fireExplosion/arrowSparks          <- death_suit_boss/fireExplosion/arrowSparks 
+  identical      hp_script_healing_hit        rotate/star/aura                   <- hp_script_healing_hit/rotate/star/aura 
+  authored       424_missile_attack_action    flash                              <- hart01/light ['clamp', 'color', 'colorOverLife', 'life', 'max', 'r.maxSize', 'scaling', 'size', 'sizeOverLife', 'speed', 'tex']
+  authored       1184_beam_attack_hit         fx/core                            <- 204_melee_attack_action/puch_R/Particle System ['colorOverLife', 'life', 'max', 'r.maxSize', 'r.mode', 'rate', 'rot', 'rotOverLife', 'shader', 'size', 'sizeOverLife', 'tex', 'tint', 'trs']
+  authored       424_missile_attack_hit       fx                                 <- death_suit/fireExplosion ['scaling', 'size', 'trs']
+  authored       1184_beam_attack_hit         fx/halo                            <- hart01/light ['clamp', 'color', 'colorOverLife', 'life', 'max', 'r.maxSize', 'rate', 'scaling', 'size', 'sizeOverLife', 'speed', 'tex']
+  authored       purple_laser_heavy           bolt                               <- death_suit_boss/fireExplosion ['colorOverLife', 'duration', 'life', 'r.lengthScale', 'r.maxSize', 'r.mode', 'scaling', 'size', 'sizeOverLife', 'space', 'speed', 'tex', 'trs']
+  identical      battle_check_off             Particle System (1)                <- battle_check_off/Particle System (1) 
+  identical      306_melee_attack_action      add_dust                           <- 306_melee_attack_action/add_dust 
+  identical      death_suit_boss              fireExplosion                      <- death_suit_boss/fireExplosion 
+  authored       knockback_hit                fx/fire                            <- death_suit/fireExplosion/innerFire ['bursts', 'colorOverLife', 'gravity', 'life', 'r.lengthScale', 'r.maxSize', 'scaling', 'shape', 'sheet', 'size', 'sizeOverLife', 'speed', 'tex']
+  identical      hp_script_healing_hit        rotate/star/tail                   <- hp_script_healing_hit/rotate/star/tail 
+  identical      booster_enemy                Top Glow                           <- booster_enemy/Top Glow 
+  identical      death_suit_boss              fireExplosion/arrowSparks02        <- death_suit_boss/fireExplosion/arrowSparks02 
+  identical      death_suit_boss              fireExplosion/smoke                <- death_suit_boss/fireExplosion/smoke 
+  identical      level_up                     Wind_Line                          <- level_up/Wind_Line 
+  authored       1184_beam_attack_action      ring                               <- hart01/light ['clamp', 'color', 'colorOverLife', 'life', 'max', 'r.maxSize', 'scaling', 'size', 'sizeOverLife', 'speed', 'tex']
+  color-variant  mp_drop                      ANIMATION/Big Dust                 <- mp_drop/ANIMATION/Big Dust ['shader']
+  authored       1184_beam_attack_hit         fx/Particle_02                     <- 784_bullet_attack_hit/Particle_02 ['duration', 'scaling', 'tex']
+  identical      battle_check_on              Particle System (1)                <- battle_check_on /Particle System (1) 
+  identical      784_bullet_attack_hit        Particle_02                        <- 784_bullet_attack_hit/Particle_02 
+  identical      death_suit                   fireExplosion/arrowSparks          <- death_suit/fireExplosion/arrowSparks 
+  identical      death_suit_boss              fireExplosion/innerFire            <- death_suit_boss/fireExplosion/innerFire 
+  identical      hp_script_healing_hit        rotate/star/star_dust              <- hp_script_healing_hit/rotate/star/star_dust 
+  authored       424_missile_attack_action    star                               <- hart01/light ['clamp', 'color', 'colorOverLife', 'life', 'max', 'r.maxSize', 'scaling', 'size', 'sizeOverLife', 'speed', 'tex', 'tint']
+  authored       424_missile_attack_hit_alt   fx/z1                              <- 784_bullet_attack_hit/z1 ['color', 'scaling', 'tex']
+  identical      level_up                     bottom_circle                      <- level_up/bottom_circle 
+  identical      hp_script_healing_hit        rotate/star/aura                   <- hp_script_healing_hit/rotate/star/aura 
+  identical      dash_ally_sonic_boom         Particle System/dash_sonic_boom    <- dash_ally_sonic_boom/Particle System/dash_sonic_bo 
+  authored       hand_attack                  hand                               <- death_suit_boss/fireExplosion ['color', 'colorOverLife', 'duration', 'life', 'max', 'r.lengthScale', 'r.maxSize', 'scaling', 'shape', 'size', 'sizeOverLife', 'speed', 'tex', 'trs']
+  authored       1184_beam_attack_hit         fx/rays                            <- hp_script_healing_hit/aura/ground ['color', 'colorOverLife', 'duration', 'life', 'max', 'r.mode', 'rate', 'scaling', 'shape', 'size', 'sizeOverLife', 'tex', 'trs']
+  identical      death_suit_boss              fireExplosion/Particle System      <- death_suit_boss/fireExplosion/Particle System 
+  authored       knockback_hit                fx/flash                           <- death_suit_boss/fireExplosion ['color', 'colorOverLife', 'duration', 'life', 'max', 'r.lengthScale', 'scaling', 'size', 'sizeOverLife', 'space', 'trs']
+  authored       knockback_hit                fx/stars                           <- dash_enemy_sonic_boom/Particle System/dust02 ['bursts', 'clamp', 'colorOverLife', 'duration', 'life', 'max', 'r.maxSize', 'r.velocityScale', 'scaling', 'shape', 'size', 'speed', 'tex']
+  identical      dash_ally_sonic_boom         Particle System                    <- dash_ally_sonic_boom/Particle System 
+  authored       purple_laser                 bolt                               <- death_suit_boss/fireExplosion ['colorOverLife', 'duration', 'life', 'r.lengthScale', 'r.maxSize', 'r.mode', 'scaling', 'size', 'sizeOverLife', 'space', 'speed', 'tex', 'trs']
+  identical      death_suit_boss              fireExplosion/sparks               <- death_suit_boss/fireExplosion/sparks 
+  identical      708_melee_attack_action      swing_L/Particle System (1)        <- 708_melee_attack_action/swing_L/Particle System (1 
+  identical      death_suit_boss              fireExplosion/smoke                <- death_suit_boss/fireExplosion/smoke 
+  authored       hand_attack                  shockwave                          <- level_up/bottom_circle ['bursts', 'color', 'colorOverLife', 'delay', 'duration', 'life', 'max', 'rate', 'scaling', 'shape', 'size', 'sizeOverLife', 'tex', 'tint', 'trs']
+  identical      784_bullet_attack_action     mid                                <- 784_bullet_attack_action/mid 
+  identical      204_melee_attack_action      puch_R/Particle System             <- 204_melee_attack_action/puch_R/Particle System 
+  identical      death_suit_boss              fireExplosion/explosionShockwave   <- death_suit_boss/fireExplosion/explosionShockwave 
+  identical      dash_enemy_booster           dash_ally_booster/Particle System  <- dash_enemy_booster/dash_ally_booster/Particle Syst 
+  identical      dash_enemy_booster           dash_ally_booster                  <- dash_enemy_booster/dash_ally_booster 
+  identical      battle_check_off                                                <- battle_check_off 
+  authored       424_missile_attack_hit       fx/smoke                           <- death_suit/fireExplosion/smoke ['scaling']
+  identical      dash_ally_sonic_boom         Particle System/dust               <- dash_ally_sonic_boom/Particle System/dust 
+  identical      mp_drop                      ANIMATION/Big Dust2                <- mp_drop/ANIMATION/Big Dust2 
+  identical      hp_script_healing_hit        rotate/star/tail                   <- hp_script_healing_hit/rotate/star/tail 
+  identical      dash_enemy_sonic_boom        Particle System/dash_sonic_boom    <- dash_enemy_sonic_boom/Particle System/dash_sonic_b 
+  identical      booster_ally                 Top Glow/Top Spark                 <- booster_ally/Top Glow/Top Spark 
+  identical      hp_script_healing_hit        aura                               <- hp_script_healing_hit/aura 
+  authored       424_missile_attack_hit       fx/sparks                          <- death_suit/fireExplosion/sparks ['scaling']
+  authored       424_missile_attack_action    smoke                              <- death_suit_boss/fireExplosion/explosionShockwave ['bursts', 'color', 'colorOverLife', 'life', 'r.lengthScale', 'r.maxSize', 'r.mode', 'scaling', 'shader', 'shape', 'size', 'sizeOverLife', 'space', 'speed', 'tex', 'trs']
+  identical      death_suit                   fireExplosion/sparks               <- death_suit/fireExplosion/sparks 
+  authored       hand_charge                  charge_ring                        <- 204_melee_attack_action/puch_R ['bursts', 'clamp', 'color', 'colorOverLife', 'duration', 'life', 'max', 'r.mode', 'shape', 'size', 'sizeOverLife', 'tex', 'trs']
+  identical      784_bullet_attack_hit        z1                                 <- 784_bullet_attack_hit/z1 
+  identical      mp_drop                      ANIMATION/Particle System 3        <- mp_drop/ANIMATION/Particle System 3 
+  identical      booster_ally                 Top Glow                           <- booster_ally/Top Glow 
+  identical      dash_ally_sonic_boom         Particle System/dust02             <- dash_ally_sonic_boom/Particle System/dust02 
+  identical      purple_laser_hit             fx/z1                              <- 784_bullet_attack_hit/z1 
+  authored       424_missile_attack_action    backblast                          <- dash_enemy_booster/dash_ally_booster ['colorOverLife', 'duration', 'life', 'loop', 'max', 'r.lengthScale', 'r.maxSize', 'r.velocityScale', 'scaling', 'size', 'sizeOverLife', 'speed', 'tint', 'trs']
+  identical      hp_script_healing_hit        rotate/star                        <- hp_script_healing_hit/rotate/star 
+  authored       hand_attack                  sparks                             <- death_suit_boss/fireExplosion ['bursts', 'color', 'colorOverLife', 'delay', 'duration', 'gravity', 'life', 'max', 'r.lengthScale', 'r.maxSize', 'scaling', 'shape', 'size', 'sizeOverLife', 'speed', 'tex', 'trs']
+  identical      hp_script_healing_hit        rotate/star/star_dust              <- hp_script_healing_hit/rotate/star/star_dust 
+  identical      708_melee_attack_action      swing_R/Particle System (1)        <- 708_melee_attack_action/swing_R/Particle System (1 
+  authored       424_missile_attack_hit       fx/explosionShockwave              <- death_suit_boss/fireExplosion/explosionShockwave ['scaling']
+  identical      708_melee_attack_action      swing_R                            <- 708_melee_attack_action/swing_R 
+  authored       424_missile_attack_hit_alt   fx/Particle_01                     <- 784_bullet_attack_hit/Particle_01 ['color', 'scaling', 'tex']
+  identical      hp_script_healing_hit        aura/last_aura                     <- hp_script_healing_hit/aura/last_aura 
+  identical      dash_enemy_sonic_boom        Particle System/dust02             <- dash_enemy_sonic_boom/Particle System/dust02 
+  identical      dash_enemy_booster           dash_ally_booster/Particle System  <- dash_enemy_booster/dash_ally_booster/Particle Syst 
+  identical      dash_ally_booster            dash_ally_booster                  <- dash_ally_booster/dash_ally_booster 
+  identical      level_up                     lev_up_text                        <- level_up/lev_up_text 
+  identical      mp_apply                     effect/Particle System 2           <- mp_apply/effect/Particle System 2 
+  authored       424_missile_attack_hit       fx/arrowSparks                     <- death_suit/fireExplosion/arrowSparks ['gravity', 'scaling']
+  authored       1184_beam_attack_hit         fx/Particle_01                     <- 784_bullet_attack_hit/Particle_01 ['scaling', 'tex']
+  identical      hp_script_healing_hit        aura/sf_ground                     <- hp_script_healing_hit/aura/sf_ground 
+  identical      death_suit                   fireExplosion                      <- death_suit/fireExplosion 
+  identical      306_melee_attack_action      add_dust/add_dust (1)              <- 306_melee_attack_action/add_dust/add_dust (1) 
+  identical      mp_apply                     effect/Particle System 2           <- mp_apply/effect/Particle System 2 
+  identical      dash_ally_sonic_boom         Particle System/Particle System    <- dash_ally_sonic_boom/Particle System/Particle Syst 
+  identical      dash_enemy_sonic_boom        Particle System                    <- dash_enemy_sonic_boom/Particle System 
+  authored       424_missile_attack_hit_alt   fx/Particle_02                     <- 784_bullet_attack_hit/Particle_02 ['color', 'scaling', 'tex']
+  identical      hp_script_healing_hit        aura/Particle System 2             <- hp_script_healing_hit/aura/Particle System 2 
+  identical      battle_check_on                                                 <- battle_check_on  
+  identical      death_suit                   fireExplosion/explosion            <- death_suit/fireExplosion/explosion 
+  identical      784_bullet_attack_action     mid/left                           <- 784_bullet_attack_action/mid/left 
+  identical      dash_ally_booster            dash_ally_booster/Particle System  <- dash_ally_booster/dash_ally_booster/Particle Syste 
+  identical      hp_script_healing_hit        aura/plus                          <- hp_script_healing_hit/aura/plus 
+  identical      booster_enemy                Top Spark                          <- booster_enemy/Top Spark 
+  identical      purple_laser_hit             fx/Particle_01                     <- 784_bullet_attack_hit/Particle_01 
+  identical      death_suit                   fireExplosion/smoke                <- death_suit/fireExplosion/smoke 
+  identical      mp_apply                     effect/Particle System 2           <- mp_apply/effect/Particle System 2 
+  identical      purple_laser_hit             fx/Particle_02                     <- 784_bullet_attack_hit/Particle_02 
+  authored       hand_charge                  charge_ball                        <- hp_script_healing_hit/rotate/star ['color', 'colorOverLife', 'duration', 'life', 'max', 'rotOverLife', 'scaling', 'shape', 'size', 'sizeOverLife', 'tex', 'trs']
+  identical      dash_enemy_sonic_boom        Particle System/dust               <- dash_enemy_sonic_boom/Particle System/dust 

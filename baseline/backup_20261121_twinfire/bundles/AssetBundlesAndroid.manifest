@@ -1,0 +1,12 @@
+ManifestFileVersion: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: effects
+      Dependencies: {}
+    Info_1:
+      Name: suit_1184
+      Dependencies: {}
+    Info_2:
+      Name: suit_424
+      Dependencies: {}

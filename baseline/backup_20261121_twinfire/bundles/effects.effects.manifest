@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 109230366
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 125e256ed8e7a58c824a04eef4e9d495
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b9b88a10e7708a88d89fba308684b845
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 706147b7bd52ea06e41ecd0c28b1c7a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7418c7f88f14a2df9451bc1488734ddb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d6ce45b2a7176adc2e152cedc2fd6252, type: 3}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+Assets:
+- Assets/Assets/Resources/s784/_data/effect/784_bullet_attack_action.prefab
+- Assets/Assets/Resources/s784/_data/effect/784_bullet_attack_hit.prefab
+- Assets/Assets/Resources/s784/_data/effect/784_bullet_attack_projectile.prefab
+Dependencies: []
