@@ -37,6 +37,7 @@ SUPPORT_ABIL = {7841, 7842, 80041}
 _R = lambda t, s, e, a, target="ENEMY": dict(target_type=target, range_type=t, distance_start=s, distance_end=e, apply_range_id=a)
 RANGE = {"ASSAULT": (_R("CROSS",1,1,1), _R("CROSS",1,2,1)), "BOMBARD": (_R("ROUND",2,4,3), _R("ROUND",2,4,4)),
          "SNIPE": (_R("CROSS",1,5,1),)*2, "SUPPORT": (_R("CROSS",1,3,1),)*2}
+RANGE_BY_ID = {80012: _R("CROSS_BLOCK",1,3,1), 80013: _R("ROUND",2,3,1)}  # 도약의 시작 거리 2: 1이면 자기가 대상 옆 마지막 빈칸을 막아 전투가 멈출 수 있다
 # ULTIMATE = 투사체 종류와 상관없이 아군 스킬을 지원으로 처리(Unit.cs:1178). SUIT이면 아군이 1 피해를 받는다
 ALLY_RANGE = {**_R("ROUND",0,2,5,"ALLY"), "ultimate_type": "ULTIMATE"}
 # 새 id: (병종, 복제할 행, code, v1, v2, v3, MP, 재사용, buff_id). 이펙트·아이콘은 복제한 행 그대로.
@@ -52,7 +53,9 @@ ABIL = {
  2021: ("SNIPE",7012,"ATTACK",1.60,0,0,30,3,0), 2022: ("SNIPE",7013,"ATTACK",2.20,0,0,40,4,0),
  3161: ("SNIPE",7012,"ATTACK",1.60,0,0,30,3,0), 3162: ("SNIPE",7013,"ATTACK",2.20,0,0,40,4,0),
  11561: ("BOMBARD",7002,"ATTACK",1.85,0,0,35,3,0), 11562: ("BOMBARD",7011,"ATTACK_SHOWER_NORMAL",1.85,0,0,30,3,0),  # m4
- 80010: ("ASSAULT",7008,"ATTACK",1.10,0,0,0,0,0), 80011: ("ASSAULT",7008,"ATTACK",1.75,0,0,30,3,504),
+ 80010: ("ASSAULT",7008,"ATTACK",1.10,0,0,0,0,0), 80011: ("ASSAULT",7008,"ATTACK_KNOCKBACK",1.75,5,0,30,3,504),
+ # value_2 = 밀어내는 칸 수. 돌진·도약은 엔진 수정(dash_leap_push)이 있어야 밀고, 0이면 밀지 않는다. 그 수정은 대상 버프를 두 번 굴리므로 buff_id는 0
+ 80012: ("ASSAULT",7008,"ATTACK_DASH",1.75,5,0,25,2,0), 80013: ("ASSAULT",7008,"ATTACK_LEAP",1.75,5,0,30,4,0),
  80020: ("BOMBARD",7010,"ATTACK",1.10,0,0,0,0,0), 80021: ("BOMBARD",7010,"ATTACK",1.65,0,0,30,3,506),
  80030: ("SNIPE",7009,"ATTACK",1.10,0,0,0,0,0), 80031: ("SNIPE",7009,"ATTACK",1.60,0,0,30,3,505),
  80040: ("SUPPORT",7001,"ATTACK",1.10,0,0,0,0,0), 80041: ("SUPPORT",7001,"INJECTION_BUFF",0,0,0,30,3,507),
@@ -65,11 +68,11 @@ BUFF = {  # id: (code, target, value_1, keeptime). SIELENCE는 엔진의 철자.
 RATE = {"COMMON": (0.60,0.72), "ELITE": (0.95,0.92)}  # 등급 → (생명, 공격) 배율
 RATE_1001 = {"COMMON": (0.80,0.90), "ELITE": (0.95,0.95)}  # 미션 1001(적 12기)의 배율 = commander 학습의 _AI_MULT
 TWIN = 100  # 미션 1001의 적 id = 아래 id + 100 (80252~80259). 생명·공격만 다르다
-ENEMY = {  # id: (병종, 등급, 모델, 일반공격, 스킬1)
- 80152: ("ASSAULT","ELITE",785,80010,80011), 80153: ("ASSAULT","COMMON",786,80010,80011),
- 80154: ("BOMBARD","ELITE",424,80020,80021), 80155: ("BOMBARD","COMMON",424,80020,80021),
- 80156: ("SNIPE","ELITE",1184,80030,80031), 80157: ("SNIPE","COMMON",1184,80030,80031),
- 80158: ("SUPPORT","ELITE",784,80040,80041), 80159: ("SUPPORT","COMMON",784,80040,80041),
+ENEMY = {  # id: (병종, 등급, 모델, 일반공격, 스킬1, 스킬2)
+ 80152: ("ASSAULT","ELITE",785,80010,80011,80013), 80153: ("ASSAULT","COMMON",786,80010,80011,80012),
+ 80154: ("BOMBARD","ELITE",424,80020,80021,0), 80155: ("BOMBARD","COMMON",424,80020,80021,0),
+ 80156: ("SNIPE","ELITE",1184,80030,80031,0), 80157: ("SNIPE","COMMON",1184,80030,80031,0),
+ 80158: ("SUPPORT","ELITE",784,80040,80041,0), 80159: ("SUPPORT","COMMON",784,80040,80041,0),
 }
 
 def put(row, kv):
@@ -108,18 +111,18 @@ def build(src, out, support=None):
     t["suit_tbl.xml"] = s
     a, new = t["ability_tbl.xml"], []
     for i, (cls, row, code, v1, v2, v3, mp, cd, buff) in ABIL.items():
-        rng = ALLY_RANGE if i in SUPPORT_ABIL else RANGE[cls][i % 10 != 0]
+        rng = ALLY_RANGE if i in SUPPORT_ABIL else RANGE_BY_ID.get(i) or RANGE[cls][i % 10 != 0]
         new.append(clone(a, row, i, dict(ability_code=code, value_1=v1, value_2=v2, value_3=v3, require_mp=mp, cooltime=cd, buff_id=buff, **rng)))
     t["ability_tbl.xml"] = append(a, "ability_tbl", new)
     t["buff_battle_tbl.xml"] = append(t["buff_battle_tbl.xml"], "buff_battle_tbl", [
         f'  <data id="{i}" buff_code="{c}" target="{g}" value_1="{v:g}" value_2="0" buff_link="0" value_type="FLOAT" keeptime="{n}" icon_path="" buff_effect="784_bullet_attack_hit" buff_text_id="0" tool_tip_id="0" extra_icon_path="" />'
         for i, (c, g, v, n) in BUFF.items()])
     e, new = t["enemy_tbl.xml"], []
-    for i, (cls, grade, model, basic, extra) in ENEMY.items():
+    for i, (cls, grade, model, basic, extra, extra2) in ENEMY.items():
         # 엔진은 적을 enemy_lv와 상관없이 1레벨로 읽는다(Unit.cs:906) → 표에 Lv30 값을 넣는다
         m = {k: round(v*SCALE) if k in MUL.values() else v for k, v in MEDIAN[cls].items()}
         kv = {**m, **RESIST, **hp_attack(cls, RATE[grade]), "max_mp": 100, "enemy_lv": LEVEL,
-              "class_type": cls, "enemy_type": grade, "suit_model_id": model, "basic_ability_id": basic, "extra_ability_id_1": link(extra)}
+              "class_type": cls, "enemy_type": grade, "suit_model_id": model, "basic_ability_id": basic, "extra_ability_id_1": link(extra), "extra_ability_id_2": extra2}
         if f'id="{i}"' in e: e = edit(e, i, kv)
         else: new.append(clone(e, 80153, i, kv))
     e = append(e, "enemy_tbl", new)

@@ -88,7 +88,7 @@ class Task1(unittest.TestCase):
 class Task2(unittest.TestCase):
     def test_codes_known_to_engine(self):  # CEInstanceFileSuit.cs가 받는 문자열
         ab = {"ATTACK","ATTACK_WEAK","ATTACK_DISPEL","HEALING","INJECTION_BUFF","ATTACK_STUN_BOOM","ATTACK_SILENCE_BOOM",
-              "ATTACK_ACID_BOOM","ATTACK_CRITICAL","ATTACK_SHOWER_NORMAL"}
+              "ATTACK_ACID_BOOM","ATTACK_CRITICAL","ATTACK_SHOWER_NORMAL","ATTACK_KNOCKBACK","ATTACK_DASH","ATTACK_LEAP"}
         bf = {"DAMAGE_REDUCE","DEFENSE_RATE_UP","CRITICAL_CHANCE_UP","STUN","SIELENCE","ACID"}
         self.assertLessEqual({abilities(OUT)[str(i)]["ability_code"] for i in G.NEW_ABILITY_IDS}, ab)
         self.assertEqual({b["buff_code"] for b in buffs(OUT).values()}, bf)
@@ -101,6 +101,7 @@ class Task2(unittest.TestCase):
         self.assertEqual(r("11841"), ("ENEMY","CROSS","1","5","1")); self.assertEqual(r("12240"), ("ENEMY","CROSS","1","1","1"))
         self.assertEqual(r("12241"), ("ENEMY","CROSS","1","2","1")); self.assertEqual(r("7840"), ("ENEMY","CROSS","1","3","1"))
         for i in ("7841","7842","80041"): self.assertEqual(r(i), ("ALLY","ROUND","0","2","5"))
+        self.assertEqual([r(i) for i in ("80011","80012","80013")], [("ENEMY","CROSS","1","2","1"), ("ENEMY","CROSS_BLOCK","1","3","1"), ("ENEMY","ROUND","2","3","1")])
     def test_values(self):
         a = abilities(OUT); v = lambda i: tuple(a[i][k] for k in ("value_1","value_2","require_mp","cooltime","buff_id"))
         self.assertEqual(v("12041"), ("2.1","0","30","2","501")); self.assertEqual(v("11842"), ("2.2","0","40","4","0"))
@@ -134,6 +135,16 @@ class Task3(unittest.TestCase):
         e, a = enemies(OUT), abilities(OUT)
         for i, b in {"80152":"504","80153":"504","80154":"506","80155":"506","80156":"505","80157":"505"}.items():
             self.assertEqual(a[e[i]["extra_ability_id_1"]]["buff_id"], b)
+    def test_enemy_move_skills(self):  # 돌격형만: 1번 기절+밀기, 2번은 정예가 도약, 일반이 돌진. 80012·80013은 80011과 이펙트가 같다
+        e, a = enemies(OUT), abilities(OUT)
+        for i, r in e.items():
+            self.assertEqual(r["extra_ability_id_2"], {"80152":"80013","80252":"80013","80153":"80012","80253":"80012"}.get(i, "0"), i)
+            self.assertEqual(r["extra_ability_id_1"] == "80011", r["class_type"] == "ASSAULT", i)
+        v = lambda i: tuple(a[i][k] for k in ("ability_code","value_1","value_2","require_mp","cooltime","buff_id"))
+        self.assertEqual([v(i) for i in ("80011","80012","80013")],
+                         [("ATTACK_KNOCKBACK","1.75","5","30","3","504"), ("ATTACK_DASH","1.75","5","25","2","0"), ("ATTACK_LEAP","1.75","5","30","4","0")])
+        for i in ("80012","80013"):
+            self.assertEqual({k for k in a[i] if a[i][k] != a["80011"][k]} - {"id","ability_code","require_mp","cooltime","buff_id","range_type","distance_start","distance_end"}, set())
 
 class Pending(unittest.TestCase):  # m1·m4·m5: 번들이 게이트를 통과한 뒤 손으로 넣을 줄
     def test_rows(self):
