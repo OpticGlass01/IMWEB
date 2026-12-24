@@ -108,7 +108,8 @@ class Task2(unittest.TestCase):
     def test_support_is_off_until_verified(self):
         self.assertFalse(G.VERIFIED_SUPPORT)
         e = suits(OUT)["907281"]; self.assertEqual((e["extra_ability_id_1"], e["extra_ability_id_2"]), ("0","0"))
-        self.assertEqual(enemies(OUT)["80158"]["extra_ability_id_1"], "0")
+        for i in ("80158","80159","80258","80259"): self.assertEqual(enemies(OUT)[i]["extra_ability_id_1"], "80041")  # 적의 전체 버프는 항상
+        for i in ("7841","7842","80041"): self.assertEqual(abilities(OUT)[i]["ultimate_type"], "ULTIMATE")
         G.build(SRC, TMP/"on", support=True)
         e = suits(TMP/"on")["907281"]; self.assertEqual((e["extra_ability_id_1"], e["extra_ability_id_2"]), ("7841","7842"))
         self.assertEqual(enemies(TMP/"on")["80158"]["extra_ability_id_1"], "80041")

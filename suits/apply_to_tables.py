@@ -5,7 +5,7 @@ import json, re, sys, pathlib, tempfile
 import xml.etree.ElementTree as ET
 J = pathlib.Path(__file__).parent/"json"
 TABLES = ("shared_tbl.xml","suit_tbl.xml","ability_tbl.xml","buff_battle_tbl.xml","enemy_tbl.xml","player_state.xml")
-VERIFIED_SUPPORT = False  # True면 회복·아군 버프 스킬을 연결한다. Buff형 투사체를 기기에서 확인한 뒤 켠다.
+VERIFIED_SUPPORT = False  # True면 플레이어의 회복·아군 버프 스킬(7841, 7842)을 연결한다. 기기에서 확인한 뒤 켠다. 적의 80041은 항상 연결한다.
 LEVEL, GROWTH, LEVEL_EXP = 30, 0.1, 43500  # LEVEL_EXP: suit_growth_tbl의 Lv30 us_exp
 # 엔진: 스탯 = 테이블 값 × (1 + GROWTH × (Lv − 1))
 SCALE = 1 + GROWTH*(LEVEL-1)
@@ -37,7 +37,8 @@ SUPPORT_ABIL = {7841, 7842, 80041}
 _R = lambda t, s, e, a, target="ENEMY": dict(target_type=target, range_type=t, distance_start=s, distance_end=e, apply_range_id=a)
 RANGE = {"ASSAULT": (_R("CROSS",1,1,1), _R("CROSS",1,2,1)), "BOMBARD": (_R("ROUND",2,4,3), _R("ROUND",2,4,4)),
          "SNIPE": (_R("CROSS",1,5,1),)*2, "SUPPORT": (_R("CROSS",1,3,1),)*2}
-ALLY_RANGE = _R("ROUND",0,2,5,"ALLY")
+# ULTIMATE = 투사체 종류와 상관없이 아군 스킬을 지원으로 처리(Unit.cs:1178). SUIT이면 아군이 1 피해를 받는다
+ALLY_RANGE = {**_R("ROUND",0,2,5,"ALLY"), "ultimate_type": "ULTIMATE"}
 # 새 id: (병종, 복제할 행, code, v1, v2, v3, MP, 재사용, buff_id). 이펙트·아이콘은 복제한 행 그대로.
 ABIL = {
  12040: ("ASSAULT",7008,"ATTACK_ACID_BOOM",1.10,0.40,0,0,0,0), 12041: ("ASSAULT",7002,"ATTACK",2.10,0,0,30,2,501), 12042: ("ASSAULT",7003,"ATTACK",1.75,0,0,40,3,0),
@@ -97,7 +98,7 @@ def hp_attack(cls, rate): return {k: round(MEDIAN[cls][k]*SCALE*r) for k, r in z
 
 def build(src, out, support=None):
     support = VERIFIED_SUPPORT if support is None else support
-    link = lambda i: 0 if i in SUPPORT_ABIL and not support else i
+    link = lambda i: 0 if i in SUPPORT_ABIL - {80041} and not support else i
     t = {f: (pathlib.Path(src)/f).read_bytes().decode("utf-8") for f in TABLES}
     for k, v in SHARED.items(): t["shared_tbl.xml"] = edit(t["shared_tbl.xml"], k, {"value": v})
     s = t["suit_tbl.xml"]
