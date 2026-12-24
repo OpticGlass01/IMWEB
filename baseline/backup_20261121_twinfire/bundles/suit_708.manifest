@@ -1,0 +1,80 @@
+ManifestFileVersion: 0
+CRC: 1436585484
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 07cb9b9d0c7d5fba9fe175a598b70589
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: fbaf18b174fd47217457bd88ad849d59
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8d9bca180da85f7cb9e6d34ef526db63, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+Assets:
+- Assets/708suit/Texture2D/TG_Ramp_Hard.png
+- Assets/708suit/Shader/TGP_Outline_Basic_Rim_OneLight.shader
+- Assets/708suit/AnimationClip/suit_ability_action.anim
+- Assets/708suit/Shader/Particle AddSmooth.shader
+- Assets/708suit/AnimationClip/suit_attack_action.anim
+- Assets/708suit/Texture2D/708_unite_tex_02.png
+- Assets/708suit/Material/708_default.mat
+- Assets/708suit/Shader/Particle Alpha Blend.shader
+- Assets/708suit/Shader/Alpha-VertexLit.shader
+- Assets/708suit/Shader/TGP_Outline_BumpSpec_Rim_OneLight.shader
+- Assets/708suit/AnimationClip/suit_idle.anim
+- Assets/708suit/Shader/TGP_Outline_Basic_OneLight.shader
+- Assets/708suit/Shader/TGP_Outline_Bump_Rim_OneLight.shader
+- Assets/708suit/Shader/TGP_Outline.shader
+- Assets/708suit/Texture2D/TG_Ramp_8px.png
+- Assets/708suit/Material/708_quality.mat
+- Assets/708suit/Avatar/708Avatar.asset
+- Assets/708suit/AnimationClip/suit_skill_action.anim
+- Assets/708suit/Mesh/Object002.asset
+- Assets/708suit/Shader/Mobile-Particle-Alpha.shader
+- Assets/708suit/Shader/UI-Default.shader
+- Assets/708suit/Texture2D/Nexon_full.png
+- Assets/708suit/AnimationClip/suit_attack_ready.anim
+- Assets/708suit/AnimationClip/suit_appear.anim
+- Assets/708suit/Texture2D/normal_tex.png
+- Assets/708suit/Texture2D/708_unite_tex_01.png
+- Assets/708suit/Shader/Alpha-Diffuse.shader
+- Assets/708suit/AnimationClip/suit_skill_ready.anim
+- Assets/708suit/Shader/Particle Premultiply Blend.shader
+- Assets/708suit/AnimationClip/suit_ability_ready.anim
+- Assets/708suit/GameObject/prefab_model.prefab
+- Assets/708suit/Shader/Particle Add.shader
+- Assets/708suit/Shader/Mobile-Particle-Add.shader
+- Assets/708suit/AnimationClip/suit_hurt.anim
+- Assets/708suit/AnimationClip/suit_ex_idle.anim
+- Assets/708suit/AnimationClip/_control.controller
+- Assets/708suit/Shader/Normal-VertexLit.shader
+- Assets/708suit/AnimationClip/suit_move.anim
+- Assets/708suit/Shader/Shader.shader
+Dependencies: []

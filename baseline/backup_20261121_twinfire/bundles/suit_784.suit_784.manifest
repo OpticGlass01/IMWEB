@@ -1,0 +1,45 @@
+ManifestFileVersion: 0
+CRC: 497225838
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 19a39228cf758e96b64c318cb0e74f44
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: d4e40f61befdd6f705862db43b971fa6
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8d9bca180da85f7cb9e6d34ef526db63, type: 3}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+Assets:
+- Assets/Assets/Resources/s784/_data/suit_784.asset
+- Assets/Assets/Resources/s784/prefab/prefab_model.prefab
+Dependencies: []
