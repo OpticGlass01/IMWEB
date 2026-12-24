@@ -25,7 +25,7 @@
 
 | 경로 | 내용 |
 |---|---|
-| `tables/*.xml` | 양쪽 모두 US Lv30 수치로 만든 오프라인 테이블 6종과 `rl_weights.xml`(`net_enabled=0`) |
+| `tables/*.xml` | 양쪽 모두 US Lv30 수치로 만든 오프라인 테이블 6종. 플래너 설정 `rl_weights.xml`은 게임 저장소(`game/offline_tables`)에만 있다 |
 | `tables/src/` | 생성기의 입력(수정 전 테이블) |
 | `apply_to_tables.py` | 생성기: `python apply_to_tables.py tables/src <출력 폴더>` |
 | `test_tables.py` | 검사: `python -m unittest test_tables -v` (이 폴더에서 실행, Python 3.12) |
