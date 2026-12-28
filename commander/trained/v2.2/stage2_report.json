@@ -1,0 +1,442 @@
+{
+  "stage": 2,
+  "schema_hash": "0x13F98144",
+  "checkpoint": {
+    "file": "stage1_best.pt",
+    "sha256": "705ad9984bda81b79fb817fb2e641f8fa2729061d19618d5608c14b566581694"
+  },
+  "v_weight": 8.0,
+  "v_weight_sweep": {
+    "4.0": 0.798,
+    "8.0": 0.814,
+    "12.0": 0.81,
+    "20.0": 0.808,
+    "30.0": 0.801
+  },
+  "net_on_vs_off": {
+    "games": 2400,
+    "score_a": 0.6833333333333333,
+    "score_b": 0.6529166666666667,
+    "gain": 0.030416666666666668,
+    "ci_low": 0.012921601257686918,
+    "ci_high": 0.04791173207564642
+  },
+  "shipped": true,
+  "tiers": {
+    "script_ai": {
+      "new": {
+        "all": {
+          "games": 300,
+          "wins": 293,
+          "draws": 0,
+          "losses": 7,
+          "win_rate": 0.9766666666666667,
+          "wilson_95ci_decided": [
+            0.9526280277317246,
+            0.9886523397008747
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 201,
+          "draws": 0,
+          "losses": 7,
+          "win_rate": 0.9663461538461539,
+          "wilson_95ci_decided": [
+            0.9321749582440073,
+            0.9836042337988713
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 92,
+          "draws": 0,
+          "losses": 0,
+          "win_rate": 1.0,
+          "wilson_95ci_decided": [
+            0.9599186107143782,
+            1.0
+          ]
+        }
+      },
+      "v0": {
+        "all": {
+          "games": 300,
+          "wins": 294,
+          "draws": 0,
+          "losses": 6,
+          "win_rate": 0.98,
+          "wilson_95ci_decided": [
+            0.9570603791821394,
+            0.9908023684422963
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 202,
+          "draws": 0,
+          "losses": 6,
+          "win_rate": 0.9711538461538461,
+          "wilson_95ci_decided": [
+            0.9385063212370869,
+            0.986713893404172
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 92,
+          "draws": 0,
+          "losses": 0,
+          "win_rate": 1.0,
+          "wilson_95ci_decided": [
+            0.9599186107143782,
+            1.0
+          ]
+        }
+      }
+    },
+    "script_ai_x1.15": {
+      "new": {
+        "all": {
+          "games": 300,
+          "wins": 270,
+          "draws": 1,
+          "losses": 29,
+          "win_rate": 0.9016666666666666,
+          "wilson_95ci_decided": [
+            0.8641770822344281,
+            0.9316188465610769
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 182,
+          "draws": 0,
+          "losses": 26,
+          "win_rate": 0.875,
+          "wilson_95ci_decided": [
+            0.8231486931476293,
+            0.9132510695260256
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 88,
+          "draws": 1,
+          "losses": 3,
+          "win_rate": 0.9619565217391305,
+          "wilson_95ci_decided": [
+            0.907506930570377,
+            0.9887255932323175
+          ]
+        }
+      },
+      "v0": {
+        "all": {
+          "games": 300,
+          "wins": 268,
+          "draws": 0,
+          "losses": 32,
+          "win_rate": 0.8933333333333333,
+          "wilson_95ci_decided": [
+            0.8532967116826325,
+            0.9234241509540578
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 177,
+          "draws": 0,
+          "losses": 31,
+          "win_rate": 0.8509615384615384,
+          "wilson_95ci_decided": [
+            0.7962204558462924,
+            0.8929741938354616
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 91,
+          "draws": 0,
+          "losses": 1,
+          "win_rate": 0.9891304347826086,
+          "wilson_95ci_decided": [
+            0.9409721438693747,
+            0.9980786709599082
+          ]
+        }
+      }
+    },
+    "tactical_heuristic": {
+      "new": {
+        "all": {
+          "games": 300,
+          "wins": 212,
+          "draws": 1,
+          "losses": 87,
+          "win_rate": 0.7083333333333334,
+          "wilson_95ci_decided": [
+            0.6551539177245007,
+            0.7576033067544956
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 161,
+          "draws": 1,
+          "losses": 46,
+          "win_rate": 0.7764423076923077,
+          "wilson_95ci_decided": [
+            0.7163723730151279,
+            0.8290611515071977
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 51,
+          "draws": 0,
+          "losses": 41,
+          "win_rate": 0.5543478260869565,
+          "wilson_95ci_decided": [
+            0.4526370596995018,
+            0.6517019197259741
+          ]
+        }
+      },
+      "v0": {
+        "all": {
+          "games": 300,
+          "wins": 210,
+          "draws": 2,
+          "losses": 88,
+          "win_rate": 0.7033333333333334,
+          "wilson_95ci_decided": [
+            0.6505641571635759,
+            0.7536215384551062
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 159,
+          "draws": 2,
+          "losses": 47,
+          "win_rate": 0.7692307692307693,
+          "wilson_95ci_decided": [
+            0.7098721237823736,
+            0.8238641580250362
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 51,
+          "draws": 0,
+          "losses": 41,
+          "win_rate": 0.5543478260869565,
+          "wilson_95ci_decided": [
+            0.4526370596995018,
+            0.6517019197259741
+          ]
+        }
+      }
+    },
+    "beam_v0": {
+      "new": {
+        "all": {
+          "games": 300,
+          "wins": 199,
+          "draws": 1,
+          "losses": 100,
+          "win_rate": 0.665,
+          "wilson_95ci_decided": [
+            0.6102735348927584,
+            0.7166301868946068
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 150,
+          "draws": 0,
+          "losses": 58,
+          "win_rate": 0.7211538461538461,
+          "wilson_95ci_decided": [
+            0.6566241339912929,
+            0.7776629055341958
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 49,
+          "draws": 1,
+          "losses": 42,
+          "win_rate": 0.5380434782608695,
+          "wilson_95ci_decided": [
+            0.43656172336109367,
+            0.6372456609520694
+          ]
+        }
+      },
+      "v0": {
+        "all": {
+          "games": 300,
+          "wins": 190,
+          "draws": 1,
+          "losses": 109,
+          "win_rate": 0.635,
+          "wilson_95ci_decided": [
+            0.5794986294133357,
+            0.6879680520490539
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 140,
+          "draws": 0,
+          "losses": 68,
+          "win_rate": 0.6730769230769231,
+          "wilson_95ci_decided": [
+            0.6066923951856412,
+            0.7331844183560458
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 50,
+          "draws": 1,
+          "losses": 41,
+          "win_rate": 0.5489130434782609,
+          "wilson_95ci_decided": [
+            0.44729289373397435,
+            0.6476023146686639
+          ]
+        }
+      }
+    },
+    "snapshot_pool": {
+      "new": {
+        "all": {
+          "games": 300,
+          "wins": 198,
+          "draws": 1,
+          "losses": 101,
+          "win_rate": 0.6616666666666666,
+          "wilson_95ci_decided": [
+            0.6068425543260949,
+            0.7134570518696064
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 148,
+          "draws": 1,
+          "losses": 59,
+          "win_rate": 0.7139423076923077,
+          "wilson_95ci_decided": [
+            0.6499997374151254,
+            0.7721183815630221
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 50,
+          "draws": 0,
+          "losses": 42,
+          "win_rate": 0.5434782608695652,
+          "wilson_95ci_decided": [
+            0.44199785570563255,
+            0.6414733278347482
+          ]
+        }
+      },
+      "v0": {
+        "all": {
+          "games": 300,
+          "wins": 182,
+          "draws": 1,
+          "losses": 117,
+          "win_rate": 0.6083333333333333,
+          "wilson_95ci_decided": [
+            0.5523331165764681,
+            0.66230064015261
+          ]
+        },
+        "synthetic_hard": {
+          "games": 208,
+          "wins": 138,
+          "draws": 1,
+          "losses": 69,
+          "win_rate": 0.6658653846153846,
+          "wilson_95ci_decided": [
+            0.5999273618925862,
+            0.7273327528208091
+          ]
+        },
+        "tables_hard": {
+          "games": 92,
+          "wins": 44,
+          "draws": 0,
+          "losses": 48,
+          "win_rate": 0.4782608695652174,
+          "wilson_95ci_decided": [
+            0.3791213822510938,
+            0.5791430259787157
+          ]
+        }
+      }
+    }
+  },
+  "new_vs_v0": {
+    "all": {
+      "pairs": 300,
+      "diff": 0.018666666666666665,
+      "ci95": [
+        0.005103626556469518,
+        0.03222970677686381
+      ]
+    },
+    "script_ai": {
+      "pairs": 300,
+      "diff": -0.0033333333333333335,
+      "ci95": [
+        -0.014661798875600165,
+        0.007995132208933498
+      ]
+    },
+    "script_ai_x1.15": {
+      "pairs": 300,
+      "diff": 0.008333333333333333,
+      "ci95": [
+        -0.015468922207019195,
+        0.03213558887368586
+      ]
+    },
+    "tactical_heuristic": {
+      "pairs": 300,
+      "diff": 0.005,
+      "ci95": [
+        -0.02177700645618212,
+        0.03177700645618212
+      ]
+    },
+    "beam_v0": {
+      "pairs": 300,
+      "diff": 0.03,
+      "ci95": [
+        -0.007439054481391913,
+        0.06743905448139191
+      ]
+    },
+    "snapshot_pool": {
+      "pairs": 300,
+      "diff": 0.05333333333333334,
+      "ci95": [
+        0.018003115380949203,
+        0.08866355128571747
+      ]
+    }
+  },
+  "export": {
+    "file": "../out/commander_net.bytes",
+    "size_bytes": 50920,
+    "sha256": "80a1c5294dbefc659cf9a66353425f00cfa8c4b5d1fd196cc9d60a0a4e2c3993"
+  }
+}
