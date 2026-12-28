@@ -95,21 +95,21 @@ def test_ability_tbl_well_formed_utf8():
     assert "offline_hand_attack" not in text
 
 
-def test_melee_rows_7003_12042_12242_use_hand_attack():
+def test_melee_rows_7003_12042_12242_use_big_fire_explosion():
     _, rows = _load_rows(ABILITY_TBL)
     for row_id in ("7003", "12042", "12242"):
         row = rows[row_id]
         assert row["effect_action"] == ""
         assert row["effect_projectile"] == "offline_melee"
-        assert row["effect_hit"] == "hand_attack"
+        assert row["effect_hit"] == "big_fire_explosion"
 
 
 def test_ally_healing_and_buff_rows_rewired_off_784_bullet():
     _, rows = _load_rows(ABILITY_TBL)
     expected_hits = {
         "7841": ("HEALING", "hp_script_healing_hit"),
-        "7842": ("INJECTION_BUFF", "hand_charge"),
-        "80041": ("INJECTION_BUFF", "hand_charge"),
+        "7842": ("INJECTION_BUFF", "hp_script_healing_hit"),
+        "80041": ("INJECTION_BUFF", "hp_script_healing_hit"),
     }
     for row_id, (code, hit_fx) in expected_hits.items():
         row = rows[row_id]
@@ -121,6 +121,20 @@ def test_ally_healing_and_buff_rows_rewired_off_784_bullet():
         assert row["effect_action"] == ""
         assert row["effect_projectile"] == "offline_shockwave"
         assert row["effect_hit"] == hit_fx
+
+
+def test_dead_flame_hand_prefabs_exclusive_to_shower_ultimates():
+    _, rows = _load_rows(ABILITY_TBL)
+    hand_users = set()
+    for row_id, row in rows.items():
+        for col in EFFECT_COLUMNS:
+            if row.get(col, "").strip() in ("hand_charge", "hand_attack"):
+                hand_users.add(row_id)
+    assert hand_users == {"7011", "4242", "11562"}, f"unexpected hand_* users: {sorted(hand_users)}"
+    for row_id in ("7011", "4242", "11562"):
+        row = rows[row_id]
+        assert row["effect_projectile"] == "hand_charge"
+        assert row["effect_hit"] == "hand_attack"
 
 
 def test_all_ability_effects_resolve_to_retained_or_synthetic_set():

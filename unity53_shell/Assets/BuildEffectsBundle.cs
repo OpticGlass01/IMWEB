@@ -90,6 +90,7 @@ public class BuildEffectsBundle
     public static void BuildAll()
     {
         EnsureOfflineWeaponPrefabs();
+        BuildUltimateHandPrefab.Build();
         SanitizeAndTagEffects();
         BuildBundles();
     }

@@ -343,6 +343,7 @@ public class BattleFxSet
 	static bool IsAlphaBlendedFx(string texName, Material srcMat)
 	{
 		if (srcMat != null && srcMat.name == "sword_02alpha") return true;
+		if (srcMat != null && srcMat.name.EndsWith("_add")) return false;
 		if (string.IsNullOrEmpty(texName)) return false;
 		return texName.StartsWith("smoke")
 			|| texName.StartsWith("smokyRing")

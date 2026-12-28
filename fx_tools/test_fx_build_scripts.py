@@ -1,6 +1,7 @@
 """Static acceptance verification suite for Phase 3 Unity 5.3.3p3 FX scripts & assets."""
 from __future__ import annotations
 
+import hashlib
 import re
 from pathlib import Path
 
@@ -173,32 +174,118 @@ def test_build_effects_bundle_checks_source_texture_alpha():
     )
 
 
-def test_build_ultimate_hand_prefab_fixes_duration_and_max_particle_size_preserving_hand_shape():
+def test_build_ultimate_hand_prefab_dead_flame_spec_and_sanitizer_hooks():
     p = ASSETS_DIR / "BuildUltimateHandPrefab.cs"
     raw = p.read_text(encoding="utf-8", errors="replace")
     code = _strip_cs_comments(raw)
 
-    assert '"Mobile/Particles/Alpha Blended"' not in code
+    assert "public static void Build()" in code
+    assert '[MenuItem("MOE/Build Ultimate Hand Prefabs")]' in code
+    assert "Mobile/Particles/" not in code
+    assert '"Particles/Additive"' in code
     assert '"Particles/Alpha Blended"' in code
-    assert "lengthInSec" in code
-    assert "maxParticleSize" in code
 
-    # Deferred hand-shape structure must be preserved intact
-    for marker in (
-        "BuildCharge",
-        "BuildHand",
+    # Strict 5 Leahs VFX textures and explicit ConfigureFxTextureImporter alpha flags
+    for stem, flag in (
+        ("glow_ball2_grey", "false"),
+        ("Default_Particle", "true"),
+        ("Real_Smoke_VFX", "true"),
+        ("dust_star04", "true"),
+        ("max_particle_03", "true"),
+    ):
+        assert stem in code, f"missing Leahs texture reference: {stem}"
+        assert re.search(
+            rf'ConfigureFxTextureImporter\([^;\n]*{stem}\.png"[^;\n]*,\s*{flag}\s*\)',
+            code,
+        ), f"expected ConfigureFxTextureImporter(..., {flag}) for {stem}.png"
+
+    # Zero legacy hand texture/structure symbols remain
+    for legacy in (
+        "shockwave_a",
+        "glowring04",
+        "glow_ball_purple",
+        "spark01",
+        "dust_stone",
+        "FALL_HEIGHT",
+        "HAND_SIZE",
+        "PURPLE_HAND",
         "charge_ball",
         "charge_ring",
-        '"hand"',
-        '"shockwave"',
-        '"sparks"',
-        '"dust"',
-        "APPLY_TIME  = 1.60f",
-        "RING_SPAN   = 5.0f",
-        "FALL_HEIGHT = 7.0f",
-        "HAND_SIZE   = 9.0f",
+        "BuildHand",
     ):
-        assert marker in raw, f"deferred hand-shape structure marker missing: {marker}"
+        assert legacy not in raw, f"legacy hand marker must be removed: {legacy}"
+
+    # All 6 Dead Flame materials, timing contract, and 15 layers
+    for mat_name in (
+        "df_beam_add",
+        "df_glow_add",
+        "df_flare_add",
+        "df_spark_add",
+        "df_fire_add",
+        "df_smoke_alpha",
+    ):
+        assert f'"{mat_name}"' in code, f"missing material: {mat_name}"
+
+    assert re.search(r"\bAPPLY_TIME\s*=\s*1\.20f\b", code), "expected APPLY_TIME = 1.20f"
+    assert "CEBattleWeaponBuff" in code
+
+    for layer in (
+        "charge_core",
+        "charge_flare",
+        "charge_vortex_streaks",
+        "charge_embers",
+        "charge_ground_glow",
+        "guide_streaks",
+        "beam_torrent",
+        "beam_glow_bed",
+        "bokeh_orbs",
+        "flash_core",
+        "cross_flares",
+        "fireball_core",
+        "sparks",
+        "lingering_smoke",
+        "ground_scorch",
+    ):
+        assert f'"{layer}"' in code, f"missing layer: {layer}"
+
+    assert "ParticleSystemRenderMode.Stretch" in code
+    assert re.search(r"\bcameraVelocityScale\s*=\s*0f\b", code)
+    assert re.search(r"\bvelocityScale\s*=\s*0f\b", code)
+    assert re.search(r"\bmaxParticleSize\s*=\s*10f\b", code)
+    assert "r.sharedMaterial" in code
+    assert "lengthInSec" in code
+    assert "BattleFxSet.SetRandomConst" in code
+    assert "Quaternion.LookRotation" in code
+    assert "ParticleSystemShapeType.Box" in code
+
+    max_vals = [int(v) for v in re.findall(r"\.maxParticles\s*=\s*(\d+)", code)]
+    assert max_vals and all(v <= 256 for v in max_vals), f"maxParticles exceeds 256 or missing: {max_vals}"
+
+    # BattleFxSet.IsAlphaBlendedFx must guard *_add materials BEFORE Real_Smoke
+    bfs_code = _strip_cs_comments((ASSETS_DIR / "BattleFxSet.cs").read_text(encoding="utf-8", errors="replace"))
+    fn_match = re.search(r"IsAlphaBlendedFx\s*\([^)]*\)\s*\{([^}]*)\}", bfs_code, re.S)
+    assert fn_match, "missing BattleFxSet.IsAlphaBlendedFx"
+    fn_body = fn_match.group(1)
+    idx_add = fn_body.find('EndsWith("_add")')
+    idx_smoke = fn_body.find('"Real_Smoke"')
+    assert idx_add != -1 and idx_smoke != -1 and idx_add < idx_smoke, (
+        'IsAlphaBlendedFx must check EndsWith("_add") and return false before "Real_Smoke"'
+    )
+    assert re.search(r'EndsWith\("_add"\)\)\s*return\s+false\s*;', fn_body), (
+        'IsAlphaBlendedFx EndsWith("_add") guard must return false'
+    )
+
+    # BuildEffectsBundle.BuildAll must invoke BuildUltimateHandPrefab.Build() between EnsureOfflineWeaponPrefabs and SanitizeAndTagEffects
+    beb_code = _strip_cs_comments((ASSETS_DIR / "BuildEffectsBundle.cs").read_text(encoding="utf-8", errors="replace"))
+    ba_match = re.search(r"BuildAll\s*\(\s*\)\s*\{([^}]*)\}", beb_code, re.S)
+    assert ba_match, "missing BuildEffectsBundle.BuildAll"
+    ba_body = ba_match.group(1)
+    i_off = ba_body.find("EnsureOfflineWeaponPrefabs();")
+    i_ult = ba_body.find("BuildUltimateHandPrefab.Build();")
+    i_san = ba_body.find("SanitizeAndTagEffects();")
+    assert 0 <= i_off < i_ult < i_san, (
+        "BuildAll() must call BuildUltimateHandPrefab.Build() after EnsureOfflineWeaponPrefabs() and before SanitizeAndTagEffects()"
+    )
 
 
 def test_build_laser_prefab_creates_crossed_2plane_geometry_and_saves_assets():
@@ -284,6 +371,7 @@ def test_unity_5_3_3p3_api_compatibility_no_post_53_apis():
 
 def test_all_retain_prefabs_exist_on_disk_or_synthesized():
     beb_txt = (ASSETS_DIR / "BuildEffectsBundle.cs").read_text(encoding="utf-8", errors="replace")
+    assert "BuildUltimateHandPrefab.Build();" in _strip_cs_comments(beb_txt)
     retain_block = beb_txt.split("RETAIN_PREFABS")[1].split("};")[0]
     retain_names = re.findall(r'"([A-Za-z0-9_]+)"', retain_block)
     on_disk = {
@@ -291,9 +379,111 @@ def test_all_retain_prefabs_exist_on_disk_or_synthesized():
         for p in ASSETS_DIR.rglob("*.prefab")
         if "/Draft/" not in p.as_posix() and "/rec_draft/" not in p.as_posix()
     }
-    missing = [
-        n for n in retain_names
-        if n not in ("offline_melee", "offline_shockwave") and n not in on_disk
-    ]
+    synthesized = ("offline_melee", "offline_shockwave", "hand_charge", "hand_attack")
+    missing = [n for n in retain_names if n not in synthesized and n not in on_disk]
     assert missing == [], f"RETAIN_PREFABS missing from _unity_missile/Assets: {missing}"
+
+
+def test_ult_hand_contains_only_five_leahs_textures_with_android_metas():
+    ult_dir = ASSETS_DIR / "ult_hand"
+    assert ult_dir.is_dir(), f"missing {ult_dir}"
+
+    expected_pngs = {
+        "Default_Particle.png": (
+            "Default_Particle-CAB-b69e37a1cde6d4db96842ab5123b6e3b-16524887457758830099.png",
+            47,
+            1,
+        ),
+        "glow_ball2_grey.png": (
+            "glow_ball2_grey-CAB-b69e37a1cde6d4db96842ab5123b6e3b-10138854807765460185.png",
+            34,
+            0,
+        ),
+        "Real_Smoke_VFX.png": (
+            "Real_Smoke_VFX-CAB-b69e37a1cde6d4db96842ab5123b6e3b-3922390806253282944.png",
+            47,
+            1,
+        ),
+        "dust_star04.png": (
+            "dust_star04-CAB-b69e37a1cde6d4db96842ab5123b6e3b-8891000646852262176.png",
+            47,
+            1,
+        ),
+        "max_particle_03.png": (
+            "max_particle_03-CAB-b69e37a1cde6d4db96842ab5123b6e3b-13302578287227935450.png",
+            47,
+            1,
+        ),
+    }
+
+    actual_pngs = {p.name for p in ult_dir.rglob("*.png")}
+    assert actual_pngs == set(expected_pngs.keys()), (
+        f"Assets/ult_hand must contain strictly the 5 Leahs VFX PNGs, got {sorted(actual_pngs)}"
+    )
+
+    legacy_forbidden = (
+        "hand_attack.png",
+        "shockwave_a.png",
+        "glowring04.png",
+        "glow_ball_purple.png",
+        "spark01.png",
+        "dust_stone.png",
+        "hand_attack.mat",
+        "shockwave.mat",
+        "glowring.mat",
+        "glow_purple.mat",
+        "spark.mat",
+        "dust.mat",
+        "hand_charge.prefab",
+        "hand_attack.prefab",
+    )
+    remaining_legacy = [
+        str(p.relative_to(ult_dir))
+        for p in ult_dir.rglob("*")
+        if p.name in legacy_forbidden or p.name.removesuffix(".meta") in legacy_forbidden
+    ]
+    assert remaining_legacy == [], f"legacy hand assets remain in Assets/ult_hand: {remaining_legacy}"
+
+    src_dir = (
+        Path.home()
+        / "Downloads"
+        / "VarryUpBackend"
+        / "MasterOfEternity_1.1.7_APKPure"
+        / "source_trove"
+        / "일러스트"
+        / "픽시"
+        / "오리지널"
+        / "레아스"
+    )
+
+    seen_guids: set[str] = set()
+    for fname, (src_name, expected_fmt, expected_alpha) in expected_pngs.items():
+        png_path = ult_dir / fname
+        meta_path = ult_dir / f"{fname}.meta"
+        assert png_path.is_file(), f"missing texture: {png_path}"
+        assert meta_path.is_file(), f"missing meta: {meta_path}"
+
+        meta_txt = meta_path.read_text(encoding="utf-8", errors="replace")
+        gm = re.search(r"^guid:\s*([0-9a-f]{32})\s*$", meta_txt, re.M)
+        assert gm, f"invalid or missing 32-hex guid in {meta_path}"
+        guid = gm.group(1)
+        assert guid not in seen_guids, f"duplicate guid {guid} in {meta_path}"
+        seen_guids.add(guid)
+
+        assert re.search(r"^\s*enableMipMap:\s*0\s*$", meta_txt, re.M), f"enableMipMap must be 0 in {meta_path}"
+        assert re.search(r"^\s*maxTextureSize:\s*256\s*$", meta_txt, re.M), f"maxTextureSize must be 256 in {meta_path}"
+        assert re.search(rf"^\s*textureFormat:\s*{expected_fmt}\s*$", meta_txt, re.M), (
+            f"textureFormat must be {expected_fmt} in {meta_path}"
+        )
+        assert re.search(rf"^\s*alphaIsTransparency:\s*{expected_alpha}\s*$", meta_txt, re.M), (
+            f"alphaIsTransparency must be {expected_alpha} in {meta_path}"
+        )
+
+        if src_dir.is_dir():
+            src_path = src_dir / src_name
+            assert src_path.is_file(), f"source texture missing: {src_path}"
+            dst_sha = hashlib.sha256(png_path.read_bytes()).hexdigest()
+            src_sha = hashlib.sha256(src_path.read_bytes()).hexdigest()
+            assert dst_sha == src_sha, f"SHA-256 mismatch for {fname}: {dst_sha} != {src_sha}"
+
 

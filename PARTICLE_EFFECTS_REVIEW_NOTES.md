@@ -100,3 +100,29 @@ All four snippets comply with `dnspy-edit-method-usings.md` (fully qualified `Un
 3. **Patch `Assembly-CSharp.dll` via dnSpy:** Apply all 4 `dnspy_snippets/*.cs` methods using `Edit Method (C#)`.
 4. **On-Device Verification (LDPlayer 9 / Android):** Deploy built `effects`, `offline_tables/ability_tbl.xml`, and patched `Assembly-CSharp.dll` and verify laser crossed-plane visuals, missile smoke trail detach, heal/buff FX (`7841`/`7842`/`80041`), melee hits (`7003`/`12042`/`12242`), and suit idle PS height normalization.
 5. **Deferred Hand-Shape Redesign:** Once visual reference artwork is provided, redesign `hand_attack` / `hand_charge` geometry/hierarchy in `BuildUltimateHandPrefab.cs` (deliberately deferred per R3).
+
+---
+
+## 7. 2026-12-28 Dead Flame Ultimate VFX Replacement (`hand_charge` / `hand_attack`)
+
+Supersedes the deferred hand-shape item in §6.5. Because the legacy hand-effect textures are absent and the hand-shape structure was flawed, `hand_charge` and `hand_attack` were replaced in-place with a Unity 5.3.3p3 Android **Dead Flame (데드 프레임)** particle effect modeled on Leahs's ultimate (`https://www.youtube.com/watch?v=YxLQuOje8ac`), using **only** the 5 VFX textures from `source_trove/일러스트/픽시/오리지널/레아스`.
+
+### Changes Applied
+- **`unity53_shell/Assets/ult_hand/`:** Deleted all 6 legacy hand PNGs, 6 old `Materials/*.mat`, stale binary `hand_charge.prefab` / `hand_attack.prefab`, and their `.meta` files (28 files removed). Added strictly the 5 `레아스` PNGs (byte-for-byte SHA-256 verified) with fresh Unity 5.3 Android `.meta` files:
+  - `glow_ball2_grey.png` → `ETC_RGB4 (34)`, `alphaIsTransparency: 0`, `enableMipMap: 0`, `maxTextureSize: 256`
+  - `Default_Particle.png`, `Real_Smoke_VFX.png`, `dust_star04.png`, **`max_particle_03.png`** → `ETC2_RGBA8 (47)`, `alphaIsTransparency: 1`, `enableMipMap: 0`, `maxTextureSize: 256` (`max_particle_03` stores `RGB=255` where `alpha=0`, so `ETC2_RGBA8` is mandatory to prevent white-square artifacts).
+- **`unity53_shell/Assets/BuildUltimateHandPrefab.cs`:** Rewrote as Approach A (pure Shuriken particles, `public static void Build()`):
+  - 6 load-or-create materials (`df_beam_add`, `df_glow_add`, `df_flare_add`, `df_spark_add`, `df_fire_add` on `Particles/Additive`; `df_smoke_alpha` on `Particles/Alpha Blended`; `_TintColor = 0.5`).
+  - `hand_charge` (`1.20s` caster windup, `CEBattleWeaponBuff.m_ApplyTime = 1.20f`, 5 layers, total `maxParticles = 68`).
+  - `hand_attack` (`1.60s` single center-tile AoE blast sized for 3×3 / 5-tile footprint, since `CEBattleSkillShower.cs:80` passes `JGDIFFGDNNJ=false` and suppresses per-victim `PIHIDFODEDP` spawns; 10 layers, `flash_core` peak at `+0.40s`, diagonal `Box` + `Stretch` beams with `cameraVelocityScale = 0f` and `velocityScale = 0f`, `r.maxParticleSize = 10f`, `r.sharedMaterial`, total `maxParticles = 192`).
+- **`unity53_shell/Assets/BattleFxSet.cs`:** Added `if (srcMat != null && srcMat.name.EndsWith("_add")) return false;` before `texName.StartsWith("Real_Smoke")` inside `IsAlphaBlendedFx()` so `BuildEffectsBundle.SanitizePrefab()` preserves `df_fire_add` on `Particles/Additive`.
+- **`unity53_shell/Assets/BuildEffectsBundle.cs`:** Hooked `BuildUltimateHandPrefab.Build();` inside `BuildAll()` after `EnsureOfflineWeaponPrefabs()` and before `SanitizeAndTagEffects()`.
+- **`offline_tables/ability_tbl.xml` & `tools/test_offline_vfx_tables.py`:** Decoupled unrelated rows so `hand_charge` / `hand_attack` are exclusive to shower ultimates (`7011`, `4242`, `11562`):
+  - `7003`, `12042`, `12242`: `effect_hit="hand_attack"` → `"big_fire_explosion"`
+  - `7842`, `80041`: `effect_hit="hand_charge"` → `"hp_script_healing_hit"`
+- **Design & Plan Docs:** Added `docs/superpowers/specs/2026-12-28-dead-flame-ultimate-vfx-design.md` and `docs/superpowers/plans/2026-12-28-dead-flame-ultimate-vfx.md`.
+
+### Static Verification Results (Local Workstation — No Unity 5.3.3p3 / No `UnityPy`)
+- `pytest fx_tools/test_fx_build_scripts.py`: **14/14 passed** (including `레아스` SHA-256 + Android `.meta` checks, Unity 5.3 API compliance, sanitizer `_add` guard, bundle hook order, zero legacy hand assets, zero dangling `.meta`).
+- `pytest tools/test_offline_vfx_tables.py`: **6/6 passed** (including `hand_charge`/`hand_attack` exclusivity across all rows).
+- Live Unity 5.3.3p3 `effects` bundle compile (`BuildEffectsBundle.BuildAll`), `gate_effects_bundle.py` binary inspection, and LDPlayer 9 on-device visual QA remain to be run on the Unity build host.
