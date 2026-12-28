@@ -20,7 +20,7 @@
 
 - 파일 이름의 `-CAB-<해시>-<id>`는 떼고 가져옵니다.
 - **시트인지 먼저 봅니다.** `aw_explosion_04`는 4×4 시트라 Texture Sheet Animation이 필요하고, `HURRYCANE`이나 `max_fire_00`은 한 장이라 꺼야 합니다. 분할 수는 시트마다 다릅니다: `Anim_Triangle1` 4×1, `hit_3x2` 3×2(빈 칸 1개), `Sprite_spark01`과 `LightningDark_Blue` 4×4. `ps_catalog.json`에 있는 텍스처는 `sheet.tiles` 값을 봅니다.
-- 재질은 텍스처마다 하나, 셰이더 `Particles/Additive`, Tint (128,128,128,128)입니다.
+- 재질은 텍스처마다 하나, 셰이더 `Particles/Additive`, Tint (128,128,128,128)입니다. 밝은 곳 위에 어둡게 보이는 층(에밀리의 번개)만 `Particles/Alpha Blended`를 씁니다.
 - 이펙트가 다른 픽시와 같은 텍스처를 쓰더라도 연출은 그 픽시 영상을 따릅니다.
 
 ## 3. 값 유추
@@ -53,7 +53,7 @@
 
 - [ ] 복제한 층의 **Texture Sheet Animation**이 필요 없으면 껐는가 (켜 두면 1/16 조각이 네모로 보임)
 - [ ] 복제한 층의 Color / Rotation / Size over Lifetime이 그 층에 맞는가
-- [ ] 셰이더가 전부 `Particles/Additive`인가 (`Alpha Blended Premultiply`이면 둥근 테두리가 생김)
+- [ ] 셰이더가 `Particles/Additive`인가. 일부러 어둡게 겹치는 층만 예외로 `Particles/Alpha Blended` (`Alpha Blended Premultiply`이면 둥근 테두리가 생김)
 - [ ] 알파 그라디언트의 **0% 지점**이 맞는가
 - [ ] 부모 Looping이 꺼져 있고 부모 X가 0인가
 - [ ] `_hit`이 본체의 자식으로 들어가 있지 않은가
@@ -93,4 +93,34 @@
 - 라헬(`BattleLune_A_*`, 512px 색 + 노멀)처럼 파티클이 아니라 3D 모델로 보이는 텍스처가 있습니다. 이런 층은 메시가 따로 필요합니다. 영상은 아직 확인하지 않았습니다.
 
 **권장 구조:** 픽시마다 `<이름>.recipe.tsv`(한 줄 = 한 층: 부모, 텍스처, 시트, 위치, Delay, Duration, Lifetime, Speed, Size, 색, Rate, Burst, Shape, 렌더 모드, 알파)를 쓰고, 공용 에디터 스크립트 하나가 프리팹 두 개를 만들어 영상과 나란히 렌더합니다. 4절의 점검 항목은 복제 실수에서 나온 것이 많아 이 방식이면 대부분 사라집니다.
-**시험 대상:** 에밀리(롱 스피어). `pixie_tbl`에 이미 있고 아직 공용 이펙트를 쓰며, 텍스처 17종 중 6종의 원본 값이 남아 있습니다. 공용 빌더는 아직 없으므로, 승인 전까지는 1~5절대로 손으로 만듭니다.
+**시험 대상:** 에밀리(롱 스피어). `pixie_tbl`에 이미 있고 아직 공용 이펙트를 쓰며, 텍스처 17종 중 6종의 원본 값이 남아 있습니다. 시험 제작을 마쳤습니다(8절).
+
+## 8. 레시피 TSV + 공용 빌더
+
+`fx_tools/recipe/SkillFxBuilder.cs.txt`가 레시피 한 장으로 텍스처 가져오기, 재질, 프리팹, 렌더를 한 번에 처리합니다. 첫 레시피는 `fx_tools/recipe/emily_long_spear.tsv`(에밀리 "롱 스피어", 36줄)입니다. 빌드와 렌더 23장에 약 30초가 걸렸습니다.
+
+1. 사본 프로젝트의 `Assets/Editor/SkillFxBuilder.cs`로 복사합니다.
+2. 실행: `Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_<이름> -gout <렌더 폴더> -at 0.8,1.0,1.5 [-yaw 90]`
+3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다.
+
+| 열 | 쓰는 법 |
+|---|---|
+| prefab, layer | 프리팹 이름, 층 이름. 위 줄일수록 뒤에 그려짐 |
+| texture | 파일 이름에서 `-CAB-...` 앞부분. `@90`을 붙이면 90도 돌린 사본 |
+| blend | `add` 또는 `alpha`(밝은 곳 위에 어둡게 보이는 층) |
+| sheet | `-`, `4x4:play`(수명 동안 재생), `4x4:random`(한 칸 고정) |
+| render | `Billboard`, `HorizontalBillboard`(바닥), `VerticalBillboard`, `Stretch:<Length Scale>`(제자리 층도 방향을 잡도록 speed `0.01`), `Mesh:<뒤 길이>,<앞 길이>,<반지름>`(창 모양) |
+| pos, rot | 로컬 위치, 회전. 방출과 진행 방향은 +Z라서 위로 쏘려면 rot `-90,0,0` |
+| delay, dur, life, speed, size, spin0 | 뜻은 Inspector와 같음. `a..b`는 두 상수 사이 무작위(life, speed, size, spin0). life는 0.05초가 최소 |
+| color | `r,g,b,a`. `..`로 두 색 사이 무작위 |
+| rate, burst | 초당 개수, `시각:개수`를 빈칸으로 구분(Unity 5.3은 최대 4개). burst 시각은 delay 뒤부터 세며 dur보다 짧아야 함. 한 층에 동시에 최대 300개 |
+| shape | `-`, `Sphere:r`, `Hemisphere:r`, `Cone:r,각도`, `Box:x,y,z` |
+| alpha, grow | 수명 %와 값: `0:1 45:0.8 100:0` |
+| fly | `거리@시간`. 날아와서 멈추는 층(날아오는 입자와 멈춘 입자 둘로 만듦). size, spin0, color는 범위 없이 한 값만 쓰고, alpha와 grow는 도착한 뒤에만 적용됨 |
+
+에밀리에서 새로 배운 것:
+- 영상에 스킬을 두 번 쓴 장면이 있으면 둘 다 봅니다. 두 번째 사용에서 고리가 보라색이라, 색이 매번 조금 바뀐다는 것을 알 수 있었습니다.
+- `HorizontalBillboard`는 같은 Size라도 보통 Billboard보다 작게 보였습니다. 바닥 고리는 첫 추정값의 약 1.5배가 맞았습니다.
+- 0.1초보다 짧은 섬광은 30fps 렌더에서 한 장 차이로 빠질 수 있습니다.
+- 창 모양 그림은 텍스처 폴더에 없습니다. 원본은 별도 메시로 보이며, 빌더가 마름모 메시를 새로 만듭니다.
+- 모든 층이 표적에 모이는 스킬은 `_hit` 프리팹 하나에 담습니다. 게임은 시전 프리팹을 공격자 위치에 만들기 때문입니다.

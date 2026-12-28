@@ -22,4 +22,19 @@ Both prefabs are in `unity53_shell/Assets/ult_leas/` with their own materials an
 
 To preview, put `dead_flame` at (0, 1.2, -20) and `dead_flame_hit` at (0, 0.9, 0), then press Play. Start Delay counts from the start of the skill in both.
 
-These are the look only. They are not connected to the game yet: neither has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+### 에밀리 "롱 스피어" ([reference video](https://www.youtube.com/watch?v=-HpYo11PZSM))
+
+Built from a recipe table by a shared Unity 5.3 editor script. To change the effect, edit the table and run the script again.
+
+| What | Where |
+|---|---|
+| Recipe, 36 rows | [fx_tools/recipe/emily_long_spear.tsv](fx_tools/recipe/emily_long_spear.tsv) |
+| Builder: recipe → textures, materials, prefab, preview renders | [fx_tools/recipe/SkillFxBuilder.cs.txt](fx_tools/recipe/SkillFxBuilder.cs.txt) |
+| How to run it and what each column means | [fx_tools/SKILL4_EFFECT_GUIDE.md](fx_tools/SKILL4_EFFECT_GUIDE.md), section 8 |
+| Prefab `long_spear_hit`: 6 spears, blast, light pillar, final hit; about 0.8 to 3.6 s | `unity53_shell/Assets/ult_emily/` |
+
+All layers are centred on the target, so there is one prefab. Put it at the target's feet, (0, 0, 0). The spear mesh is newly made; the original was not in the extracted files.
+
+### Status
+
+The three prefabs are the look only. They are not connected to the game yet: none has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
