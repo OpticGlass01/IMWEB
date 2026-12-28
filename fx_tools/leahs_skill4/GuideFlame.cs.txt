@@ -1,0 +1,118 @@
+using System.IO;
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+public class GuideFlame
+{
+	const string D = "Assets/ult_leas/";
+	static GameObject root;
+	static Material Mt(string tex)
+	{
+		Material m = new Material(Shader.Find("Particles/Additive"));
+		m.mainTexture = (Texture2D)AssetDatabase.LoadAssetAtPath(D + tex + ".png", typeof(Texture2D));
+		m.SetColor("_TintColor", new Color(.5f, .5f, .5f, .5f));
+		if (m.mainTexture == null) Debug.LogError("[GF] no tex " + tex);
+		return m;
+	}
+	// dur=방출 시간, rate=초당, burst=한번에
+	static ParticleSystem PS(string n, string tex, Vector3 pos, float delay, float dur, float life, float speed, float size, Color col, float rate, int burst, int order)
+	{
+		GameObject g = new GameObject(n); g.transform.parent = root.transform; g.transform.localPosition = pos;
+		ParticleSystem p = g.AddComponent<ParticleSystem>();
+		p.loop = false; p.startDelay = delay; p.startLifetime = life; p.startSpeed = speed; p.startSize = size; p.startColor = col; p.maxParticles = 300;
+		SerializedObject so = new SerializedObject(p); so.FindProperty("lengthInSec").floatValue = dur; so.ApplyModifiedProperties();
+		ParticleSystem.EmissionModule e = p.emission; e.enabled = true; e.rate = new ParticleSystem.MinMaxCurve(rate);
+		if (burst > 0) e.SetBursts(new ParticleSystem.Burst[] { new ParticleSystem.Burst(0f, (short)burst, (short)burst) });
+		ParticleSystem.ShapeModule s = p.shape; s.enabled = false;
+		ParticleSystemRenderer r = p.GetComponent<ParticleSystemRenderer>(); r.sharedMaterial = Mt(tex); r.maxParticleSize = 100f; r.sortingOrder = order;
+		return p;
+	}
+	static void Rnd(ParticleSystem p, string prop, float a, float b)
+	{
+		SerializedObject so = new SerializedObject(p);
+		so.FindProperty("InitialModule." + prop + ".minMaxState").intValue = 3;
+		so.FindProperty("InitialModule." + prop + ".scalar").floatValue = b;
+		so.FindProperty("InitialModule." + prop + ".minCurve.m_Curve").arraySize = 1;
+		so.FindProperty("InitialModule." + prop + ".maxCurve.m_Curve").arraySize = 1;
+		so.FindProperty("InitialModule." + prop + ".minCurve.m_Curve").GetArrayElementAtIndex(0).FindPropertyRelative("value").floatValue = a / b;
+		so.FindProperty("InitialModule." + prop + ".maxCurve.m_Curve").GetArrayElementAtIndex(0).FindPropertyRelative("value").floatValue = 1f;
+		so.ApplyModifiedProperties();
+	}
+	static void RndCol(ParticleSystem p, Color a, Color b)
+	{
+		SerializedObject so = new SerializedObject(p);
+		so.FindProperty("InitialModule.startColor.minMaxState").intValue = 2;
+		so.FindProperty("InitialModule.startColor.minColor").colorValue = a;
+		so.FindProperty("InitialModule.startColor.maxColor").colorValue = b;
+		so.ApplyModifiedProperties();
+	}
+	static void Stretch(ParticleSystem p, float len) { ParticleSystemRenderer r = p.GetComponent<ParticleSystemRenderer>(); r.renderMode = ParticleSystemRenderMode.Stretch; r.lengthScale = len; r.velocityScale = 0f; }
+	static void Box(ParticleSystem p, float x, float y, float z) { ParticleSystem.ShapeModule s = p.shape; s.enabled = true; s.shapeType = ParticleSystemShapeType.Box; s.box = new Vector3(x, y, z); }
+	static void Sph(ParticleSystem p, float r) { ParticleSystem.ShapeModule s = p.shape; s.enabled = true; s.shapeType = ParticleSystemShapeType.Sphere; s.radius = r; }
+	static void Sheet(ParticleSystem p) { ParticleSystem.TextureSheetAnimationModule t = p.textureSheetAnimation; t.enabled = true; t.numTilesX = 4; t.numTilesY = 4; t.frameOverTime = new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, .999f)); }
+	static void Fade(ParticleSystem p, float a, float b)
+	{
+		ParticleSystem.ColorOverLifetimeModule c = p.colorOverLifetime; c.enabled = true; Gradient g = new Gradient();
+		g.SetKeys(new GradientColorKey[] { new GradientColorKey(Color.white, 0), new GradientColorKey(Color.white, 1) },
+			new GradientAlphaKey[] { new GradientAlphaKey(a > 0 ? 0 : 1, 0), new GradientAlphaKey(1, a), new GradientAlphaKey(1, b), new GradientAlphaKey(0, 1) });
+		c.color = new ParticleSystem.MinMaxGradient(g);
+	}
+	static void Grow(ParticleSystem p, float a, float b) { ParticleSystem.SizeOverLifetimeModule s = p.sizeOverLifetime; s.enabled = true; s.size = new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, a, 1, b)); }
+	static Color C(int r, int g, int b, int a) { return new Color32((byte)r, (byte)g, (byte)b, (byte)a); }
+
+	static void Build()
+	{
+		root = new GameObject("guide_dead_flame");
+		ParticleSystem p;
+		p = PS("01_speed_lines", "Default_Particle", new Vector3(0, 1.2f, -20), 0f, 3.75f, .3f, 300, .07f, Color.white, 40, 3, 4); Box(p, 26, 6, 1); Stretch(p, 500);
+		float[] dl = { 0f, .38f, .58f, .8f, 1f, 1.8f, 1.8f }; float[] en = { 3.25f, 1.7f, 1.7f, 1.6f, 1.7f, 3.25f, 3.25f }; float[] x = { 0, 2.5f, -2.5f, 5f, -5f, 1.2f, -1.2f };
+		for (int i = 0; i < 7; i++)
+		{
+			p = PS("02_beam_" + (i + 1), "aw_fireline_01", new Vector3(x[i], 1.2f, -20), dl[i], en[i] - dl[i], .5f, 300, 4.5f, C(255, 255, 255, 220), 12, 1, 6);
+			Stretch(p, 16);
+		}
+		p = PS("03_grey_flicker", "glow_ball2_grey", new Vector3(0, 1, 0), .4f, 3f, .3f, 0, 50, C(255, 255, 255, 110), 3.5f, 0, 3); Fade(p, .4f, .6f); Sph(p, 12);
+		p = PS("04_bubbles", "leas_explosion_04", new Vector3(0, 1.5f, 0), 1.3f, 2.8f, .3f, 0, 5, Color.white, 28, 0, 11); Rnd(p, "startSize", 1.5f, 6f); RndCol(p, C(255, 255, 255, 170), C(20, 110, 255, 170)); Sph(p, 9); Sheet(p);
+		p = PS("05_white_core", "Default_Particle", new Vector3(0, 1.2f, -20), 2.1f, 1.15f, .5f, 300, 3.5f, C(255, 235, 180, 255), 30, 2, 9); Box(p, 2.5f, .3f, 1); Stretch(p, 20);
+		p = PS("06_fire_cloud", "Real_Smoke_VFX", new Vector3(0, 0, 0), 2.1f, 1.35f, .35f, 0, 14, C(255, 105, 35, 170), 26, 6, 5); Rnd(p, "startSize", 20, 30); Rnd(p, "startRotation", 0.01f, 6.28f); Sph(p, 8); Fade(p, .3f, .6f);
+		p = PS("07_whiteout", "glow_ball2_grey", new Vector3(0, 1, 0), 3.25f, .5f, .5f, 0, 70, C(255, 255, 250, 255), 0, 4, 20); Fade(p, .15f, .9f);
+		p = PS("08_target_bubbles", "leas_explosion_04", new Vector3(0, .9f, 0), 3.7f, .5f, .3f, 0, 2, C(255, 255, 255, 130), 11, 1, 12); Rnd(p, "startSize", 1.6f, 2.6f); Sph(p, .25f); Sheet(p);
+		p = PS("09_target_ring", "HURRYCANE", new Vector3(0, .9f, 0), 3.7f, .5f, .35f, 0, 2.6f, C(255, 170, 60, 255), 8, 0, 13); Rnd(p, "startRotation", 0.01f, 6.28f); Fade(p, .2f, .5f); { ParticleSystem.RotationOverLifetimeModule r = p.rotationOverLifetime; r.enabled = true; r.z = new ParticleSystem.MinMaxCurve(6.28f); }
+		p = PS("10_white_glow", "Default_Particle", new Vector3(0, .9f, 0), 4.12f, .3f, .35f, 0, 10, C(255, 240, 210, 200), 0, 1, 10); Fade(p, .2f, .4f);
+		p = PS("11_star", "max_particle_03", new Vector3(0, .9f, 0), 4.2f, .3f, .2f, 0, 6.5f, Color.white, 0, 1, 16); Grow(p, .5f, 1.1f); Fade(p, 0, .5f);
+		p = PS("12_starburst", "shockwave02_02", new Vector3(0, .9f, 0), 4.2f, .3f, .25f, 0, 6f, C(255, 220, 140, 255), 0, 2, 15); Rnd(p, "startRotation", 0.01f, 6.28f); Grow(p, .5f, 1.1f); Fade(p, 0, .5f);
+		p = PS("13_fireball", "max_fire_00", new Vector3(0, .9f, 0), 4.22f, .4f, .5f, .4f, 2, C(255, 170, 70, 255), 0, 8, 14); Rnd(p, "startSize", 2f, 3f); Rnd(p, "startRotation", 0.01f, 6.28f); Sph(p, .15f); Grow(p, .8f, 1.2f); Fade(p, 0, .4f);
+		p = PS("14_fireball_core", "glow_ball2_grey", new Vector3(0, .9f, 0), 4.22f, .4f, .5f, 0, 2.6f, C(255, 130, 30, 255), 0, 3, 13); Fade(p, 0, .4f);
+		p = PS("15_sparks", "dust_star04", new Vector3(0, .9f, 0), 4.12f, .3f, .5f, 6, .22f, C(255, 220, 160, 255), 0, 30, 17); Rnd(p, "startSpeed", 4, 10); Sph(p, .3f); Stretch(p, 2.5f); Fade(p, 0, .6f);
+	}
+	public static void Render()
+	{
+		string[] a = System.Environment.GetCommandLineArgs(); string o = "_guide"; for (int i = 0; i < a.Length; i++) if (a[i] == "-gout") o = a[i + 1];
+		if (!Directory.Exists(o)) Directory.CreateDirectory(o);
+		EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+		GameObject u = GameObject.CreatePrimitive(PrimitiveType.Capsule); u.transform.position = new Vector3(0, .7f, 0); u.transform.localScale = new Vector3(.6f, .7f, .6f);
+		Material um = new Material(Shader.Find("Unlit/Color")); um.color = new Color(.25f, .27f, .33f); u.GetComponent<Renderer>().sharedMaterial = um;
+		Camera cam = new GameObject("cam").AddComponent<Camera>(); cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black; cam.fieldOfView = 40; cam.farClipPlane = 300;
+		cam.transform.position = new Vector3(7, 9, 7); cam.transform.LookAt(new Vector3(0, .7f, 0));
+		RenderTexture rt = new RenderTexture(640, 360, 24); cam.targetTexture = rt; RenderTexture.active = rt; Texture2D t = new Texture2D(640, 360, TextureFormat.RGB24, false);
+		foreach (int f in new int[] { 1, 4, 8, 15, 21, 34, 48, 60, 70, 84, 92, 102, 115, 120, 124, 128, 131, 137 })
+		{
+			Build(); ParticleSystem[] ps = root.GetComponentsInChildren<ParticleSystem>();
+			for (int i = 0; i < ps.Length; i++) { ps[i].randomSeed = (uint)(i * 77 + 5); for (int k = 0; k <= f; k++) ps[i].Simulate(k == 0 ? 0f : 1f / 30f, false, k == 0); }
+			cam.Render(); t.ReadPixels(new Rect(0, 0, 640, 360), 0, 0); t.Apply();
+			File.WriteAllBytes(Path.Combine(o, "f" + f.ToString("000") + ".png"), t.EncodeToPNG());
+			Object.DestroyImmediate(root);
+		}
+		foreach (int v in new int[] { 0, 1, 2, 3 })
+		{
+			root = new GameObject("edge"); ParticleSystem p = PS("edge", "aw_fireline_01", new Vector3(0, 1.2f, v < 2 ? 0 : -20), 0, 5, v % 2 == 0 ? 5 : .5f, v % 2 == 0 ? 2 : 300, 4.5f, Color.white, v % 2 == 0 ? 2 : 20, 0, 6);
+			if (v % 2 == 1) p.transform.localPosition = new Vector3(0, 1.2f, -20);
+			ParticleSystem.ShapeModule s = p.shape; s.enabled = true; s.shapeType = ParticleSystemShapeType.SingleSidedEdge; s.radius = 7;
+			if (v >= 2) p.transform.localRotation = Quaternion.Euler(90, 0, 0); Stretch(p, 16);
+			for (int k = 0; k <= 60; k++) p.Simulate(k == 0 ? 0f : 1f / 30f, false, k == 0);
+			Debug.Log("[GF] edge rotX=" + (v >= 2 ? 90 : 0) + " speed=" + p.startSpeed + " n=" + p.particleCount);
+			cam.Render(); t.ReadPixels(new Rect(0, 0, 640, 360), 0, 0); t.Apply(); File.WriteAllBytes(Path.Combine(o, "edge" + v + ".png"), t.EncodeToPNG()); Object.DestroyImmediate(root);
+		}
+		Debug.Log("[GF] done");
+	}
+}

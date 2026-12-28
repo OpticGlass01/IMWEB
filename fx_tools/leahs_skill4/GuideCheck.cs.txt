@@ -1,0 +1,16 @@
+using System.IO; using UnityEngine; using UnityEditor; using UnityEditor.SceneManagement;
+public class GuideCheck {
+	public static void Render() {
+		string[] a = System.Environment.GetCommandLineArgs(); string o = "_p"; for (int i = 0; i < a.Length; i++) if (a[i] == "-gout") o = a[i + 1]; Directory.CreateDirectory(o);
+		EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+		GameObject u = GameObject.CreatePrimitive(PrimitiveType.Capsule); u.transform.position = new Vector3(0, .7f, 0); u.transform.localScale = new Vector3(.6f, .7f, .6f); Material um = new Material(Shader.Find("Unlit/Color")); um.color = new Color(.25f, .27f, .33f); u.GetComponent<Renderer>().sharedMaterial = um;
+		Camera cam = new GameObject("cam").AddComponent<Camera>(); cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black; cam.fieldOfView = 40; cam.farClipPlane = 300; cam.transform.position = new Vector3(7, 9, 7); cam.transform.rotation = Quaternion.Euler(40, 225, 0);
+		RenderTexture rt = new RenderTexture(640, 360, 24); cam.targetTexture = rt; RenderTexture.active = rt; Texture2D t = new Texture2D(640, 360, TextureFormat.RGB24, false);
+		for (int c = 0; c < 1; c++) foreach (int f in new int[] { 15, 34, 60, 84, 102, 118, 128, 131, 137 }) {
+			GameObject r = new GameObject("all"); int si = 0;
+			foreach (string n in new string[] { "dead_flame", "dead_flame_hit" }) { GameObject g = (GameObject)Object.Instantiate(AssetDatabase.LoadAssetAtPath("Assets/_chk/" + n + ".prefab", typeof(GameObject))); g.transform.parent = r.transform; }
+			foreach (ParticleSystem p in r.GetComponentsInChildren<ParticleSystem>()) {
+				if (c == 1) { ParticleSystem.TextureSheetAnimationModule m = p.textureSheetAnimation; if (p.name.StartsWith("hit_")) m.enabled = false; Renderer q = p.GetComponent<Renderer>(); if (q.sharedMaterial.name.StartsWith("Default_Particle")) { Material d = new Material(Shader.Find("Particles/Additive")); d.mainTexture = q.sharedMaterial.mainTexture; q.sharedMaterial = d; } }
+				p.randomSeed = (uint)(si++ * 77 + 5); for (int k = 0; k <= f; k++) p.Simulate(k == 0 ? 0f : 1f / 30f, false, k == 0); }
+			cam.Render(); t.ReadPixels(new Rect(0, 0, 640, 360), 0, 0); t.Apply(); File.WriteAllBytes(Path.Combine(o, c + "_" + f + ".png"), t.EncodeToPNG()); Object.DestroyImmediate(r); }
+		Debug.Log("[GC] done"); } }
