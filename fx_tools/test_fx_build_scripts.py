@@ -261,6 +261,15 @@ def test_build_ultimate_hand_prefab_dead_flame_spec_and_sanitizer_hooks():
     max_vals = [int(v) for v in re.findall(r"\.maxParticles\s*=\s*(\d+)", code)]
     assert max_vals and all(v <= 256 for v in max_vals), f"maxParticles exceeds 256 or missing: {max_vals}"
 
+    # All layers use ColorOverLifetime gradients; startColor must stay Color.white to avoid double-multiplication
+    start_colors = re.findall(r"\.startColor\s*=\s*([^;]+);", code)
+    non_white = [c.strip() for c in start_colors if c.strip() != "Color.white"]
+    assert start_colors and non_white == [], f"non-white startColor multiplies with ColorOverLifetime: {non_white}"
+
+    # Fail fast in batchmode instead of silently omitting hand_charge/hand_attack
+    assert "throw new System.InvalidOperationException" in code or "throw new InvalidOperationException" in code
+    assert "return null;" not in code, "Mat() must throw on missing shader/texture instead of returning null"
+
     # BattleFxSet.IsAlphaBlendedFx must guard *_add materials BEFORE Real_Smoke
     bfs_code = _strip_cs_comments((ASSETS_DIR / "BattleFxSet.cs").read_text(encoding="utf-8", errors="replace"))
     fn_match = re.search(r"IsAlphaBlendedFx\s*\([^)]*\)\s*\{([^}]*)\}", bfs_code, re.S)

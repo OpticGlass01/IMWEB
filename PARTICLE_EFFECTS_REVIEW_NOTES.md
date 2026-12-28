@@ -125,4 +125,6 @@ Supersedes the deferred hand-shape item in §6.5. Because the legacy hand-effect
 ### Static Verification Results (Local Workstation — No Unity 5.3.3p3 / No `UnityPy`)
 - `pytest fx_tools/test_fx_build_scripts.py`: **14/14 passed** (including `레아스` SHA-256 + Android `.meta` checks, Unity 5.3 API compliance, sanitizer `_add` guard, bundle hook order, zero legacy hand assets, zero dangling `.meta`).
 - `pytest tools/test_offline_vfx_tables.py`: **6/6 passed** (including `hand_charge`/`hand_attack` exclusivity across all rows).
+- `py_compile mecha_build/gate_effects_bundle.py`: **exit 0**.
+- Final code review fixes applied before push: set `startColor = Color.white` on all 9 gradient-colored layers in `BuildUltimateHandPrefab.cs` (preventing `startColor × ColorOverLifetime` double-multiplication on alpha/amber ramps) and replaced silent `return null` / early `return` in `Mat()` / `Build()` / `Verify()` with `throw new System.InvalidOperationException(...)` so missing assets fail fast during batchmode builds. Verified zero pre-existing `*_add.mat` collisions in `Assets/`.
 - Live Unity 5.3.3p3 `effects` bundle compile (`BuildEffectsBundle.BuildAll`), `gate_effects_bundle.py` binary inspection, and LDPlayer 9 on-device visual QA remain to be run on the Unity build host.

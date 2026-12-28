@@ -70,11 +70,6 @@ public class BuildUltimateHandPrefab
         Material mSpark = Mat("df_spark_add",   "dust_star04",      true);
         Material mFire  = Mat("df_fire_add",    "Real_Smoke_VFX",   true);
         Material mSmoke = Mat("df_smoke_alpha", "Real_Smoke_VFX",   false);
-        if (mBeam == null || mGlow == null || mFlare == null ||
-            mSpark == null || mFire == null || mSmoke == null)
-        {
-            return;
-        }
 
         BuildCharge(mBeam, mGlow, mFlare, mSpark);
         BuildDeadFlame(mBeam, mGlow, mFlare, mSpark, mFire, mSmoke);
@@ -143,7 +138,7 @@ public class BuildUltimateHandPrefab
         streaks.startLifetime = 0.35f;
         streaks.startSize     = 0.14f;
         streaks.startSpeed    = 4.8f;
-        streaks.startColor    = new Color(1.0f, 0.62f, 0.18f, 1f);
+        streaks.startColor    = Color.white;
         streaks.maxParticles  = 24;
         SetDuration(streaks, 1.10f);
         Bursts(streaks, new ParticleSystem.Burst[] {
@@ -166,7 +161,7 @@ public class BuildUltimateHandPrefab
         embers.startLifetime   = 0.55f;
         embers.startSize       = 0.36f;
         embers.startSpeed      = 2.8f;
-        embers.startColor      = new Color(1.0f, 0.72f, 0.28f, 1f);
+        embers.startColor      = Color.white;
         embers.maxParticles    = 32;
         embers.simulationSpace = ParticleSystemSimulationSpace.World;
         SetDuration(embers, 1.20f);
@@ -190,7 +185,7 @@ public class BuildUltimateHandPrefab
         ground.startLifetime = APPLY_TIME;
         ground.startSize     = 3.4f;
         ground.startSpeed    = 0f;
-        ground.startColor    = new Color(1.0f, 0.50f, 0.12f, 1f);
+        ground.startColor    = Color.white;
         ground.maxParticles  = 4;
         SetDuration(ground, APPLY_TIME);
         Bursts(ground, new ParticleSystem.Burst[] { BurstAt(0f, 1) });
@@ -227,7 +222,7 @@ public class BuildUltimateHandPrefab
         guide.startLifetime = 0.34f;
         guide.startSize     = 0.11f;
         guide.startSpeed    = 28.0f;
-        guide.startColor    = new Color(1.0f, 0.96f, 0.80f, 1f);
+        guide.startColor    = Color.white;
         guide.maxParticles  = 20;
         SetDuration(guide, 0.44f);
         Bursts(guide, new ParticleSystem.Burst[] { BurstAt(0.00f, 6), BurstAt(0.10f, 6) });
@@ -273,7 +268,7 @@ public class BuildUltimateHandPrefab
         glowBed.startLifetime = 0.46f;
         glowBed.startSize     = 1.75f;
         glowBed.startSpeed    = 18.0f;
-        glowBed.startColor    = new Color(1.0f, 0.58f, 0.16f, 0.55f);
+        glowBed.startColor    = Color.white;
         glowBed.maxParticles  = 18;
         SetDuration(glowBed, 0.64f);
         Bursts(glowBed, new ParticleSystem.Burst[] { BurstAt(0.00f, 5), BurstAt(0.12f, 6) });
@@ -295,7 +290,7 @@ public class BuildUltimateHandPrefab
         bokeh.startLifetime = 0.80f;
         bokeh.startSize     = 2.6f;
         bokeh.startSpeed    = 1.4f;
-        bokeh.startColor    = new Color(1.0f, 0.86f, 0.56f, 0.48f);
+        bokeh.startColor    = Color.white;
         bokeh.maxParticles  = 20;
         SetDuration(bokeh, 1.20f);
         Bursts(bokeh, new ParticleSystem.Burst[] {
@@ -321,7 +316,7 @@ public class BuildUltimateHandPrefab
         flash.startLifetime = 0.34f;
         flash.startSize     = 8.0f;
         flash.startSpeed    = 0f;
-        flash.startColor    = new Color(1.0f, 0.96f, 0.82f, 0.95f);
+        flash.startColor    = Color.white;
         flash.maxParticles  = 4;
         SetDuration(flash, 0.66f);
         Bursts(flash, new ParticleSystem.Burst[] { BurstAt(0f, 1) });
@@ -395,7 +390,7 @@ public class BuildUltimateHandPrefab
         sparks.startLifetime   = 0.80f;
         sparks.startSize       = 0.50f;
         sparks.startSpeed      = 6.8f;
-        sparks.startColor      = new Color(1.0f, 0.78f, 0.32f, 1f);
+        sparks.startColor      = Color.white;
         sparks.maxParticles    = 48;
         sparks.gravityModifier = 1.8f;
         sparks.simulationSpace = ParticleSystemSimulationSpace.World;
@@ -447,7 +442,7 @@ public class BuildUltimateHandPrefab
         scorch.startLifetime = 0.98f;
         scorch.startSize     = 5.4f;
         scorch.startSpeed    = 0f;
-        scorch.startColor    = new Color(1.0f, 0.48f, 0.10f, 1f);
+        scorch.startColor    = Color.white;
         scorch.maxParticles  = 4;
         SetDuration(scorch, 1.32f);
         Bursts(scorch, new ParticleSystem.Burst[] { BurstAt(0f, 1) });
@@ -473,8 +468,7 @@ public class BuildUltimateHandPrefab
         Shader sh = Shader.Find(shaderName);
         if (sh == null)
         {
-            Debug.LogError("[DeadFlame] shader not found: " + shaderName);
-            return null;
+            throw new System.InvalidOperationException("[DeadFlame] shader not found: " + shaderName);
         }
 
         string path = MATDIR + "/" + matName + ".mat";
@@ -490,8 +484,7 @@ public class BuildUltimateHandPrefab
         Texture2D tex = AssetDatabase.LoadAssetAtPath<Texture2D>(texPath);
         if (tex == null)
         {
-            Debug.LogError("[DeadFlame] texture missing: " + texPath);
-            return null;
+            throw new System.InvalidOperationException("[DeadFlame] texture missing: " + texPath);
         }
         m.mainTexture = tex;
         if (m.HasProperty("_TintColor"))
@@ -641,8 +634,7 @@ public class BuildUltimateHandPrefab
         GameObject chk = AssetDatabase.LoadAssetAtPath<GameObject>(path);
         if (chk == null)
         {
-            Debug.LogError("[DeadFlame] prefab did not save: " + path);
-            return;
+            throw new System.InvalidOperationException("[DeadFlame] prefab did not save: " + path);
         }
         AssetImporter ai = AssetImporter.GetAtPath(path);
         ParticleSystem[] pss = chk.GetComponentsInChildren<ParticleSystem>(true);
