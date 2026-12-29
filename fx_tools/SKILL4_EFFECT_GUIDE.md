@@ -106,7 +106,7 @@
 4. 끝나면 `uv run --no-project --python 3.12 --with UnityPy --with numpy python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹을 검사합니다. 모든 층의 모든 열(텍스처, 셰이더, 위치, 회전, 색, 범위의 하한과 상한, Burst, Shape, 시트, 곡선, 렌더 모드), 층의 개수와 순서, 게이트 조건(입자 상한 256, 자기 재질), 참조를 봅니다.
 5. 번들에 넣을 때는 `unity53_shell/Assets/BuildEffectsBundle.cs`의 `RECIPE_DIRS`에 `Assets/ult_<이름>/`이 있어야 합니다. 없으면 번들 정리 코드가 셰이더를 텍스처 이름 규칙으로 바꿉니다(예: `smoke`로 시작하면 Alpha Blended). `test_skill4_recipes.py`가 빠진 폴더를 알려 줍니다. 2026-12-29에 여섯 폴더를 정리 단계에 넣고 안드로이드 시험 번들로 묶어 봤고, 저장값은 그대로였습니다. 실제 번들에 넣으려면 `RETAIN_PREFABS`에도 이름을 더합니다.
 
-빌더는 텍스처를 안드로이드 게이트에 맞게 임포트합니다(알파 있음 `ETC2_RGBA8`, 없음 `ETC_RGB4`, 밉맵 없음, 256px 이하). 부모 시스템에도 재질과 상한을 넣습니다. 재질과 셰이더가 없거나 `alpha` 층의 텍스처에 알파가 없으면 바로 멈춥니다.
+빌더는 텍스처를 안드로이드 게이트에 맞게 임포트합니다(알파 있음 `ETC2_RGBA8`, 없음 `ETC_RGB4`, 밉맵 없음, 256px 이하, 가장자리는 `Clamp`). `Repeat`이면 끝까지 밝은 텍스처를 `Stretch`로 쓸 때 반대쪽 끝에 가는 밝은 줄이 생깁니다. 2026-12-29에 바꿨으므로 그 전에 빌드한 에밀리와 Wave 1의 `.meta`는 다시 빌드할 때 `Clamp`가 됩니다. 부모 시스템에도 재질과 상한을 넣습니다. 재질과 셰이더가 없거나 `alpha` 층의 텍스처에 알파가 없으면 바로 멈춥니다.
 
 ### Unity가 없는 PC에서
 

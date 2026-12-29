@@ -56,11 +56,15 @@ milky_way	flash_cloud	smoke06	add	-	Billboard	-3.65,0.05,-3.65	-90,0,0	4.237	0.1
 milky_way	flash_lines	glow_ball2_grey	add	-	Stretch:40	-3.3,0.3,-3.3	-90,0,0	4.137	0.1	0.14	130..290	0.1..0.2	0	255,255,255,255	0	0:170 0.036:80	Cone:4,89	0:0 45:0 47:1 100:0.8	-	-	-
 milky_way	flash_dashes	glow_ball2_grey	add	-	Stretch:14	-3.3,0.3,-3.3	-90,0,0	4.22	0.3	0.12..0.2	30..60	0.1..0.22	0	255,255,255,255	220	-	Cone:11,89	-	-	-	-
 milky_way	spark_fire	aw_explosion_01	add	-	Billboard	-2,1.6,-2	0,0,0	4.19	0.25	0.1	0	1.2..2	0..360	255,255,255,255	30	0:4	Box:7,1.6,7	-	-	-	-
-milky_way_hit	hit_halo	smokyRing_01	add	-	HorizontalBillboard	0,0.04,0	0,0,0	4.703	0.1	2.1	0	5.4	0	0,50,215,255	0	0:2	-	0:0.8 80:0.85 100:0	-	-	-
-milky_way_hit	hit_ring	HURRYCANE	add	-	HorizontalBillboard	0,0.05,0	0,0,0	4.703	0.1	2.1	0	3.4..4.4	0..360	50,140,255,255	0	0:4	-	0:1 80:1 100:0	-	-	-
-milky_way_hit	hit_ring_line	halfring01_03	add	-	HorizontalBillboard	0,0.05,0	0,0,0	4.703	0.1	2.1	0	2.4..3.8	0..360	15,95,225,255	0	0:3	-	0:0.7 80:0.7 100:0	-	-	-
-milky_way_hit	hit_dot_1	Default_Particle	alpha	-	Billboard	1.06,0.1,0.07	0,0,0	4.27	0.1	2.4	0	0.55	0	40,230,255,255	0	0:1	-	0:1 80:1 100:0	-	-	-
-milky_way_hit	hit_dot_2	Default_Particle	alpha	-	Billboard	-1.06,0.1,-0.07	0,0,0	4.27	0.1	2.4	0	0.55	0	40,230,255,255	0	0:1	-	0:1 80:1 100:0	-	-	-
+milky_way_hit	hit_ground_glow	glow_ball2_grey	add	-	HorizontalBillboard	0,0.03,0	0,0,0	4.703	0.1	1.97	0	6	0	0,50,115,255	0	0:1	-	0:1 71:1 81:0.7 91:0.25 100:0	-	-	-
+milky_way_hit	hit_halo	smokyRing_01	add	-	HorizontalBillboard	0,0.04,0	0,0,0	4.703	0.1	1.97	0	4.05	0	0,80,205,255	0	0:2	-	0:0.8 71:0.8 81:0.55 91:0.2 100:0	-	-	-
+milky_way_hit	hit_halo_out	smokyRing_01	add	-	HorizontalBillboard	0,0.04,0	0,0,0	4.703	0.1	1.97	0	5.4	0	0,90,210,255	0	0:1	-	0:0.8 71:0.8 81:0.55 91:0.2 100:0	-	-	-
+milky_way_hit	hit_ring	HURRYCANE	add	-	HorizontalBillboard	0,0.05,0	0,0,0	4.703	0.1	1.97	0	2.5..3	0..360	30,150,255,255	0	0:3	-	0:1 71:1 81:0.7 91:0.25 100:0	-	-	-
+milky_way_hit	hit_ring_line	smokyRing_01	add	-	HorizontalBillboard	0,0.05,0	0,0,0	4.703	0.1	1.97	0	2.7	0..360	0,100,220,255	0	0:1	-	0:0.7 71:0.7 81:0.5 91:0.18 100:0	-	-	-
+milky_way_hit	hit_dot_1	smoke06	alpha	-	Billboard	1.06,0.1,0.07	0,0,0	4.27	0.1	2.48	0	0.36	0	40,240,255,255	0	0:1	-	0:1 95:1 100:0	-	-	-
+milky_way_hit	hit_dot_2	smoke06	alpha	-	Billboard	-1.06,0.1,-0.07	0,0,0	4.27	0.1	2.48	0	0.36	0	40,240,255,255	0	0:1	-	0:1 95:1 100:0	-	-	-
+milky_way_hit	hit_dot_glow_1	Default_Particle	add	-	Billboard	1.06,0.1,0.07	0,0,0	4.703	0.1	2.05	0	1.3	0	20,170,255,255	0	0:1	-	0:1 94:1 100:0	-	-	-
+milky_way_hit	hit_dot_glow_2	Default_Particle	add	-	Billboard	-1.06,0.1,-0.07	0,0,0	4.703	0.1	2.05	0	1.3	0	20,170,255,255	0	0:1	-	0:1 94:1 100:0	-	-	-
 milky_way_hit	hit_pillar	glow_ball2_grey	add	-	Stretch:2.2	0,6.2,0	-90,0,0	4.703	0.1	2.3	0.01	3.2	0	8,75,170,255	0	0:1	-	0:0 12:0.8 80:0.8 100:0	-	-	-
 milky_way_hit	hit_body	glow_ball1_grey	add	-	Billboard	0,1,0	0,0,0	4.603	0.1	2.4	0	3.4	0	40,120,240,255	0	0:1	-	0:1 80:0.8 100:0	-	-	-
 milky_way_hit	hit_lines	glow_ball2_grey	add	-	Stretch:75	0,3,0	-90,0,0	4.58	2.05	0.4..0.6	6..11	0.05..0.08	0	90,180,240,255	22	-	Cone:1.35,0	0:0 20:1 70:1 100:0	-	-	-

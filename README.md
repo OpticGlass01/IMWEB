@@ -63,13 +63,13 @@ Recipes and textures only. **The prefabs are not built yet:** that needs a PC wi
 
 | Pixie, skill, video | Recipe | Prefabs to build | Ends / damage number | Most screen layers at once | Process and picture |
 |---|---|---|---|---|---|
-| 아이린 "밀키 웨이" ([video](https://www.youtube.com/watch?v=ZabM_oHYbQg)) | [59 rows](fx_tools/recipe/airin_milky_way.tsv) | `milky_way`, `milky_way_hit` | 7.25 s / 4.7 s (heal) | 10.1 | [process](fx_tools/recipe/PROCESS_airin_milky_way.md), [picture](fx_tools/recipe/airin_compare.jpg) |
-| 네이즈 "1000t 어택" ([video](https://www.youtube.com/watch?v=c-dICzcrgLA)) | [65 rows](fx_tools/recipe/neiz_1000t_attack.tsv) | `n1000t_attack`, `n1000t_attack_hit` | 3.3 s / 2.07 s | 11.7 | [process](fx_tools/recipe/PROCESS_neiz_1000t_attack.md), [picture](fx_tools/recipe/neiz_compare.jpg) |
-| 데비 "데들리 키스" ([video](https://www.youtube.com/watch?v=baWBlddou6Y)) | [51 rows](fx_tools/recipe/debi_deadly_kiss.tsv) | `deadly_kiss`, `deadly_kiss_hit` | 3.97 s / 3.5 s | 10.3 | [process](fx_tools/recipe/PROCESS_debi_deadly_kiss.md), [picture](fx_tools/recipe/debi_compare.jpg) |
-| 안나 "미스터리 사인" ([video](https://www.youtube.com/watch?v=zC9u8dsAKm8)) | [110 rows](fx_tools/recipe/anna_mystery_sign.tsv) | `mystery_sign`, `mystery_sign_hit` | 6.33 s / none (buff) | 11.9 | [process](fx_tools/recipe/PROCESS_anna_mystery_sign.md), [picture](fx_tools/recipe/anna_compare.jpg) |
-| 에이프릴 "리플렉션 미러" ([video](https://www.youtube.com/watch?v=EWw7mw8NKDw)) | [81 rows](fx_tools/recipe/april_reflection_mirror.tsv) | `reflection_mirror`, `reflection_mirror_hit` | 4.87 s / 4.3 s | 8.3 | [process](fx_tools/recipe/PROCESS_april_reflection_mirror.md), [picture](fx_tools/recipe/april_compare.jpg) |
+| 아이린 "밀키 웨이" ([video](https://www.youtube.com/watch?v=ZabM_oHYbQg)) | [63 rows](fx_tools/recipe/airin_milky_way.tsv) | `milky_way`, `milky_way_hit` | 7.26 s / 4.7 s (heal) | 11.1 | [process](fx_tools/recipe/PROCESS_airin_milky_way.md), [picture](fx_tools/recipe/airin_compare.jpg) |
+| 네이즈 "1000t 어택" ([video](https://www.youtube.com/watch?v=c-dICzcrgLA)) | [70 rows](fx_tools/recipe/neiz_1000t_attack.tsv) | `n1000t_attack`, `n1000t_attack_hit` | 3.3 s / 2.07 s | 11.6 | [process](fx_tools/recipe/PROCESS_neiz_1000t_attack.md), [picture](fx_tools/recipe/neiz_compare.jpg) |
+| 데비 "데들리 키스" ([video](https://www.youtube.com/watch?v=baWBlddou6Y)) | [53 rows](fx_tools/recipe/debi_deadly_kiss.tsv) | `deadly_kiss`, `deadly_kiss_hit` | 3.97 s / 3.5 s | 11.3 | [process](fx_tools/recipe/PROCESS_debi_deadly_kiss.md), [picture](fx_tools/recipe/debi_compare.jpg) |
+| 안나 "미스터리 사인" ([video](https://www.youtube.com/watch?v=zC9u8dsAKm8)) | [110 rows](fx_tools/recipe/anna_mystery_sign.tsv) | `mystery_sign`, `mystery_sign_hit` | 6.44 s / none (buff) | 12.2 | [process](fx_tools/recipe/PROCESS_anna_mystery_sign.md), [picture](fx_tools/recipe/anna_compare.jpg) |
+| 에이프릴 "리플렉션 미러" ([video](https://www.youtube.com/watch?v=EWw7mw8NKDw)) | [82 rows](fx_tools/recipe/april_reflection_mirror.tsv) | `reflection_mirror`, `reflection_mirror_hit` | 4.85 s / 4.3 s | 11.0 | [process](fx_tools/recipe/PROCESS_april_reflection_mirror.md), [picture](fx_tools/recipe/april_compare.jpg) |
 
-- Screen layers are measured at the camera distance used for the comparison, over every frame at 30 fps.
+- Screen layers are measured at the camera distance used for the comparison, over every frame at 30 fps. A closer camera covers more (에이프릴 15.8, 아이린 12.8, 데비 12.5 at distance 1).
 - Textures are in `unity53_shell/Assets/ult_<airin, neiz, debi, anna, april>/`. Copy that folder into the Unity project before the build; the borrowed textures are in it.
 
 ### Status

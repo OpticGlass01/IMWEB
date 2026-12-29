@@ -96,7 +96,7 @@ class View:
         self.fill += ok.sum()
         tu, tv = uv(s[ok], t[ok]); H, W = tex.shape[:2]
         fx, fy = tu * W - .5, (1 - tv) * H - .5; ix, iy = np.floor(fx).astype(int), np.floor(fy).astype(int); fx, fy = (fx - ix)[:, None], (fy - iy)[:, None]
-        g = lambda dx, dy: tex[(iy + dy) % H, (ix + dx) % W]
+        g = lambda dx, dy: tex[np.clip(iy + dy, 0, H - 1), np.clip(ix + dx, 0, W - 1)]  # 빌더의 Clamp와 같음
         px = ((g(0, 0) * (1 - fx) + g(1, 0) * fx) * (1 - fy) + (g(0, 1) * (1 - fx) + g(1, 1) * fx) * fy) * col
         dst = self.img[ys, xs]; al = np.clip(px[:, 3:], 0, 1); rgb = np.clip(px[:, :3], 0, 1)
         dst[ok] = np.clip(rgb * al + dst[ok] * (1 - al if blend == 'alpha' else 1), 0, 1)

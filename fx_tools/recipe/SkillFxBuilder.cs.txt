@@ -36,7 +36,7 @@ public class SkillFxBuilder
 		// 안드로이드 게이트: 알파가 있으면 ETC2_RGBA8, 없으면 ETC_RGB4. 밉맵 없음, 256px 이하 (stage_textures.py의 .meta와 같은 값)
 		TextureImporter ti = AssetImporter.GetAtPath(file) as TextureImporter; if (ti == null) throw new Exception("not imported: " + file);
 		bool alpha = ti.DoesSourceTextureHaveAlpha(); TextureImporterFormat fmt = alpha ? TextureImporterFormat.ETC2_RGBA8 : TextureImporterFormat.ETC_RGB4;
-		ti.textureType = TextureImporterType.Advanced; ti.mipmapEnabled = false; ti.alphaIsTransparency = alpha; ti.maxTextureSize = 256; ti.textureFormat = fmt; ti.SetPlatformTextureSettings("Android", 256, fmt); ti.SaveAndReimport();
+		ti.textureType = TextureImporterType.Advanced; ti.mipmapEnabled = false; ti.wrapMode = TextureWrapMode.Clamp; ti.alphaIsTransparency = alpha; ti.maxTextureSize = 256; ti.textureFormat = fmt; ti.SetPlatformTextureSettings("Android", 256, fmt); ti.SaveAndReimport();
 		if (blend == "alpha" && !alpha) throw new Exception("alpha blend needs a texture with alpha: " + name);
 		Texture2D made = AssetDatabase.LoadAssetAtPath<Texture2D>(file); if (made == null) throw new Exception("texture not loaded: " + file); return made;
 	}

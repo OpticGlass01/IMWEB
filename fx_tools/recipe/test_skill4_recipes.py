@@ -83,6 +83,7 @@ def test_android_metas(key):
         assert re.findall(r'enableMipMap: (\d)', m) == ['0'] and re.findall(r'alphaIsTransparency: (\d)', m) == [str(int(a))], png
         assert set(re.findall(r'textureFormat: (-?\d+)', m)) == {'47' if a else '34'} and set(re.findall(r'maxTextureSize: (\d+)', m)) == {'256'}, png
         assert 'buildTarget: Android' in m, png
+        assert 'wrapMode: 1\n' in m or glob.glob(folder(key) + '/*.prefab'), png  # Clamp. 먼저 빌드한 프리팹은 다시 빌드할 때 바뀐다
 
 
 def test_meta_files():

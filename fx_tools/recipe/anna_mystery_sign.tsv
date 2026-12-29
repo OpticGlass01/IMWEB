@@ -10,8 +10,6 @@
 # borrow: ch2_spark_01=네이즈
 # borrow: max_particle_03=에레스
 prefab	layer	texture	blend	sheet	render	pos	rot	delay	dur	life	speed	size	spin0	color	rate	burst	shape	alpha	grow	fly	color_life
-mystery_sign	sign_m5_1	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	-7.5,0.02,1.5	0,0,0	1.503	0.1	2.2284	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.6:1 100:1	-	-	-
-mystery_sign	sign_1_m5	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	1.5,0.02,-7.5	0,0,0	1.503	0.1	2.2284	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.6:1 100:1	-	-	-
 mystery_sign	sign_m4_m4	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	-6,0.02,-6	0,0,0	1.37	0.1	2.2283	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.6:1 100:1	-	-	-
 mystery_sign	sign_m4_m2	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	-6,0.02,-3	0,0,0	1.37	0.1	2.2283	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.6:1 100:1	-	-	-
 mystery_sign	sign_m2_m4	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	-3,0.02,-6	0,0,0	1.37	0.1	2.2283	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.6:1 100:1	-	-	-
@@ -34,85 +32,87 @@ mystery_sign	sign_m1_3	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	-1.5,0
 mystery_sign	sign_0_3	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	0,0.02,4.5	0,0,0	1.203	0.1	2.2617	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.4:1 100:1	-	-	-
 mystery_sign	sign_3_m1	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	4.5,0.02,-1.5	0,0,0	1.203	0.1	2.2617	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.4:1 100:1	-	-	-
 mystery_sign	sign_3_0	Mystery_Sign_01	add	4x4:random	HorizontalBillboard	4.5,0.02,0	0,0,0	1.203	0.1	2.2617	0	2.1213	180	0,75,225,255..20,165,205,255	0	0:1	-	0:0.2 12.4:1 100:1	-	-	-
-mystery_sign	cup_m3_m5	ROUND	add	-	HorizontalBillboard	-4.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m4_m4	ROUND	add	-	HorizontalBillboard	-6,0,-6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m5_m3	ROUND	add	-	HorizontalBillboard	-7.5,0,-4.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_m5	ROUND	add	-	HorizontalBillboard	-1.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_m4	ROUND	add	-	HorizontalBillboard	-3,0,-6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_m3	ROUND	add	-	HorizontalBillboard	-4.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m4_m2	ROUND	add	-	HorizontalBillboard	-6,0,-3	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m5_m1	ROUND	add	-	HorizontalBillboard	-7.5,0,-1.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_m3	ROUND	add	-	HorizontalBillboard	-3,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_m2	ROUND	add	-	HorizontalBillboard	-4.5,0,-3	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_m5	ROUND	add	-	HorizontalBillboard	1.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_m4	ROUND	add	-	HorizontalBillboard	0,0,-6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_m3	ROUND	add	-	HorizontalBillboard	-1.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_m2	ROUND	add	-	HorizontalBillboard	-3,0,-3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_m1	ROUND	add	-	HorizontalBillboard	-4.5,0,-1.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m4_0	ROUND	add	-	HorizontalBillboard	-6,0,0	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m5_1	ROUND	add	-	HorizontalBillboard	-7.5,0,1.5	-90,0,0	1.487	2.1917	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_m3	ROUND	add	-	HorizontalBillboard	0,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_m2	ROUND	add	-	HorizontalBillboard	-1.5,0,-3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_m1	ROUND	add	-	HorizontalBillboard	-3,0,-1.5	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_0	ROUND	add	-	HorizontalBillboard	-4.5,0,0	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_m4	ROUND	add	-	HorizontalBillboard	3,0,-6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_m3	ROUND	add	-	HorizontalBillboard	1.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_m2	ROUND	add	-	HorizontalBillboard	0,0,-3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_m1	ROUND	add	-	HorizontalBillboard	-1.5,0,-1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_0	ROUND	add	-	HorizontalBillboard	-3,0,0	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_1	ROUND	add	-	HorizontalBillboard	-4.5,0,1.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m4_2	ROUND	add	-	HorizontalBillboard	-6,0,3	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_m3	ROUND	add	-	HorizontalBillboard	3,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_m2	ROUND	add	-	HorizontalBillboard	1.5,0,-3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_m1	ROUND	add	-	HorizontalBillboard	0,0,-1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_0	ROUND	add	-	HorizontalBillboard	-1.5,0,0	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_1	ROUND	add	-	HorizontalBillboard	-3,0,1.5	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_2	ROUND	add	-	HorizontalBillboard	-4.5,0,3	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_3_m3	ROUND	add	-	HorizontalBillboard	4.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_m2	ROUND	add	-	HorizontalBillboard	3,0,-3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_m1	ROUND	add	-	HorizontalBillboard	1.5,0,-1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_0	ROUND	add	-	HorizontalBillboard	0,0,0	-90,0,0	0.787	2.1583	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_1	ROUND	add	-	HorizontalBillboard	-1.5,0,1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_2	ROUND	add	-	HorizontalBillboard	-3,0,3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m3_3	ROUND	add	-	HorizontalBillboard	-4.5,0,4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_3_m2	ROUND	add	-	HorizontalBillboard	4.5,0,-3	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_m1	ROUND	add	-	HorizontalBillboard	3,0,-1.5	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_0	ROUND	add	-	HorizontalBillboard	1.5,0,0	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_1	ROUND	add	-	HorizontalBillboard	0,0,1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_2	ROUND	add	-	HorizontalBillboard	-1.5,0,3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_3	ROUND	add	-	HorizontalBillboard	-3,0,4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_4_m2	ROUND	add	-	HorizontalBillboard	6,0,-3	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_3_m1	ROUND	add	-	HorizontalBillboard	4.5,0,-1.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_0	ROUND	add	-	HorizontalBillboard	3,0,0	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_1	ROUND	add	-	HorizontalBillboard	1.5,0,1.5	-90,0,0	0.887	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_2	ROUND	add	-	HorizontalBillboard	0,0,3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m1_3	ROUND	add	-	HorizontalBillboard	-1.5,0,4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_m2_4	ROUND	add	-	HorizontalBillboard	-3,0,6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_3_0	ROUND	add	-	HorizontalBillboard	4.5,0,0	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_1	ROUND	add	-	HorizontalBillboard	3,0,1.5	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_2	ROUND	add	-	HorizontalBillboard	1.5,0,3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_3	ROUND	add	-	HorizontalBillboard	0,0,4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_4_0	ROUND	add	-	HorizontalBillboard	6,0,0	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_3_1	ROUND	add	-	HorizontalBillboard	4.5,0,1.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_2_2	ROUND	add	-	HorizontalBillboard	3,0,3	-90,0,0	1.02	2.2249	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_1_3	ROUND	add	-	HorizontalBillboard	1.5,0,4.5	-90,0,0	1.187	2.225	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	cup_0_4	ROUND	add	-	HorizontalBillboard	0,0,6	-90,0,0	1.353	2.1916	0.0667	12.29	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
-mystery_sign	column_m4_0	ROUND	add	-	HorizontalBillboard	-6,0,0	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	300	-	-	0:1 60:0.8 100:0	-	-	-
-mystery_sign	column_0_m4	ROUND	add	-	HorizontalBillboard	0,0,-6	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	300	-	-	0:1 60:0.8 100:0	-	-	-
-mystery_sign	column_m4_2	ROUND	add	-	HorizontalBillboard	-6,0,3	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	300	-	-	0:1 60:0.8 100:0	-	-	-
-mystery_sign	column_2_m4	ROUND	add	-	HorizontalBillboard	3,0,-6	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	300	-	-	0:1 60:0.8 100:0	-	-	-
+mystery_sign	cup_m3_m5	ROUND	add	-	HorizontalBillboard	-4.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m4_m4	ROUND	add	-	HorizontalBillboard	-6,0,-6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m5_m3	ROUND	add	-	HorizontalBillboard	-7.5,0,-4.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_m5	ROUND	add	-	HorizontalBillboard	-1.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_m4	ROUND	add	-	HorizontalBillboard	-3,0,-6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_m3	ROUND	add	-	HorizontalBillboard	-4.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m4_m2	ROUND	add	-	HorizontalBillboard	-6,0,-3	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m5_m1	ROUND	add	-	HorizontalBillboard	-7.5,0,-1.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_m3	ROUND	add	-	HorizontalBillboard	-3,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_m2	ROUND	add	-	HorizontalBillboard	-4.5,0,-3	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_m5	ROUND	add	-	HorizontalBillboard	1.5,0,-7.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_m4	ROUND	add	-	HorizontalBillboard	0,0,-6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_m3	ROUND	add	-	HorizontalBillboard	-1.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_m2	ROUND	add	-	HorizontalBillboard	-3,0,-3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_m1	ROUND	add	-	HorizontalBillboard	-4.5,0,-1.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m4_0	ROUND	add	-	HorizontalBillboard	-6,0,0	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m5_1	ROUND	add	-	HorizontalBillboard	-7.5,0,1.5	-90,0,0	1.487	2.1917	0.0667	16.5	2.2	0	86,125,152,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_m3	ROUND	add	-	HorizontalBillboard	0,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	81,117,142,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_m2	ROUND	add	-	HorizontalBillboard	-1.5,0,-3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	81,117,142,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_m1	ROUND	add	-	HorizontalBillboard	-3,0,-1.5	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	81,117,142,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_0	ROUND	add	-	HorizontalBillboard	-4.5,0,0	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	81,117,142,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_m4	ROUND	add	-	HorizontalBillboard	3,0,-6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_m3	ROUND	add	-	HorizontalBillboard	1.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_m2	ROUND	add	-	HorizontalBillboard	0,0,-3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_m1	ROUND	add	-	HorizontalBillboard	-1.5,0,-1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_0	ROUND	add	-	HorizontalBillboard	-3,0,0	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_1	ROUND	add	-	HorizontalBillboard	-4.5,0,1.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m4_2	ROUND	add	-	HorizontalBillboard	-6,0,3	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	76,109,133,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_m3	ROUND	add	-	HorizontalBillboard	3,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_m2	ROUND	add	-	HorizontalBillboard	1.5,0,-3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_m1	ROUND	add	-	HorizontalBillboard	0,0,-1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_0	ROUND	add	-	HorizontalBillboard	-1.5,0,0	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_1	ROUND	add	-	HorizontalBillboard	-3,0,1.5	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_2	ROUND	add	-	HorizontalBillboard	-4.5,0,3	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	70,101,124,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_3_m3	ROUND	add	-	HorizontalBillboard	4.5,0,-4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_m2	ROUND	add	-	HorizontalBillboard	3,0,-3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_m1	ROUND	add	-	HorizontalBillboard	1.5,0,-1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_0	ROUND	add	-	HorizontalBillboard	0,0,0	-90,0,0	0.787	2.1583	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_1	ROUND	add	-	HorizontalBillboard	-1.5,0,1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_2	ROUND	add	-	HorizontalBillboard	-3,0,3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m3_3	ROUND	add	-	HorizontalBillboard	-4.5,0,4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	65,94,114,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_3_m2	ROUND	add	-	HorizontalBillboard	4.5,0,-3	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_m1	ROUND	add	-	HorizontalBillboard	3,0,-1.5	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_0	ROUND	add	-	HorizontalBillboard	1.5,0,0	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_1	ROUND	add	-	HorizontalBillboard	0,0,1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_2	ROUND	add	-	HorizontalBillboard	-1.5,0,3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_3	ROUND	add	-	HorizontalBillboard	-3,0,4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	59,86,104,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_4_m2	ROUND	add	-	HorizontalBillboard	6,0,-3	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_3_m1	ROUND	add	-	HorizontalBillboard	4.5,0,-1.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_0	ROUND	add	-	HorizontalBillboard	3,0,0	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_1	ROUND	add	-	HorizontalBillboard	1.5,0,1.5	-90,0,0	0.887	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_2	ROUND	add	-	HorizontalBillboard	0,0,3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m1_3	ROUND	add	-	HorizontalBillboard	-1.5,0,4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_m2_4	ROUND	add	-	HorizontalBillboard	-3,0,6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_3_0	ROUND	add	-	HorizontalBillboard	4.5,0,0	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_1	ROUND	add	-	HorizontalBillboard	3,0,1.5	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_2	ROUND	add	-	HorizontalBillboard	1.5,0,3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_3	ROUND	add	-	HorizontalBillboard	0,0,4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_4_0	ROUND	add	-	HorizontalBillboard	6,0,0	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_3_1	ROUND	add	-	HorizontalBillboard	4.5,0,1.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_2_2	ROUND	add	-	HorizontalBillboard	3,0,3	-90,0,0	1.02	2.2249	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_1_3	ROUND	add	-	HorizontalBillboard	1.5,0,4.5	-90,0,0	1.187	2.225	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	cup_0_4	ROUND	add	-	HorizontalBillboard	0,0,6	-90,0,0	1.353	2.1916	0.0667	16.5	2.2	0	54,78,95,255	150	-	-	0:1 100:0	-	-	-
+mystery_sign	column_m4_0	ROUND	add	-	HorizontalBillboard	-6,0,0	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	480	-	-	0:1 60:0.8 100:0	-	-	-
+mystery_sign	column_0_m4	ROUND	add	-	HorizontalBillboard	0,0,-6	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	480	-	-	0:1 60:0.8 100:0	-	-	-
+mystery_sign	column_m4_2	ROUND	add	-	HorizontalBillboard	-6,0,3	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	480	-	-	0:1 60:0.8 100:0	-	-	-
+mystery_sign	column_2_m4	ROUND	add	-	HorizontalBillboard	3,0,-6	-90,0,0	3.187	0.3583	0.0667	47.98	2.2	0	150,185,210,255	480	-	-	0:1 60:0.8 100:0	-	-	-
 mystery_sign	pillar_r1	WallofFire001@90	add	1x4:random	Stretch:4.875	0.525,0.45,0.525	90,45,0	2.67	0.2	0.385	0.01	0.8	0	150,205,245,255	0	0:1 0.133:13	Box:3.75,0.75,0	0:0.12 33.8:0.8 100:0.8	-	-	-
 mystery_sign	pillar_1_1	WallofFire001@90	add	1x4:random	Stretch:3.8983	1.5,0.45,1.5	90,0,0	2.8033	0.1	0.3617	0.01	1.18	0	150,205,245,255	0	0:2	-	0:0.12 35.9:0.8 100:0.8	-	-	-
 mystery_sign	pillar_r2_xn	WallofFire001@90	add	1x4:random	Stretch:4.875	-3,0.6,0	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:9	Box:0,6.45,0	0:0.12 36:0.8 100:0.8	-	-	-
 mystery_sign	pillar_r2_zn	WallofFire001@90	add	1x4:random	Stretch:4.875	0.75,0.6,-3	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:7	Box:4.95,0,0	0:0.12 36:0.8 100:0.8	-	-	-
-mystery_sign	pillar_r2_xp	WallofFire001@90	add	1x4:random	Stretch:4.875	3,0.45,-1.2	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:7	Box:0,3.75,0	0:0.12 36:0.8 100:0.8	-	-	-
-mystery_sign	pillar_r2_zp	WallofFire001@90	add	1x4:random	Stretch:4.875	-1.2,0.45,3	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:7	Box:3.75,0,0	0:0.12 36:0.8 100:0.8	-	-	-
+mystery_sign	pillar_r2_xp	WallofFire001@90	add	1x4:random	Stretch:4.875	3,0.45,-0.825	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:6	Box:0,3,0	0:0.12 36:0.8 100:0.8	-	-	-
+mystery_sign	pillar_r2_zp	WallofFire001@90	add	1x4:random	Stretch:4.875	-0.825,0.45,3	90,0,0	2.9367	0.1	0.3616	0.01	0.8	0	150,205,245,255	0	0:6	Box:3,0,0	0:0.12 36:0.8 100:0.8	-	-	-
 mystery_sign	pillar_2_1	WallofFire001@90	add	1x4:random	Stretch:3.8983	3,0.45,1.5	90,0,0	2.9367	0.1	0.3616	0.01	1.18	0	150,205,245,255	0	0:2	-	0:0.12 36:0.8 100:0.8	-	-	-
 mystery_sign	pillar_1_2	WallofFire001@90	add	1x4:random	Stretch:3.8983	1.5,0.45,3	90,0,0	2.9367	0.1	0.3616	0.01	1.18	0	150,205,245,255	0	0:2	-	0:0.12 36:0.8 100:0.8	-	-	-
 mystery_sign	pillar_r3_xn	WallofFire001@90	add	1x4:random	Stretch:4.875	-4.5,0.6,0	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:12	Box:0,9.45,0	0:0.12 32.9:0.8 100:0.8	-	-	-
 mystery_sign	pillar_r3_zn	WallofFire001@90	add	1x4:random	Stretch:4.875	0.75,0.6,-4.5	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:10	Box:7.95,0,0	0:0.12 32.9:0.8 100:0.8	-	-	-
-mystery_sign	pillar_r3_xp	WallofFire001@90	add	1x4:random	Stretch:4.875	4.5,0.45,-1.05	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:9	Box:0,7.35,0	0:0.12 32.9:0.8 100:0.8	-	-	-
-mystery_sign	pillar_r3_zp	WallofFire001@90	add	1x4:random	Stretch:4.875	-1.05,0.45,4.5	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:9	Box:7.35,0,0	0:0.12 32.9:0.8 100:0.8	-	-	-
+mystery_sign	pillar_3_2	WallofFire001@90	add	1x4:random	Stretch:3.8983	4.5,0.45,3	90,0,0	3.07	0.1	0.395	0.01	1.18	0	150,205,245,255	0	0:2	-	0:0.12 32.9:0.8 100:0.8	-	-	-
+mystery_sign	pillar_2_3	WallofFire001@90	add	1x4:random	Stretch:3.8983	3,0.45,4.5	90,0,0	3.07	0.1	0.395	0.01	1.18	0	150,205,245,255	0	0:2	-	0:0.12 32.9:0.8 100:0.8	-	-	-
+mystery_sign	pillar_r3_xp	WallofFire001@90	add	1x4:random	Stretch:4.875	4.5,0.45,-0.825	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:7	Box:0,5.4,0	0:0.12 32.9:0.8 100:0.8	-	-	-
+mystery_sign	pillar_r3_zp	WallofFire001@90	add	1x4:random	Stretch:4.875	-0.825,0.45,4.5	90,0,0	3.07	0.1	0.395	0.01	0.8	0	150,205,245,255	0	0:7	Box:5.4,0,0	0:0.12 32.9:0.8 100:0.8	-	-	-
 mystery_sign	white	defualt_round	add	-	Billboard	0,5,0	0,0,0	3.203	0.1	1.2	0	36	0	255,255,255,255	0	0:1	-	0:0.087 2.8:0.29 5.6:0.485 8.4:0.575 40:0.98 65:1 98:0.44 100:0.42	-	-	-
 mystery_sign_hit	sword_l	On_the_Stage01	add	-	Billboard	0,1.9,0	-32.8,-77.8,0	5.03	0.1	0.92	0	2.3	45	255,255,255,255	0	0:2	-	0:1 35:1 55:0.75 78:0.7 90:0.3 100:0	-	1.6@0.167	0:255,245,215 40:255,235,205 100:255,220,170
 mystery_sign_hit	sword_r	On_the_Stage01	add	-	Billboard	0,1.9,0	-32.8,167.8,0	5.03	0.1	0.92	0	2.3	315	255,255,255,255	0	0:2	-	0:1 35:1 55:0.75 78:0.7 90:0.3 100:0	-	1.6@0.167	0:255,245,215 40:255,235,205 100:255,220,170

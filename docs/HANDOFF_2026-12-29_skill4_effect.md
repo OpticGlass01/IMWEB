@@ -25,9 +25,12 @@
 - 여섯 폴더의 프리팹을 `BuildEffectsBundle.cs`의 정리 단계에 넣고 안드로이드 시험 번들로 묶었습니다. 저장값은 바뀌지 않았습니다. `RETAIN_PREFABS`에는 아직 넣지 않았으므로 실제 `effects` 번들에는 들어가지 않습니다.
 - **`gate_effects_bundle.py`는 고쳐야 합니다.** Unity 5.3 셰이더의 이름을 `m_Name`(`Particle Add`)에서 읽어 정상 셰이더를 불합격으로 판정합니다. 진짜 이름은 `m_Script`의 첫 줄(`Shader "Particles/Additive"`)에 있습니다. 그렇게 읽는 임시 사본에서는 시험 번들이 모든 항목을 통과했습니다.
 
-## 진행 중 (Wave 2)
-- 다섯 레시피의 Delay를 Unity에서 잰 0.02초 지연에 맞게 일괄로 옮겼습니다. PROCESS 문서의 표와 `<이름>_compare.jpg`에는 옮기기 전 값과 그림이 남아 있을 수 있습니다.
-- `Stretch` 방향이 바로잡히면서 뒤집힌 층을 다시 맞추고 있습니다: 안나 `pillar_*`, 데비 `ring_pink_*`, 네이즈 `weight_back_*`.
+## Wave 2에서 Unity로 꼭 볼 것
+- 다섯 레시피는 Unity에서 잰 두 사실(첫 입자가 0.02초 늦음, `Stretch`의 앞끝에 텍스처의 왼쪽)에 맞춰 다시 맞췄고, 만들지 않은 사람이 영상과 두 번 대조했습니다. 하지만 모두 미리보기로 본 것입니다.
+- 안나 `pillar_*`: 밝은 끝이 바닥 쪽에 오는지. 데비 `ring_pink_*`: 고리의 자리와 기울기(반쪽을 고정 칸 `1x2:1`, `1x2:2`로 씀). 네이즈 `wave_white`, `wave_mid`, `wave_lip`: 옆으로 움직이는 바닥 판의 방향.
+- 큰 판의 아래쪽이 전장 바닥에 가려지는지. 층 이름은 각 PROCESS 6절에 있습니다.
+- 텍스처 가장자리를 `Repeat`에서 `Clamp`로 바꿨습니다(빌더, `stage_textures.py`, 미리보기). 에밀리와 Wave 1은 다시 빌드할 때 바뀝니다. 그때 렌더를 한 번 더 비교합니다.
+- `fx_tools/test_fx_build_scripts.py`는 저장소에 없는 `_unity_missile` 프로젝트를 찾으므로 이 저장소만으로는 12개가 실패합니다. 레시피 검사(`test_skill4_recipes.py`)와는 관계없습니다.
 
 ## 할 일
 - **Wave 2 빌드.** 픽시마다 `Assets/ult_<이름>` 폴더(빌린 텍스처 포함)를 사본 프로젝트에 복사하고 PROCESS 5절의 Unity 명령을 돌립니다. 렌더를 영상과 비교하고 `check_recipe.py`를 돌린 뒤 프리팹과 재질을 같은 폴더에 넣어 push합니다.
