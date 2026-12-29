@@ -125,7 +125,7 @@ public class SkillFxBuilder
 			Dictionary<string, string> c = new Dictionary<string, string>(); for (int i = 0; i < v.Length; i++) c[head[i]] = v[i];
 			if (!roots.ContainsKey(c["prefab"]))
 			{
-				// 부모는 Simulate용 빈 시스템. 게이트는 꺼진 렌더러도 검사하므로 재질과 상한을 채운다
+				// 부모는 Simulate용 빈 시스템. 그대로 두면 상한 1000과 내장 Default-Particle 재질(Premultiply 셰이더)이 저장되는데, 게이트는 꺼진 렌더러도 검사한다
 				GameObject g = new GameObject(c["prefab"]); ParticleSystem q = g.AddComponent<ParticleSystem>(); q.loop = false; q.maxParticles = 1; ParticleSystem.EmissionModule e = q.emission; e.enabled = false;
 				ParticleSystemRenderer w = g.GetComponent<ParticleSystemRenderer>(); w.sharedMaterial = Mat(c["texture"], c["blend"]); w.enabled = false; roots[c["prefab"]] = g;
 			}
