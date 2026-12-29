@@ -1,5 +1,6 @@
 """Unity 없이 레시피를 그려 보는 근사 렌더러. SkillFxBuilder의 Shots와 같은 카메라, 같은 파일 이름. (Pillow, numpy 필요)
-python preview_recipe.py <레시피.tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5 [--yaw 90] [--size 960] [--only 층,층]
+python preview_recipe.py <레시피.tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5 [--yaw 90] [--dist 1.2] [--place "이름=x,y,z;이름_hit=x,y,z"] [--size 960] [--only 층,층]
+--dist는 카메라 거리 배율(영상 카메라가 더 먼 스킬), --place는 공격자와 표적이 떨어진 스킬에서 프리팹을 놓을 자리. 빌더의 -dist, -place와 같다.
 출력은 compare_frames.py에 그대로 넣는다. 무작위 값은 Unity와 다르므로 입자 하나하나의 위치는 비교하지 않는다.
 최종 확인은 Unity 5.3 렌더로 한다. 이 그림은 시각, 크기, 색, 층 구성을 맞추는 용도다."""
 import argparse, math, os
@@ -62,9 +63,9 @@ def emit(shape, rng, n):
 
 
 class View:
-    def __init__(self, w, yaw=0):
-        self.w, self.h = w, w * 9 // 16
-        ry = euler(0, yaw, 0); self.c = ry @ [7, 9, 7]; self.r = ry @ euler(40, 225, 0)
+    def __init__(self, w, yaw=0, dist=1):
+        self.w, self.h, self.fill = w, w * 9 // 16, 0
+        ry = euler(0, yaw, 0); self.c = ry @ [7, 9, 7] * dist; self.r = ry @ euler(40, 225, 0)
         t = math.tan(math.radians(20)); self.k = self.h / 2 / t
         x = (np.arange(self.w) + .5 - self.w / 2) / self.k; y = (self.h / 2 - np.arange(self.h) - .5) / self.k
         self.x, self.y = np.meshgrid(x, y)
@@ -89,6 +90,7 @@ class View:
         with np.errstate(divide='ignore', invalid='ignore'): s, t, z = a / c, b / c, 1 / c
         ok = (c > 0) & (z > .3) & (s >= 0) & (t >= 0) & ((s + t <= 1) if tri else (s <= 1) & (t <= 1)) & (z < self.z[ys, xs])
         if not ok.any(): return
+        self.fill += ok.sum()
         tu, tv = uv(s[ok], t[ok]); H, W = tex.shape[:2]
         fx, fy = tu * W - .5, (1 - tv) * H - .5; ix, iy = np.floor(fx).astype(int), np.floor(fy).astype(int); fx, fy = (fx - ix)[:, None], (fy - iy)[:, None]
         g = lambda dx, dy: tex[(iy + dy) % H, (ix + dx) % W]
@@ -120,13 +122,13 @@ def textures(folder):
     return get
 
 
-def layer(view, c, tex, now, seed):
+def layer(view, c, tex, now, seed, at=(0, 0, 0)):
     rng = np.random.default_rng(seed); b = births(c); n = len(b)
     rnd = lambda k, i=slice(None): (lambda lo, hi: lo + (hi - lo) * rng.random(n))(*(float(x) for x in two(c[k])))
     life, speed, size, spin = np.maximum(rnd('life'), .05), rnd('speed'), rnd('size'), np.radians(rnd('spin0'))
     lo, hi = (f3(x) / 255 for x in two(c['color'])); col = lo + (hi - lo) * rng.random((n, 1))
     pos, d = emit(c['shape'], rng, n); pick = rng.random(n)
-    R = euler(*f3(c['rot'])); base = f3(c['pos']); g = 0 if c['gravity'] == '-' else -9.81 * float(c['gravity'])
+    R = euler(*f3(c['rot'])); base = f3(c['pos']) + at; g = 0 if c['gravity'] == '-' else -9.81 * float(c['gravity'])
     kind, _, arg = c['render'].partition(':'); cr, cu, cf = view.r.T
     sheet = None if c['sheet'] == '-' else c['sheet'].split(':'); nx, ny = map(int, sheet[0].split('x')) if sheet else (1, 1)
     curve = lambda k, x: np.interp(x * 100, *zip(*keys(c[k]))) if c[k] != '-' else 1
@@ -152,15 +154,20 @@ def layer(view, c, tex, now, seed):
         view.draw(p - u / 2 - v / 2, u, v, uv, tex, k, c['blend'])
 
 
-def render(rows, folder, now, w=960, yaw=0):
-    view = View(w, yaw); tex = textures(folder); now = round(now * 30) / 30  # Shots와 같은 30fps 격자
-    for i, c in enumerate(expand(rows)): layer(view, c, tex(c['texture']), now, i * 77 + 5)
-    return Image.fromarray((view.img * 255 + .5).astype(np.uint8))
+def render(rows, folder, now, w=960, yaw=0, dist=1, place={}):
+    view = View(w, yaw, dist); tex = textures(folder); now = round(now * 30) / 30  # Shots와 같은 30fps 격자
+    for i, c in enumerate(expand(rows)): layer(view, c, tex(c['texture']), now, i * 77 + 5, place.get(c['prefab'], (0, 0, 0)))
+    im = Image.fromarray((view.img * 255 + .5).astype(np.uint8)); im.info['overdraw'] = view.fill / (view.w * view.h); return im
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('tsv'); ap.add_argument('folder'); ap.add_argument('out'); ap.add_argument('at')
     ap.add_argument('--yaw', type=float, default=0); ap.add_argument('--size', type=int, default=960); ap.add_argument('--only')
+    ap.add_argument('--dist', type=float, default=1); ap.add_argument('--place', default='')
     a = ap.parse_args(); rows, _ = recipe(a.tsv); os.makedirs(a.out, exist_ok=True)
     if a.only: rows = [r for r in rows if r['layer'] in a.only.split(',')]
-    for t in a.at.split(','): render(rows, a.folder, float(t), a.size, a.yaw).save(f'{a.out}/{float(t):.3f}.png')
+    place = {k: f3(v) for k, v in (p.split('=') for p in a.place.split(';') if p)}
+    assert set(place) <= {r['prefab'] for r in rows}, f'없는 프리팹: {a.place}'
+    for t in a.at.split(','):
+        im = render(rows, a.folder, float(t), a.size, a.yaw, a.dist, place); im.save(f'{a.out}/{float(t):.3f}.png')
+        print(f"{float(t):.3f}s 화면을 {im.info['overdraw']:.1f}겹 덮음")  # 모바일 부담 기준. 에밀리는 최대 약 6겹

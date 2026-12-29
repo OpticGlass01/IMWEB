@@ -1,0 +1,57 @@
+# 퓨리스 "마그네틱 선더볼트" / https://www.youtube.com/watch?v=LKGhre0Ns5I / 0초 = 영상 11.367초(얼굴 컷이 끝나고 전장이 다시 보이는 첫 프레임)
+# borrow: shockwave06_2=지니
+# borrow: HURRYCANE=라시스
+# borrow: halfring01_03=데비
+# borrow: SmokyGroundExplo=데비
+prefab	layer	texture	blend	sheet	render	pos	rot	delay	dur	life	speed	size	spin0	color	rate	burst	shape	alpha	grow	fly	color_life
+magnetic_thunderbolt	bg_rays_open	shockwave06_2	add	-	Billboard	0,1.6,0	0,0,0	0.72	0.1	0.3	0	24	0..360	24,105,255,255	0	0:4	-	0:1 20:0.75 45:0.7 100:0.2	0:1.1 100:0.8	-	-
+magnetic_thunderbolt	bg_base	glow_ball3_grey	add	-	Billboard	0,1.6,0	0,0,0	0.72	0.1	1.95	0	44	0	4,18,48,255	0	0:1	-	0:0 4:1 100:1	-	-	-
+magnetic_thunderbolt	bg_left	glow_ball3_grey	add	-	Billboard	5,1.6,-5	0,0,0	0.75	0.1	1.9	0	22	0	14,48,118,255	0	0:1	-	0:0.6 6:1 30:0.6 45:1 70:0.6 88:0.7 100:0.35	-	-	-
+magnetic_thunderbolt	bg_rays	shockwave06_2	add	-	Billboard	0,1.6,0	0,0,0	0.8	1.5	0.35..0.5	0	20..34	0..360	12,60,160,255..45,55,170,255	7	-	-	0:0 30:1 70:1 100:0	0:1.1 100:0.85	-	-
+magnetic_thunderbolt	bg_smoke	smoke06	add	-	Billboard	0,1.6,0	40,225,0	0.8	1.5	0.35..0.5	0	7..14	0..360	8,45,140,150..45,45,160,150	13	-	Box:20,12,1	0:0 30:1 70:1 100:0	-	-	-
+magnetic_thunderbolt	bg_cyan	glow_ball3_grey	add	-	Billboard	0,2.2,0	0,0,0	0.85	0.1	0.45	0	15	0	0,100,160,255	0	0:1	-	0:0.5 15:1 60:0.6 100:0	-	-	-
+magnetic_thunderbolt_hit	floor_rays	shockwave06_2	add	-	HorizontalBillboard	0,0.02,0	0,0,0	2.95	0.1	0.45	0	26..44	0..360	42,60,255,255	0	0:1	-	0:0.25 11:0.45 26:0.45 33:0.28 41:0.18 55:0.09 70:0.04 100:0	0:0.9 100:1.1	-	-
+magnetic_thunderbolt_hit	floor_petals	SmokyGroundExplo	add	-	HorizontalBillboard	0,0.03,0	0,0,0	2.95	0.1	0.45	0	26..46	0..360	38,56,255,255	0	0:3	-	0:0.25 11:0.45 26:0.45 33:0.28 41:0.18 55:0.09 70:0.04 100:0	0:0.9 100:1.1	-	-
+magnetic_thunderbolt_hit	ring_inner	max_blue_circle_01	add	-	HorizontalBillboard	0,0.05,0	0,0,0	0.88	1.7	0.38	0	13..14.2	0..360	255,255,255,255	20	-	-	0:0 30:1 70:1 100:0	0:0.95 100:1.03	-	-
+magnetic_thunderbolt_hit	ring_outer	max_blue_circle_01	add	-	HorizontalBillboard	0,0.05,0	0,0,0	1.0	1.65	0.4	0	15.6..17.2	0..360	150,190,255,255	9	-	-	0:0 30:1 70:1 100:0	0:0.95 100:1.03	-	-
+magnetic_thunderbolt_hit	ring_open	max_blue_circle_01	add	-	HorizontalBillboard	0,0.05,0	0,0,0	0.75	0.1	0.25	0	13	0..360	255,255,255,255	0	0:3	-	0:0.2 40:1 100:1	0:0.8 40:0.9 100:1	-	-
+magnetic_thunderbolt_hit	floor_spark	electric_spark	add	-	HorizontalBillboard	0,0.1,0	0,0,0	1.28	1.4	0.1	0	19	20	185,215,255,255	0	0:2 0.87:2	-	-	-	-	-
+magnetic_thunderbolt_hit	floor_spark_b	electric_spark	add	-	HorizontalBillboard	0,0.1,0	0,0,0	1.28	1.4	0.1	0	19	75	185,215,255,255	0	0.6:2 1.14:2	-	-	-	-	-
+magnetic_thunderbolt_hit	floor_spark_open	electric_spark	add	-	HorizontalBillboard	0,0.1,0	0,0,0	0.85	0.1	0.07	0	11	0..360	170,230,255,255	0	0:1	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_open_rim	max_blue_circle_01	add	-	Billboard	0,2.3,0	0,0,0	0.72	0.1	0.2	0	10.1	0..360	255,255,255,255	0	0:5	-	0:0.8 16:0.13 33:1 60:0.65 100:0.9	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_open_mer_a	halfring01_03	add	-	Stretch:1.55	0,4.87,0	-90,0,0	0.72	0.1	0.2	13.4	7.6	0	255,255,255,150	0	0:1	-	0:0.8 16:0.12 33:1 60:0.7 100:1	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_open_half	halfring01_03	add	-	Billboard	0,2.3,0	0,0,0	0.72	0.1	0.2	0	8.2..9.6	65..115	255,255,255,200	0	0:2	-	0:0.8 16:0.12 33:1 60:0.7 100:1	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_open_vein	lightning02_01_blue 1	add	-	Billboard	0,2.3,0	0,0,0	0.72	0.1	0.2	0	9	-30..30	255,255,255,255	0	0:1	-	0:0.8 16:0.13 33:1 60:0.65 100:0.9	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_open_wisp	smoke06	add	-	Stretch:2.8	0,1.9,0	90,0,0	0.72	0.1	0.2	3	1..1.9	0..360	255,255,255,170	0	0:12	Box:2.4,2.4,0.8	0:0.5 16:0.12 33:1 60:0.55 100:0.8	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_open_fill	smoke06	add	-	Billboard	0,2.3,0	0,0,0	0.72	0.1	0.2	0	4..6	0..360	255,255,255,130	0	0:5	Sphere:2.2	0:0.5 16:0.12 33:1 60:0.55 100:0.8	0:0.44 16.7:0.56 33:0.7 50:0.795 67:0.845 83:0.88 100:0.9	-	0:110,115,255 30:110,150,255 60:130,205,255 100:150,225,255
+magnetic_thunderbolt_hit	orb_fill	glow_ball3_blue	add	-	Billboard	0,2.6,0	0,0,0	0.85	0.1	2.0	0	10.4	0	115,150,255,120	0	0:1	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_cyan	glow_ball3_grey	add	-	Billboard	0,2.6,0	0,0,0	0.88	0.1	0.4	0	10.5	0	45,125,190,255	0	0:1	-	0:1 45:0.8 100:0	-	-	-
+magnetic_thunderbolt_hit	orb_rim	max_blue_circle_01	add	-	Billboard	0,2.6,0	0,0,0	0.9	1.88	0.14	0	9.1..10.3	0..360	215,228,255,255	55	-	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_crescent	halfring01_03	add	-	Billboard	0,2.6,0	0,0,0	0.9	1.95	0.1	0	8.6..9.8	40..140	120,150,255,170	6	-	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_last_rim	halfring01_03	add	-	Billboard	0,2.6,0	0,0,0	3.02	0.1	0.06	0	9.6..10.6	78..102	100,120,185,255	0	0:2	-	0:0.25 50:1 100:1	-	-	-
+magnetic_thunderbolt_hit	orb_last_arc	halfring01_03	add	-	Stretch:1.8	0,8.7,0	-90,0,0	3.02	0.1	0.06	0.01	5..7.4	0	165,185,255,120	0	0:3	-	0:0.25 50:1 100:1	-	-	-
+magnetic_thunderbolt_hit	orb_last_wisp	smoke06	add	-	Stretch:2.6	0,7,0	90,0,0	2.95	0.1	0.1	26..42	0.7..1.5	0	90,120,220,200..160,180,235,220	0	0:14	Cone:1.5,54	0:0.3 33:0.9 67:0.3 100:0	-	-	-
+magnetic_thunderbolt_hit	orb_last_glow	halfring01_03	add	-	Billboard	0,2.6,0	0,0,0	2.95	0.1	0.1	0	9..10.4	70..110	55,65,115,255	0	0:2	-	0:0.3 33:0.9 67:0.3 100:0	-	-	-
+magnetic_thunderbolt_hit	orb_mer_a	halfring01_03	add	-	Stretch:1.9	0,9.3,0	-90,0,0	0.9	1.95	0.1	0.01	4.6..7	0	90,130,255,120	5	-	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_mer_b	halfring01_03	add	-	Stretch:1.2	-1.35,7.35,1.35	-68,315,0	0.9	1.95	0.1	0.01	4.6..8.4	0	90,130,255,130	6	-	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_mer_c	halfring01_03	add	-	Stretch:1.2	1.35,7.35,-1.35	-68,135,0	0.9	1.95	0.1	0.01	4.6..8.4	0	90,130,255,130	6	-	-	-	-	-	-
+magnetic_thunderbolt_hit	orb_wisp	smoke06	add	-	Stretch:2.6	0,7,0	90,0,0	0.88	1.9	0.12	26..42	1..2.2	0	110,150,255,255..255,255,255,255	130	-	Cone:1.5,54	0:0 25:1 70:1 100:0	-	-	-
+magnetic_thunderbolt_hit	orb_swirl	halfring01_03	add	-	Billboard	0,3.4,0	0,0,0	0.9	1.85	0.1	0	4..7.6	0..360	110,150,255,220..190,215,255,220	20	-	Sphere:1.7	-	-	-	-
+magnetic_thunderbolt_hit	orb_col	smoke06	add	-	Stretch:3.2	0,5.2,0	-90,45,0	0.88	1.95	0.1	0.01	0.7..2	0	120,160,255,255..225,235,255,255	70	-	Box:7,2.4,3	-	-	-	-
+magnetic_thunderbolt_hit	orb_haze	smoke06	add	-	Billboard	0,2.4,0	0,0,0	0.88	1.88	0.12	0	2.4..4.8	0..360	80,120,255,220..225,235,255,220	32	-	Sphere:3.8	-	-	-	-
+magnetic_thunderbolt_hit	orb_vein	lightning02_01_blue 1	add	-	Billboard	0,2.6,0	0,0,0	0.88	1.95	0.08	0	4..6	-60..60	255,255,255,255	9	-	Sphere:2.4	-	-	-	-
+magnetic_thunderbolt_hit	core	max_shock_02	add	-	Billboard	0,1.2,0	0,0,0	0.88	1.88	0.12	0	5..9	0..360	255,255,255,255	15	0:2	Sphere:1.5	-	-	-	-
+magnetic_thunderbolt_hit	core_mist	smoke06	add	-	Billboard	0,1.2,0	0,0,0	0.88	1.9	0.1	0	2.8..5	0..360	150,185,255,255..255,255,255,255	48	0:2	Sphere:2.8	-	-	-	-
+magnetic_thunderbolt_hit	bolts	Sprite_Thunder01	add	1x4:random	Stretch:4	0,2,0	0,0,0	0.88	1.9	0.08	0.01	0.8..1.3	0	150,200,255,255	13	-	Sphere:4.8	-	-	-	-
+magnetic_thunderbolt_hit	orb_glint	max_shock_02	add	-	Billboard	0,0.6,0	-90,0,0	0.9	1.9	0.1	0	2..3.4	0	255,255,255,255	8	-	HemisphereShell:4	-	-	-	-
+magnetic_thunderbolt_hit	wave_cyan	HURRYCANE	add	-	Billboard	2.51,2.07,4.26	0,0,0	2.95	0.1	0.4	0	19.8	232..241	0,170,235,255	0	0:4	-	0:0.25 18:0.75 26:1 58:0.95 70:0.6 76:0.4 86:0.15 100:0	0:0.8 100:1.05	-	-
+magnetic_thunderbolt_hit	wave_blue	HURRYCANE	add	-	Billboard	4.92,-0.83,2.28	0,0,0	2.95	0.1	0.4	0	21.7	330	55,70,255,180	0	0:3	-	0:0.8 30:0.8 45:0.6 60:0.35 80:0.1 100:0	0:0.85 100:1.05	-	-
+magnetic_thunderbolt_hit	wave_purple	HURRYCANE	add	-	Billboard	1.96,1.18,2.86	0,0,0	2.95	0.1	0.23	0	12.0	250	140,90,255,255	0	0:2	-	0:1 50:0.6 100:0	0:0.8 100:1.2	-	-
+magnetic_thunderbolt_hit	wave_thin	max_blue_circle_01	add	-	Billboard	5.64,1.49,3.67	0,0,0	2.95	0.1	0.4	0	11.1..11.5	0..360	60,60,255,255	0	0:4	-	0:0 15:0.3 35:0.8 60:0.5 85:0.2 100:0	0:0.95 100:1.03	-	-
+magnetic_thunderbolt_hit	orbs	glow_ball3_blue	add	-	Billboard	0,1.6,0	0,0,0	2.86	0.1	0.4..0.62	8..42	0.5..2.1	0	150,180,255,255	0	0:120	Sphere:1.5	0:0 14:0.1 20:0.3 28:0.8 34:1 100:1	0:1 22:0.9 50:0.35 100:0.12	-	-
+magnetic_thunderbolt_hit	hit_glow	glow_ball3_grey	add	-	Billboard	0.35,1.1,0.35	0,0,0	3.0	1.0	0.12	0	1.8..3	0	0,70,130,255	12	-	-	-	-	-	-
+magnetic_thunderbolt_hit	hit_arc	CircularLightnings	add	4x1:random	Billboard	0.35,1.1,0.35	0,0,0	3.0	1.07	0.1	0	1.6..2.5	0..360	175,200,255,255	38	0:3	Sphere:0.6	-	-	-	-
+magnetic_thunderbolt_hit	hit_dust	Dust01_Blue_01	add	-	Billboard	0.35,1.1,0.35	0,0,0	3.0	0.86	0.15..0.3	0	1.4..2.6	0..360	255,255,255,255	16	-	Sphere:0.3	-	0:0.7 100:1.2	-	-
+magnetic_thunderbolt_hit	hit_bolt	Sprite_Thunder01	add	1x4:random	Stretch:4	0.35,1.1,0.35	0,0,0	3.05	1.08	0.1	0.01	0.55..0.8	0	60,80,255,255	26	-	Sphere:5	-	-	-	-
+magnetic_thunderbolt	flash_pre	glow_ball3_grey	add	-	Billboard	0,1.6,0	0,0,0	2.59	0.1	0.07	0	22	0	255,255,255,135	0	0:1	-	-	-	-	-
+magnetic_thunderbolt	flash_main	glow_ball3_grey	add	-	Billboard	0,6,0	0,0,0	2.66	0.1	0.47	0	80	0	255,253,250,255	0	0:2	-	0:0.3 8:0.6 20:0.7 44:0.67 63:0.54 79:0.21 90:0.07 100:0	-	-	-

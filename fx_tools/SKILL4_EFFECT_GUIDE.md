@@ -13,6 +13,7 @@
 3. **스킬 시작 시각을 0초로 정합니다.** 데드 프레임은 영상 7.50초입니다. 이후 모든 시각은 이 기준입니다.
 4. 층마다 처음 보이는 시각, 마지막 시각, 색, 모양, 화면에서 움직이는지를 적습니다. 피해 숫자가 뜨는 시각도 적습니다(데드 프레임 4.25~4.3초).
 5. 초상화, 체력 바, 피해 숫자는 UI이니 이펙트 층으로 세지 않습니다.
+6. 렌더와 대조할 때도 같은 스킬을 씁니다: `ffmpeg-skill look v.mp4 --at <영상 초> --compare <렌더.png> --compare-at 0 -o pair.png --width 1600`(왼쪽 영상, 오른쪽 렌더). `compare_frames.py`는 문서에 넣을 모음 그림용입니다.
 
 ## 2. 텍스처 고르기
 
@@ -101,7 +102,7 @@
 
 1. 사본 프로젝트의 `Assets/Editor/SkillFxBuilder.cs`로 복사합니다.
 2. 실행: `Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_<이름> -gout <렌더 폴더> -at 0.8,1.0,1.5 [-yaw 90]`
-3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다. 나란히 놓기는 `fx_tools/recipe/compare_frames.py`를 씁니다.
+3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다. 영상 카메라가 기준보다 멀면 `-dist 1.23`처럼 거리 배율을, 공격자와 표적이 떨어진 스킬이면 `-place "이름=0,0,-1.85;이름_hit=0,0,3.8"`로 놓을 자리를 줍니다(미리보기는 `--dist`, `--place`). 나란히 놓기는 `fx_tools/recipe/compare_frames.py`를 씁니다.
 4. 끝나면 `uv run --no-project --python 3.12 --with UnityPy python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹의 값, 게이트 조건(입자 상한 256, 자기 재질), 참조를 검사합니다.
 
 빌더는 텍스처를 안드로이드 게이트에 맞게 임포트합니다(알파 있음 `ETC2_RGBA8`, 없음 `ETC_RGB4`, 밉맵 없음, 256px 이하). 부모 시스템에도 재질과 상한을 넣습니다. 재질과 셰이더가 없거나 `alpha` 층의 텍스처에 알파가 없으면 바로 멈춥니다.

@@ -1,5 +1,5 @@
 // 레시피 TSV 한 장 -> 파티클 프리팹 + 비교용 렌더. Unity 5.3.3p3, Assets/Editor/SkillFxBuilder.cs 로 복사해서 사용.
-// Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_xxx [-gout <렌더 폴더> -at 0.8,1.0,... [-yaw 90]]
+// Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_xxx [-gout <렌더 폴더> -at 0.8,1.0,... [-yaw 90] [-dist 1.2] [-place "이름=x,y,z;이름_hit=x,y,z"]]
 // 열 설명은 SKILL4_EFFECT_GUIDE.md 8절.
 using System; using System.Collections.Generic; using System.Globalization; using System.IO;
 using UnityEngine; using UnityEditor; using UnityEditor.SceneManagement;
@@ -155,11 +155,15 @@ public class SkillFxBuilder
 	{
 		Directory.CreateDirectory(o); EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 		GameObject u = GameObject.CreatePrimitive(PrimitiveType.Capsule); u.transform.position = new Vector3(0, .9f, 0); u.transform.localScale = new Vector3(.7f, .9f, .7f); Material um = new Material(Shader.Find("Unlit/Color")); um.color = new Color(.45f, .2f, .18f); u.GetComponent<Renderer>().sharedMaterial = um;
-		Camera cam = new GameObject("cam").AddComponent<Camera>(); cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black; cam.fieldOfView = 40; cam.farClipPlane = 300; cam.transform.position = new Vector3(7, 9, 7); cam.transform.rotation = Quaternion.Euler(40, 225, 0); if (Arg("-yaw") != null) cam.transform.RotateAround(Vector3.zero, Vector3.up, F(Arg("-yaw")));
+		Camera cam = new GameObject("cam").AddComponent<Camera>(); cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black; cam.fieldOfView = 40; cam.farClipPlane = 300; cam.transform.position = new Vector3(7, 9, 7) * (Arg("-dist") == null ? 1 : F(Arg("-dist"))); cam.transform.rotation = Quaternion.Euler(40, 225, 0); if (Arg("-yaw") != null) cam.transform.RotateAround(Vector3.zero, Vector3.up, F(Arg("-yaw")));
 		RenderTexture rt = new RenderTexture(960, 540, 24); cam.targetTexture = rt; RenderTexture.active = rt; Texture2D t = new Texture2D(960, 540, TextureFormat.RGB24, false);
 		foreach (float a in at)
 		{	// 시각마다 새로 만들어 1/30초씩 진행 (한 번 렌더한 입자는 갱신되지 않음)
-			GameObject r = new GameObject("all"); int si = 0; foreach (string f in prefabs) ((GameObject)UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(f))).transform.parent = r.transform;
+			GameObject r = new GameObject("all"); int si = 0; foreach (string f in prefabs)
+			{	// 공격자와 표적이 떨어진 스킬은 -place로 프리팹을 옮겨 놓고 본다 (저장된 프리팹은 그대로)
+				Transform q = ((GameObject)UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(f))).transform; q.parent = r.transform;
+				if (Arg("-place") != null) foreach (string s in Arg("-place").Split(';')) if (s.StartsWith(Path.GetFileNameWithoutExtension(f) + "=")) q.localPosition = V(s.Substring(s.IndexOf('=') + 1));
+			}
 			foreach (ParticleSystem p in r.GetComponentsInChildren<ParticleSystem>()) { p.randomSeed = (uint)(si++ * 77 + 5); int n = Mathf.RoundToInt(a * 30); for (int k = 0; k <= n; k++) p.Simulate(k == 0 ? 0f : 1f / 30f, false, k == 0); }
 			cam.Render(); t.ReadPixels(new Rect(0, 0, 960, 540), 0, 0); t.Apply(); File.WriteAllBytes(o + "/" + a.ToString("0.000", CultureInfo.InvariantCulture) + ".png", t.EncodeToPNG()); UnityEngine.Object.DestroyImmediate(r);
 		}
