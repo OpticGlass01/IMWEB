@@ -165,9 +165,9 @@ if __name__ == '__main__':
     ap.add_argument('--yaw', type=float, default=0); ap.add_argument('--size', type=int, default=960); ap.add_argument('--only')
     ap.add_argument('--dist', type=float, default=1); ap.add_argument('--place', default='')
     a = ap.parse_args(); rows, _ = recipe(a.tsv); os.makedirs(a.out, exist_ok=True)
-    if a.only: rows = [r for r in rows if r['layer'] in a.only.split(',')]
     place = {k: f3(v) for k, v in (p.split('=') for p in a.place.split(';') if p)}
     assert set(place) <= {r['prefab'] for r in rows}, f'없는 프리팹: {a.place}'
+    if a.only: rows = [r for r in rows if r['layer'] in a.only.split(',')]
     for t in a.at.split(','):
         im = render(rows, a.folder, float(t), a.size, a.yaw, a.dist, place); im.save(f'{a.out}/{float(t):.3f}.png')
         print(f"{float(t):.3f}s 화면을 {im.info['overdraw']:.1f}겹 덮음")  # 모바일 부담 기준. 에밀리는 최대 약 6겹

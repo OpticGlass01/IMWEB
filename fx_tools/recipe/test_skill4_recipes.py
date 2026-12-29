@@ -35,6 +35,7 @@ def test_recipe_rows(key):
         assert len(arg.split(',')) * bool(arg) == RENDER[kind], f'{at}: render'
         assert min(rng(c['life'])) >= .05 and min(rng(c['size'])) > 0 and float(c['delay']) >= 0 and float(c['dur']) > 0, at
         assert kind != 'Stretch' or min(rng(c['speed'])) > 0, f'{at}: Stretch는 speed가 있어야 방향이 생김'
+        assert kind != 'Stretch' or rng(c['spin0']) == [0, 0], f'{at}: Stretch의 spin0은 미리보기가 그리지 않으므로 0'
         for col in pv.two(c['color']): assert len(col.split(',')) == 4 and all(0 <= float(x) <= 255 for x in col.split(',')), f'{at}: color'
         if c['fly'] != '-': assert not any('..' in c[k] for k in ('size', 'spin0', 'color')), f'{at}: fly는 한 값만'
         if c['shape'] != '-':
@@ -67,7 +68,9 @@ def test_textures(key):
     root = os.environ.get('MOE_PIXIE_DIR')
     if not root or key == 'emily': return  # 에밀리는 다른 PC의 폴더에서 만들어 일부 원본이 여기 없다
     for t in used:
-        if not t.endswith('@90'): assert open(source(root, PIXIE[key], t, borrow), 'rb').read() == open(f'{out}/{t}.png', 'rb').read(), t
+        src = source(root, PIXIE[key], t, borrow)
+        if not t.endswith('@90'): assert open(src, 'rb').read() == open(f'{out}/{t}.png', 'rb').read(), t
+        else: assert Image.open(src).convert('RGBA').transpose(Image.Transpose.ROTATE_270).tobytes() == Image.open(f"{out}/{t.replace('@90', '_r90')}.png").convert('RGBA').tobytes(), t
 
 
 @pytest.mark.parametrize('key', TSV)
@@ -89,6 +92,11 @@ def test_meta_files():
         files = {f for f in glob.glob(folder(key) + '/**/*', recursive=True)}
         assert [f for f in files if f.endswith('.meta') and f[:-5] not in files] == [], '짝 없는 .meta'
         assert [f for f in files if not f.endswith('.meta') and f + '.meta' not in files] == [], '.meta 없음'
+
+
+def test_bundle_keeps_recipe_shaders():
+    s = read(SHELL + '/BuildEffectsBundle.cs')  # 여기 없으면 번들 정리 코드가 blend 열을 텍스처 이름 규칙으로 덮어쓴다
+    assert [k for k in TSV if f'"Assets/ult_{k}/"' not in s] == []
 
 
 def test_builder_gate_rules():

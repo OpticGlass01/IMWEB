@@ -207,6 +207,12 @@ public class BuildEffectsBundle
         AssetDatabase.SaveAssets();
     }
 
+    // SkillFxBuilder(fx_tools/recipe)로 만든 폴더. 셰이더는 레시피의 blend 열이 정하므로 텍스처 이름 규칙으로 바꾸지 않는다.
+    static readonly string[] RECIPE_DIRS = new string[]
+    {
+        "Assets/ult_emily/", "Assets/ult_eres/", "Assets/ult_puris/", "Assets/ult_jini/", "Assets/ult_rabi/", "Assets/ult_ariel/",
+    };
+
     static void SanitizePrefab(string prefabName, string path)
     {
         GameObject asset = AssetDatabase.LoadAssetAtPath<GameObject>(path);
@@ -246,7 +252,8 @@ public class BuildEffectsBundle
             {
                 Material m = r.sharedMaterial;
                 string texName = m.mainTexture != null ? m.mainTexture.name : "";
-                string targetShader = BattleFxSet.StandardShaderFor(texName, m);
+                bool fromRecipe = m.shader != null && Array.Exists(RECIPE_DIRS, d => path.StartsWith(d));
+                string targetShader = fromRecipe ? m.shader.name : BattleFxSet.StandardShaderFor(texName, m);
                 bool keepDark = isDarkMelee && BattleFxSet.IsDarkUnderlay(m);
                 Color targetTint = keepDark ? DARK_UNDERLAY_TINT : STANDARD_TINT;
 

@@ -153,6 +153,7 @@ public class SkillFxBuilder
 	}
 	static void Shots(List<string> prefabs, string o, float[] at)
 	{
+		foreach (string s in (Arg("-place") ?? "").Split(';')) if (s != "" && !prefabs.Exists(f => Path.GetFileNameWithoutExtension(f) == s.Split('=')[0])) throw new Exception("-place: no prefab " + s);
 		Directory.CreateDirectory(o); EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 		GameObject u = GameObject.CreatePrimitive(PrimitiveType.Capsule); u.transform.position = new Vector3(0, .9f, 0); u.transform.localScale = new Vector3(.7f, .9f, .7f); Material um = new Material(Shader.Find("Unlit/Color")); um.color = new Color(.45f, .2f, .18f); u.GetComponent<Renderer>().sharedMaterial = um;
 		Camera cam = new GameObject("cam").AddComponent<Camera>(); cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black; cam.fieldOfView = 40; cam.farClipPlane = 300; cam.transform.position = new Vector3(7, 9, 7) * (Arg("-dist") == null ? 1 : F(Arg("-dist"))); cam.transform.rotation = Quaternion.Euler(40, 225, 0); if (Arg("-yaw") != null) cam.transform.RotateAround(Vector3.zero, Vector3.up, F(Arg("-yaw")));
