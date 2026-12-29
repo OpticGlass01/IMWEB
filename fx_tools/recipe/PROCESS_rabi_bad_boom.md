@@ -1,10 +1,10 @@
 # 라비 "배드 붐" 제작 과정 (2026-12-29)
 
-영상에서 값을 읽어 레시피 표를 쓰고, Unity 없이 그리는 미리보기로 영상과 맞춘 기록입니다. 규칙과 열 설명은 [SKILL4_EFFECT_GUIDE.md](../SKILL4_EFFECT_GUIDE.md)에 있습니다.
+영상에서 값을 읽어 레시피 표를 쓰고, Unity 없이 그리는 미리보기로 영상과 맞춘 뒤 Unity 5.3에서 빌드하고 확인한 기록입니다. 규칙과 열 설명은 [SKILL4_EFFECT_GUIDE.md](../SKILL4_EFFECT_GUIDE.md)에 있습니다.
 
-![영상과 미리보기 비교](rabi_compare.jpg)
+![영상과 Unity 렌더 비교](rabi_compare.jpg)
 
-왼쪽이 영상, 오른쪽(`preview`)은 **Unity 렌더가 아니라 `preview_recipe.py` 렌더**입니다. **Unity 5.3 빌드와 렌더, 게임 확인은 아직 하지 않았습니다.** 시각은 스킬 시작이 0초입니다. 갈색 타원은 원점에 서 있는 기준 인형이고 이펙트가 아닙니다.
+왼쪽이 영상, 오른쪽이 Unity 5.3 렌더입니다. 게임 안 확인은 아직 하지 않았습니다. 시각은 스킬 시작이 0초입니다. 갈색 타원은 원점에 서 있는 기준 인형이고 이펙트가 아닙니다.
 
 ## 1. 영상 읽기
 
@@ -127,6 +127,8 @@ ffmpeg-skill look v.mp4 --at 9.133 --compare shots/2.433.png --compare-at 0 -o p
 | 오른쪽 | 5/14 | 34/28 | 81/62 | 115/113 | 80/79 | 58/60 | 42/41 | 10/13 |
 | 왼쪽 위 | 0/8 | 13/16 | 32/35 | 62/64 | 42/45 | 31/34 | 22/23 | 5/7 |
 
+**2026-12-29 Unity 결과:** 모든 층의 Delay를 0.01초 당겼습니다. Unity는 Delay가 끝나고 약 0.02초 뒤에 첫 입자를 내기 때문입니다. 0, 0.01, 0.02초를 당긴 세 가지를 Unity로 그려 영상 40장과 비교했고, 0.01초의 평균 색 차이가 가장 작았습니다(18.57 / 18.48 / 18.77). 위 표의 Delay는 당기기 전 값이고, 지금 값은 TSV에 있습니다.
+
 바늘은 안쪽으로 모여야 하는데 Stretch 층의 음수 Speed는 검사에서 막힙니다. 그래서 여섯 방향에서 안쪽으로 쏘는 층 6개로 나눴습니다.
 
 ## 5. 명령
@@ -136,11 +138,11 @@ ffmpeg-skill look v.mp4 --at 9.133 --compare shots/2.433.png --compare-at 0 -o p
 ```
 python stage_textures.py rabi_bad_boom.tsv <오리지널 폴더> 라비 <저장소>/unity53_shell/Assets/ult_rabi
 python preview_recipe.py rabi_bad_boom.tsv <저장소>/unity53_shell/Assets/ult_rabi shots 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 --yaw -90 --place "bad_boom=0,0,-1.85;bad_boom_hit=0,0,3.8"
-python compare_frames.py f1 shots 6.5 6.7 rabi_compare.jpg 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 preview
+python compare_frames.py f1 shots 6.5 6.7 <출력.jpg> 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 preview
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -k rabi
 ```
 
-아래는 **아직 돌리지 않은** Unity 5.3 단계입니다. 사본 프로젝트에서 합니다. 빌린 고리가 있으므로 `stage_textures.py`로 배치한 폴더를 먼저 넣어야 합니다.
+아래는 Unity 5.3 단계입니다. 사본 프로젝트에서 합니다. 빌린 고리가 있으므로 `stage_textures.py`로 배치한 폴더를 먼저 넣어야 합니다.
 
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe rabi_bad_boom.tsv -src <오리지널 폴더>/라비 -out Assets/ult_rabi -gout <렌더 폴더> -at 1.0,2.0,2.433,3.067,3.267 -yaw -90 -place "bad_boom=0,0,-1.85;bad_boom_hit=0,0,3.8"
@@ -153,7 +155,9 @@ uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recip
 - 확인함: 레시피 검사 3개 통과(`-k rabi`), 텍스처 14장 배치, 0.8~4.2초의 40여 시각을 새로 그려 영상과 나란히 비교. 1.967초의 첫 원반, 2.0초의 빔, 3.033초의 피격 끝, 3.133초의 두 번째 섬광이 영상과 같은 프레임에 나옵니다. 마지막 연기는 4.0초에 거의 보이지 않고 4.033초부터는 아무것도 없습니다(영상 약 4.05초).
 - 층 순서: `blast_cover`가 `bad_boom`의 빔을 가리려면 두 프리팹의 순서가 이어져야 합니다. 빌더는 표의 행 순서를 두 프리팹에 걸쳐 하나의 sortingOrder로 매기므로 그대로 두면 됩니다. 행 순서를 바꾸지 마세요.
 - 화면을 덮는 겹 수는 최대 7.0겹(2.2초), 평균 1.8겹으로 에밀리(최대 약 6겹)와 비슷합니다.
-- 확인하지 못함: Unity 5.3 빌드와 렌더, `check_recipe.py`, 게임 안 모습, 공격자 쪽 프리팹의 회전, 게임의 칸 간격.
+- Unity 5.3.3p3에서 두 프리팹을 빌드했고 `check_recipe.py`는 값 1194개, 참조 48개, 어긋남 0입니다. 렌더는 미리보기와 거의 같습니다.
+- 번들은 시험으로만 묶어 봤습니다(지침 8절).
+- 확인하지 못함: 기기 프레임, 게임 안 모습, 공격자 쪽 프리팹의 회전, 게임의 칸 간격.
 
 ## 7. 남은 차이
 

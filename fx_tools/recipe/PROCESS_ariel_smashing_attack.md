@@ -1,10 +1,10 @@
 # 에리얼 "스매싱 어택" 제작 과정 (2026-12-29)
 
-영상에서 값을 읽어 레시피 표를 쓰고, Unity 없이 근사 렌더로 영상과 맞춘 기록입니다. 규칙과 열 설명은 [SKILL4_EFFECT_GUIDE.md](../SKILL4_EFFECT_GUIDE.md)에 있습니다.
+영상에서 값을 읽어 레시피 표를 쓰고, Unity 없이 근사 렌더로 영상과 맞춘 뒤 Unity 5.3에서 빌드하고 확인한 기록입니다. 규칙과 열 설명은 [SKILL4_EFFECT_GUIDE.md](../SKILL4_EFFECT_GUIDE.md)에 있습니다.
 
-![영상과 미리보기 비교](ariel_compare.jpg)
+![영상과 Unity 렌더 비교](ariel_compare.jpg)
 
-왼쪽이 영상, 오른쪽이 `preview_recipe.py --dist 1.39`가 그린 근사 렌더입니다. **오른쪽은 Unity 렌더가 아닙니다.** Unity 5.3 빌드와 렌더, 게임 안 확인은 아직 하지 않았습니다. 시각은 스킬 시작이 0초입니다.
+왼쪽이 영상, 오른쪽이 Unity 5.3 렌더(`-dist 1.39`)입니다. 게임 안 확인은 아직 하지 않았습니다. 시각은 스킬 시작이 0초입니다.
 
 - 레시피: `ariel_smashing_attack.tsv` (123층: `smashing_attack` 102, `smashing_attack_hit` 21)
 - 화면을 덮는 겹 수(표준 카메라, 0.1초 간격): 최대 18.2겹(4.1초), 평균 5.7겹. 줄이기 전에는 132층, 최대 34.6겹, 평균 9.3겹이었습니다(4절).
@@ -113,6 +113,8 @@ ffmpeg -v error -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,scale=960:-1" f1/%03d.png   
 | 5.13~5.23이 붉은 불똥 튀는 별 모양 | `hit_shell` / `hit_burst` | 없음 / 2개 | `max_shockwave_01` 추가 / 1개, 수명 60%에서 끊음 |
 | 연기가 한쪽으로 치우치고 표적 하나에 너무 넓음 | `smoke` Shape | Box 6.5,4,6.5 | Sphere 3 |
 
+**2026-12-29 Unity 결과:** 모든 층의 Delay를 0.01초 당겼습니다. Unity는 Delay가 끝나고 약 0.02초 뒤에 첫 입자를 내기 때문입니다. 0, 0.01, 0.02초를 당긴 세 가지를 Unity로 그려 영상 40장과 비교했고, 0.01초의 평균 색 차이가 가장 작았습니다(30.95 / 29.66 / 30.07). 위 표의 Delay는 당기기 전 값이고, 지금 값은 TSV에 있습니다.
+
 ### 겹 수 줄이기
 
 모바일에서는 화면을 여러 겹 덮는 큰 Additive 층이 가장 무겁습니다. 4초대에 둥근 글로우를 같은 자리에 3~7장씩 겹쳐 흰색을 만들던 것이 원인이라, 한 장에 흰 심과 주황 가장자리가 다 있는 `aw_explosion_01`(에리얼 폴더 텍스처)로 바꿨습니다. 처음 보이는 시각과 자리는 그대로이고, 끝나는 시각은 `b6_glow`만 바꿨습니다.
@@ -132,7 +134,7 @@ ffmpeg -v error -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,scale=960:-1" f1/%03d.png   
 - `flash_ball_1`, `flash_ball_2`는 그대로입니다. 한 장으로 바꿔 보니 `aw_explosion_01`은 붉은 얼룩 테두리가, `glow_blue_001`은 푸른 테두리가 생겨 영상의 매끈한 흰 공과 달라졌습니다. 0.07초와 0.15초만 보이고 그때 전체가 10겹 아래라 최대값에는 영향이 없습니다.
 - 겹 수는 표준 카메라로 그릴 때 `preview_recipe.py`가 출력하는 값입니다. 다시 재는 명령은 5절에 있습니다. 무작위 값을 세 번 바꿔도 4초대 최대는 17.5~18.2겹이었습니다.
 
-## 5. Unity 5.3 빌드와 확인 명령 (아직 실행하지 않음)
+## 5. Unity 5.3 빌드와 확인 명령
 
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe ariel_smashing_attack.tsv -src <오리지널 폴더>/에리얼 -out Assets/ult_ariel -gout <렌더 폴더> -dist 1.39 -at 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6
@@ -147,7 +149,7 @@ uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recip
 ```
 python fx_tools/recipe/stage_textures.py fx_tools/recipe/ariel_smashing_attack.tsv <오리지널 폴더> 에리얼 unity53_shell/Assets/ult_ariel
 python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel shots 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6 --dist 1.39
-python fx_tools/recipe/compare_frames.py f1 shots 8.0 8.4 fx_tools/recipe/ariel_compare.jpg 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6 preview
+python fx_tools/recipe/compare_frames.py f1 shots 8.0 8.4 <출력.jpg> 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6 preview
 python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel fill $(seq -s, 0 0.1 6.2) --size 160   # 겹 수(표준 카메라)
 python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel yaw 1.133,2.2,3.1,3.6,4.2,4.933,5.067 --dist 1.39 --yaw 90
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4_recipes.py -q -k ariel
@@ -162,8 +164,12 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4
 - 끝나는 시각. 미리보기는 6.133초 프레임에 옅은 연기가 남고 6.167초에는 아무것도 없습니다. 영상은 6.167초에 전장이 다시 보입니다.
 - 카메라를 90도 돌린 미리보기(1.133, 2.2, 3.1, 3.6, 4.2, 4.933, 5.067초). 유성과 구름이 화면 안에 보이고 판이 얇게 서는 층은 없습니다. 유성의 방향은 영상과 다르고, 4.2초는 화면 대부분이 흰색과 노랑입니다.
 
+- Unity 5.3.3p3에서 두 프리팹을 빌드했고 `check_recipe.py`는 값 3327개, 참조 38개, 어긋남 0입니다. 위의 미리보기 수치는 Delay를 당기기 전에 잰 것입니다.
+- Unity 렌더는 장면의 순서, 색, 크기가 영상과 같습니다. 유성 6의 꼬리 끝은 Unity에서도 네모로 잘려 보입니다(3.133초).
+
+- 번들은 시험으로만 묶어 봤습니다(지침 8절).
+
 확인하지 못함
-- Unity 5.3 빌드, 저장된 프리팹 값, Unity 렌더.
 - 게임 안 모습과 성능. 층이 123개이고 4.1초에 화면을 최대 18.2겹 덮습니다. 에밀리(최대 약 6겹)의 세 배라 기기에서 프레임을 재 봐야 합니다.
 
 ## 7. 남은 차이

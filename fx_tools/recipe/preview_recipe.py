@@ -16,6 +16,9 @@ keys = lambda s: [[float(x) for x in k.split(':')] for k in s.split(' ')]
 FLAT = .5 ** .5  # Unity 5.3의 Horizontal/VerticalBillboard는 Size보다 작게 그려진다. 에밀리 Unity 렌더와 맞춘 값
 
 
+LAG = .02  # Unity 5.3은 Delay가 끝나고 약 0.02초 뒤에 첫 입자를 낸다. Simulate와 실제 재생(30, 60fps)에서 잰 값
+
+
 def euler(x, y, z):  # Unity: Z, X, Y 순서, 왼손 좌표계
     x, y, z = np.radians([x, y, z]); c, s = np.cos, np.sin
     rx = np.array([[1, 0, 0], [0, c(x), -s(x)], [0, s(x), c(x)]])
@@ -39,10 +42,10 @@ def expand(rows):
 
 def births(c):
     dur, rate, out = float(c['dur']), float(c['rate']), []
-    if rate: out += [k / rate for k in range(1, int(dur * rate) + 1)]
+    if rate: out += [LAG + k / rate for k in range(1, int(dur * rate) + 1)]
     if c['burst'] != '-':
         for t, n in keys(c['burst']): out += [t] * int(n)
-    d = float(c['delay']); first = (math.floor(d * 30 + 1e-6) + 1) / 30  # 0초 Burst는 Delay가 지난 첫 프레임(30fps)에 나이 0으로 나온다
+    d = float(c['delay']); first = (math.floor((d + LAG) * 30 + 1e-3) + 1) / 30  # 0초 Burst는 Delay + LAG가 지난 첫 프레임(30fps)에 나이 0으로 나온다
     return np.array([first if t == 0 else d + t for t in out])
 
 
@@ -137,18 +140,18 @@ def layer(view, c, tex, now, seed, at=(0, 0, 0)):
         age = now - b[i]; x = age / life[i]; vel = R @ d[i] * speed[i]; p = base + R @ pos[i] + vel * age + [0, g * age * age / 2, 0]; vel = vel + [0, g * age, 0]
         s = size[i] * curve('grow', x); k = col[i].copy(); k[3] *= curve('alpha', x)
         if ck: k[:3] *= [np.interp(x * 100, [q[0] for q in ck], [q[1][j] for q in ck]) for j in range(3)]
-        fr = min(int((pick[i] if sheet and sheet[1] == 'random' else x) * nx * ny), nx * ny - 1); fx, fy = fr % nx, fr // nx
+        fr = int(sheet[1]) - 1 if sheet and sheet[1].isdigit() else min(int((pick[i] if sheet and sheet[1] == 'random' else x) * nx * ny), nx * ny - 1); fx, fy = fr % nx, fr // nx
         uv = lambda a, e: ((np.clip(a, .001, .999) + fx) / nx, (ny - 1 - fy + np.clip(e, .001, .999)) / ny)
         if kind == 'Mesh':
             vs, us, ts = spear(arg); vs = p + (vs * s) @ R.T
             for t in ts:
                 A, B, C = us[t]; view.draw(vs[t[0]], vs[t[1]] - vs[t[0]], vs[t[2]] - vs[t[0]], lambda a, e: ((A[0] + a * (B[0] - A[0]) + e * (C[0] - A[0])), (A[1] + a * (B[1] - A[1]) + e * (C[1] - A[1]))), tex, k, c['blend'], True)
             continue
-        if kind == 'Stretch':  # 위치가 앞끝이고 뒤로 늘어난다. 텍스처 가로 = 길이 방향
+        if kind == 'Stretch':  # 위치가 앞끝이고 뒤로 늘어난다. 텍스처 가로 = 길이 방향이고 앞끝이 텍스처 왼쪽(U = 0)
             q = np.linalg.norm(vel)
             if q < 1e-6: continue
             ax = vel / q; side = np.cross(ax, p - view.c); side /= max(np.linalg.norm(side), 1e-6); L = s * float(arg)
-            view.draw(p - ax * L - side * s / 2, ax * L, side * s, uv, tex, k, c['blend']); continue
+            view.draw(p - ax * L - side * s / 2, ax * L, side * s, lambda a, e: uv(1 - a, e), tex, k, c['blend']); continue
         a, e = {'Billboard': (cr, cu), 'HorizontalBillboard': (np.array([FLAT, 0, 0]), np.array([0, 0, FLAT])), 'VerticalBillboard': (cr * FLAT, np.array([0, FLAT, 0]))}[kind]
         cs, sn = math.cos(spin[i]), math.sin(spin[i]); u, v = (a * cs - e * sn) * s, (a * sn + e * cs) * s
         view.draw(p - u / 2 - v / 2, u, v, uv, tex, k, c['blend'])

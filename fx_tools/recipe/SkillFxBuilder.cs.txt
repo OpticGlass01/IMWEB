@@ -90,7 +90,7 @@ public class SkillFxBuilder
 		if (c["sheet"] != "-")
 		{
 			string[] h = c["sheet"].Split(':'); float[] n = FF(h[0], 'x'); ParticleSystem.TextureSheetAnimationModule t = p.textureSheetAnimation; t.enabled = true; t.numTilesX = (int)n[0]; t.numTilesY = (int)n[1];
-			t.frameOverTime = h[1] == "random" ? new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, 0), AnimationCurve.Linear(0, .999f, 1, .999f)) : new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, .999f));
+			t.frameOverTime = h[1] == "random" ? new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, 0), AnimationCurve.Linear(0, .999f, 1, .999f)) : h[1] != "play" ? new ParticleSystem.MinMaxCurve((F(h[1]) - .5f) / (n[0] * n[1])) : new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, .999f)); // 숫자 = 그 칸에 고정(1부터)
 		}
 		string cl = Opt(c, "color_life");
 		if (c["alpha"] != "-" || cl != "-")

@@ -64,7 +64,7 @@ def test_textures(key):
         png = os.path.join(out, r['texture'].replace('@90', '_r90') + '.png'); w, h = Image.open(png).size
         assert r['blend'] == 'add' or has_alpha(png), f"{r['layer']}: alpha 블렌드에 알파 없는 텍스처"
         if r['sheet'] != '-':
-            m = re.fullmatch(r'(\d+)x(\d+):(play|random)', r['sheet']); assert m and w // int(m[1]) > 0 and h // int(m[2]) > 0, r['layer']
+            m = re.fullmatch(r'(\d+)x(\d+):(play|random|\d+)', r['sheet']); assert m and (not m[3].isdigit() or 1 <= int(m[3]) <= int(m[1]) * int(m[2])) and w // int(m[1]) > 0 and h // int(m[2]) > 0, r['layer']
     root = os.environ.get('MOE_PIXIE_DIR')
     if not root or key == 'emily': return  # 에밀리는 다른 PC의 폴더에서 만들어 일부 원본이 여기 없다
     for t in used:
@@ -105,6 +105,15 @@ def test_builder_gate_rules():
     assert 'r.velocityScale = 0; r.cameraVelocityScale = 0;' in s and 'w.sharedMaterial = Mat(' in s
     assert 'SetPlatformTextureSettings("Android", 256, fmt)' in s
     for late in ('.main.', 'SaveAsPrefabAsset', 'SetKeyLeftTangentMode', 'TextureImporterPlatformSettings'): assert late not in s, late  # 5.3에 없는 API
+
+
+def test_preview_follows_unity_timing_and_stretch():
+    """Unity 5.3에서 잰 두 가지: 첫 입자는 Delay + 0.02초 뒤의 첫 프레임, Stretch의 앞끝은 텍스처 왼쪽."""
+    rows, _ = recipe(TSV['jini']); band = [dict(r) for r in rows if r['layer'] == 'band_right']; assert band
+    seen = lambda d, k: np.asarray(pv.render([dict(band[0], delay=str(d))], folder('jini'), k / 30, 200).convert('L')).max() > 100
+    assert not seen(.5, 15) and seen(.5, 16) and not seen(.49, 15) and seen(.47, 15)
+    lit = lambda cell: sum(np.asarray(pv.render([dict(band[0], delay='.47', sheet=f'2x1:{cell}')], folder('jini'), .5, 200).convert('L'), float).ravel() > 200)
+    assert lit(2) > 3 * lit(1)  # 첫 칸을 쓰면 화면에 투명한 끝이 온다
 
 
 def test_preview_matches_unity_render():

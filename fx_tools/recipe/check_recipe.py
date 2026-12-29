@@ -27,7 +27,7 @@ def want(c):
     return dict(pos=f3(c['pos']), rot=euler(*f3(c['rot'])).ravel(), delay=[float(c['delay'])], dur=[float(c['dur'])], loop=[0], gravity=[0 if c['gravity'] == '-' else float(c['gravity'])], local=[c['space'] != 'World'],
                 **{k: [float(x) for x in two(c[k])] for k in ('life', 'speed', 'size', 'spin0')}, color=(col[0] if col[0] != col[1] else col[1]) + col[1],
                 rate=[1, float(c['rate'])], burst=flat(keys(c['burst'])) if c['burst'] != '-' else [], shape=[SHAPE[sh], *nums(sa)] if sh != '-' else [],
-                sheet=[*map(int, c['sheet'].split(':')[0].split('x')), 2 if c['sheet'].endswith('random') else 1] if c['sheet'] != '-' else [],
+                sheet=[*map(int, c['sheet'].split(':')[0].split('x')), *([2] if c['sheet'].endswith('random') else [1] if c['sheet'].endswith('play') else [0, (int(c['sheet'].split(':')[1]) - .5) / np.prod([int(x) for x in c['sheet'].split(':')[0].split('x')])])] if c['sheet'] != '-' else [],
                 alpha=flat([t, a * 255] for t, a in (keys(c['alpha']) if c['alpha'] != '-' else [[0, 1], [100, 1]])) if on else [], color_life=flat(cl) if on else [],
                 grow=flat(keys(c['grow'])) if c['grow'] != '-' else [], render=[RENDER[kind]] + ([float(arg), 0, 0] if kind == 'Stretch' else []), order=[c['order']],
                 mesh='spear_' + arg.replace(',', '_') + '.asset' if kind == 'Mesh' else '', blend=[SHADER[c['blend']]], texture=c['texture'].replace('@90', '_r90') + '.png')
@@ -42,7 +42,7 @@ def got(tr, p, r, mesh, mat):
                 life=span(i['startLifetime']), speed=span(i['startSpeed']), size=span(i['startSize']), spin0=[math.degrees(x) for x in span(i['startRotation'])], color=(rgba(sc['minColor']) if sc['minMaxState'] == 2 else hi) + hi,
                 rate=[e['enabled'], e['rate']['scalar']], burst=flat([e[f'time{k}'], e[f'cnt{k}']] for k in range(e['m_BurstCount'])),
                 shape=[s['type'], *([s['boxX'], s['boxY'], s['boxZ']] if s['type'] == 5 else [s['radius'], s['angle']] if s['type'] == 4 else [s['radius']])] if s['enabled'] else [],
-                sheet=[u['tilesX'], u['tilesY'], u['frameOverTime']['minMaxState']] if u['enabled'] else [], alpha=grad('atime', 'm_NumAlphaKeys', lambda c: c[3:]) if g['enabled'] else [], color_life=grad('ctime', 'm_NumColorKeys', lambda c: c[:3]) if g['enabled'] else [],
+                sheet=[u['tilesX'], u['tilesY'], u['frameOverTime']['minMaxState'], *([u['frameOverTime']['scalar']] if u['frameOverTime']['minMaxState'] == 0 else [])] if u['enabled'] else [], alpha=grad('atime', 'm_NumAlphaKeys', lambda c: c[3:]) if g['enabled'] else [], color_life=grad('ctime', 'm_NumColorKeys', lambda c: c[:3]) if g['enabled'] else [],
                 grow=flat([k['time'] * 100, k['value'] * z['curve']['scalar']] for k in z['curve']['maxCurve']['m_Curve']) if z['enabled'] else [], order=[r['m_SortingOrder']],
                 render=[r['m_RenderMode']] + ([r['m_LengthScale'], r['m_VelocityScale'], r['m_CameraVelocityScale']] if r['m_RenderMode'] == 1 else []), mesh=mesh if r['m_RenderMode'] == 4 else '', blend=mat[:1], texture=mat[1])
 

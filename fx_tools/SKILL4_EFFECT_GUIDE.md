@@ -104,7 +104,7 @@
 2. 실행: `Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_<이름> -gout <렌더 폴더> -at 0.8,1.0,1.5 [-yaw 90]`
 3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다. 영상 카메라가 기준보다 멀면 `-dist 1.23`처럼 거리 배율을, 공격자와 표적이 떨어진 스킬이면 `-place "이름=0,0,-1.85;이름_hit=0,0,3.8"`로 놓을 자리를 줍니다(미리보기는 `--dist`, `--place`). 나란히 놓기는 `fx_tools/recipe/compare_frames.py`를 씁니다.
 4. 끝나면 `uv run --no-project --python 3.12 --with UnityPy --with numpy python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹을 검사합니다. 모든 층의 모든 열(텍스처, 셰이더, 위치, 회전, 색, 범위의 하한과 상한, Burst, Shape, 시트, 곡선, 렌더 모드), 층의 개수와 순서, 게이트 조건(입자 상한 256, 자기 재질), 참조를 봅니다.
-5. 번들에 넣을 때는 `unity53_shell/Assets/BuildEffectsBundle.cs`의 `RECIPE_DIRS`에 `Assets/ult_<이름>/`이 있어야 합니다. 없으면 번들 정리 코드가 셰이더를 텍스처 이름 규칙으로 바꿉니다(예: `smoke`로 시작하면 Alpha Blended). `test_skill4_recipes.py`가 빠진 폴더를 알려 줍니다.
+5. 번들에 넣을 때는 `unity53_shell/Assets/BuildEffectsBundle.cs`의 `RECIPE_DIRS`에 `Assets/ult_<이름>/`이 있어야 합니다. 없으면 번들 정리 코드가 셰이더를 텍스처 이름 규칙으로 바꿉니다(예: `smoke`로 시작하면 Alpha Blended). `test_skill4_recipes.py`가 빠진 폴더를 알려 줍니다. 2026-12-29에 여섯 폴더를 정리 단계에 넣고 안드로이드 시험 번들로 묶어 봤고, 저장값은 그대로였습니다. 실제 번들에 넣으려면 `RETAIN_PREFABS`에도 이름을 더합니다.
 
 빌더는 텍스처를 안드로이드 게이트에 맞게 임포트합니다(알파 있음 `ETC2_RGBA8`, 없음 `ETC_RGB4`, 밉맵 없음, 256px 이하). 부모 시스템에도 재질과 상한을 넣습니다. 재질과 셰이더가 없거나 `alpha` 층의 텍스처에 알파가 없으면 바로 멈춥니다.
 
@@ -113,7 +113,7 @@
 레시피 작성과 영상 대조는 Unity 없이 할 수 있습니다. 프리팹 저장과 최종 확인은 Unity 5.3에서 합니다.
 
 1. `python fx_tools/recipe/stage_textures.py <tsv> <오리지널 폴더> <픽시 이름> unity53_shell/Assets/ult_<이름>`: 레시피가 쓰는 텍스처를 복사하고 안드로이드 `.meta`를 씁니다. 다시 돌려도 GUID는 바뀌지 않습니다. 텍스처가 이미 이 폴더에 있으면 빌더는 `-src`를 보지 않습니다.
-2. `python fx_tools/recipe/preview_recipe.py <tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5`: 빌더와 같은 카메라와 파일 이름으로 근사 렌더를 만듭니다. 에밀리의 실제 Unity 렌더와 12장을 비교해 크기, 시각, 밝기를 맞췄습니다(화면 상관 0.90~0.99). 무작위로 놓이는 입자 하나하나의 위치는 다릅니다. 에밀리에 없는 것(0이 아닌 고정 spin0, `color_life`, `gravity`, `Cone`, `--dist`)은 Unity 렌더와 맞춰 보지 못했습니다. `Stretch` 층의 spin0은 그리지 않으므로 0으로 둡니다. 시각마다 화면을 몇 겹 덮는지도 출력합니다(에밀리는 최대 약 6겹. 많을수록 모바일에서 무겁습니다).
+2. `python fx_tools/recipe/preview_recipe.py <tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5`: 빌더와 같은 카메라와 파일 이름으로 근사 렌더를 만듭니다. 에밀리의 실제 Unity 렌더와 12장을 비교해 크기, 시각, 밝기를 맞췄습니다(화면 상관 0.83~0.99). **미리보기만 맞는 레시피는 완성이 아닙니다.** 처음 만든 미리보기는 `Stretch`의 방향과 첫 입자 시각이 Unity와 달라서, 지니의 십자 띠가 Unity에서만 사라졌습니다(2026-12-29에 고침). 무작위로 놓이는 입자 하나하나의 위치는 다릅니다. 입자의 나이는 Unity 렌더와 최대 0.02초쯤 다를 수 있어, 수명이 짧은 층은 Unity에서 한 프레임씩 확인합니다. `Stretch` 층의 spin0은 그리지 않으므로 0으로 둡니다. 시각마다 화면을 몇 겹 덮는지도 출력합니다(에밀리는 최대 약 6겹. 많을수록 모바일에서 무겁습니다).
 3. `python -m pytest fx_tools/recipe/test_skill4_recipes.py -q`: 열 형식, 입자 상한, 텍스처와 `.meta`, 미리보기 정확도를 검사합니다. `MOE_PIXIE_DIR`에 오리지널 폴더를 주면 텍스처가 원본과 같은지도 봅니다.
 
 텍스처는 그 픽시 폴더 것이 먼저입니다. 영상의 한 장면을 자기 폴더로 표현할 수 없을 때만 다른 폴더의 범용 텍스처를 쓰고, TSV에 `# borrow: <텍스처>=<픽시 폴더>`를 한 줄에 하나씩 적습니다. 이 줄이 없으면 `stage_textures.py`가 멈춥니다.
@@ -125,7 +125,7 @@
 | prefab, layer | 프리팹 이름, 층 이름. 위 줄일수록 뒤에 그려짐 |
 | texture | 파일 이름에서 `-CAB-...` 앞부분. `@90`을 붙이면 90도 돌린 사본 |
 | blend | `add` 또는 `alpha`(밝은 곳 위에 어둡게 보이는 층) |
-| sheet | `-`, `4x4:play`(수명 동안 재생), `4x4:random`(한 칸 고정) |
+| sheet | `-`, `4x4:play`(수명 동안 재생), `4x4:random`(입자마다 아무 칸), `2x1:2`(그 번호의 칸에 고정, 1부터) |
 | render | `Billboard`, `HorizontalBillboard`(바닥), `VerticalBillboard`, `Stretch:<Length Scale>`(제자리 층도 방향을 잡도록 speed `0.01`), `Mesh:<뒤 길이>,<앞 길이>,<반지름>`(창 모양) |
 | pos, rot | 로컬 위치, 회전. 방출과 진행 방향은 +Z라서 위로 쏘려면 rot `-90,0,0` |
 | delay, dur, life, speed, size, spin0 | 뜻은 Inspector와 같음. `a..b`는 두 상수 사이 무작위(life, speed, size, spin0). life는 0.05초가 최소 |
@@ -141,7 +141,8 @@
 에밀리에서 새로 배운 것:
 - 영상에 스킬을 두 번 쓴 장면이 있으면 둘 다 봅니다. 두 번째 사용에서 고리가 보라색이라, 색이 매번 조금 바뀐다는 것을 알 수 있었습니다.
 - `HorizontalBillboard`와 `VerticalBillboard`는 같은 Size라도 보통 Billboard의 약 0.71배로 그려집니다(에밀리 Unity 렌더에서 잼). 영상에서 잰 크기의 약 1.4배를 Size로 넣습니다.
-- `Stretch`는 위치가 앞끝이고 진행 방향의 뒤로 Size × Length Scale만큼 늘어납니다. 바닥에서 솟는 기둥은 Position Y를 그 길이만큼 올립니다.
+- `Stretch`는 위치가 앞끝이고 진행 방향의 뒤로 Size × Length Scale만큼 늘어납니다. 바닥에서 솟는 기둥은 Position Y를 그 길이만큼 올립니다. **앞끝에 텍스처의 왼쪽(U = 0)이 옵니다.** 좌우가 다른 텍스처는 방향을 확인합니다.
 - 0.1초보다 짧은 섬광은 30fps 렌더에서 한 장 차이로 빠질 수 있습니다.
+- Unity 5.3은 Delay가 끝나고 약 0.02초가 지난 뒤의 첫 프레임에 첫 입자를 냅니다(30, 60fps로 실제 재생해서 잼). 영상에서 T초 프레임에 처음 보이는 층은 Delay를 T - 0.03초쯤으로 적습니다.
 - 창 모양 그림은 텍스처 폴더에 없습니다. 원본은 별도 메시로 보이며, 빌더가 마름모 메시를 새로 만듭니다.
 - 모든 층이 표적에 모이는 스킬은 `_hit` 프리팹 하나에 담습니다. 게임은 시전 프리팹을 공격자 위치에 만들기 때문입니다.

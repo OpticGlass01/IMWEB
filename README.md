@@ -39,17 +39,17 @@ Built from a recipe table by a shared Unity 5.3 editor script. To change the eff
 
 All layers are centred on the target, so there is one prefab. Put it at the target's feet, (0, 0, 0). The spear mesh is newly made; the original was not in the extracted files.
 
-The prefab was built in Unity 5.3 with an older builder. On 2026-12-29 the 45 stored values that the current builder writes differently (particle caps, root material) were edited directly in the file, without Unity. `check_recipe.py` now finds no differences, but the edited file has not been opened in Unity yet.
+The prefab was built in Unity 5.3 with an older builder. On 2026-12-29 the 45 stored values that the current builder writes differently (particle caps, root material) were edited directly in the file, without Unity. `check_recipe.py` finds no differences, and the edited file opens and renders in Unity 5.3.
 
 ### Wave 1: 에레스, 퓨리스, 지니, 라비, 에리얼
 
-**Recipes and textures only. The prefabs are not built yet:** that needs Unity 5.3.3p3, which was not available on the PC where these were made. The pictures compare the video with `preview_recipe.py`, an approximate renderer tuned to the real Unity render of 롱 스피어. They are not Unity renders.
+Recipes, textures and prefabs. The prefabs were built in Unity 5.3.3p3 on 2026-12-29, and `check_recipe.py` finds no difference between the stored values and the recipes. In the pictures the video is on the left and the Unity render on the right.
 
-| Pixie, skill, video | Recipe | Prefabs the builder will make | Ends / damage number | Most screen layers at once | Process and picture |
+| Pixie, skill, video | Recipe | Prefabs | Ends / damage number | Most screen layers at once | Process and picture |
 |---|---|---|---|---|---|
 | 에레스 "온 더 스테이지" ([video](https://www.youtube.com/watch?v=LOWUyonNZF8)) | [104 rows](fx_tools/recipe/eres_on_the_stage.tsv) | `on_the_stage`, `on_the_stage_hit` | 5.75 s / 4.63 s | 17.5 | [process](fx_tools/recipe/PROCESS_eres_on_the_stage.md), [picture](fx_tools/recipe/eres_compare.jpg) |
-| 퓨리스 "마그네틱 선더볼트" ([video](https://www.youtube.com/watch?v=LKGhre0Ns5I)) | [47 rows](fx_tools/recipe/puris_magnetic_thunderbolt.tsv) | `magnetic_thunderbolt`, `magnetic_thunderbolt_hit` | 4.2 s / 3.93 s | 12.6 | [process](fx_tools/recipe/PROCESS_puris_magnetic_thunderbolt.md), [picture](fx_tools/recipe/puris_compare.jpg) |
-| 지니 "시스템 리셋" ([video](https://www.youtube.com/watch?v=z-rQRH17Z6w)) | [64 rows](fx_tools/recipe/jini_system_reset.tsv) | `system_reset`, `system_reset_hit` | 7.9 s / 4.65 s (heal) | 14.6 | [process](fx_tools/recipe/PROCESS_jini_system_reset.md), [picture](fx_tools/recipe/jini_compare.jpg) |
+| 퓨리스 "마그네틱 선더볼트" ([video](https://www.youtube.com/watch?v=LKGhre0Ns5I)) | [48 rows](fx_tools/recipe/puris_magnetic_thunderbolt.tsv) | `magnetic_thunderbolt`, `magnetic_thunderbolt_hit` | 4.2 s / 3.93 s | 13.9 | [process](fx_tools/recipe/PROCESS_puris_magnetic_thunderbolt.md), [picture](fx_tools/recipe/puris_compare.jpg) |
+| 지니 "시스템 리셋" ([video](https://www.youtube.com/watch?v=z-rQRH17Z6w)) | [64 rows](fx_tools/recipe/jini_system_reset.tsv) | `system_reset`, `system_reset_hit` | 7.9 s / 4.65 s (heal) | 14.5 | [process](fx_tools/recipe/PROCESS_jini_system_reset.md), [picture](fx_tools/recipe/jini_compare.jpg) |
 | 라비 "배드 붐" ([video](https://www.youtube.com/watch?v=iOUlxzD4KsE)) | [44 rows](fx_tools/recipe/rabi_bad_boom.tsv) | `bad_boom`, `bad_boom_hit` | 4.05 s / 3.1 s | 7.0 | [process](fx_tools/recipe/PROCESS_rabi_bad_boom.md), [picture](fx_tools/recipe/rabi_compare.jpg) |
 | 에리얼 "스매싱 어택" ([video](https://www.youtube.com/watch?v=C1fIkifhgYA)) | [123 rows](fx_tools/recipe/ariel_smashing_attack.tsv) | `smashing_attack`, `smashing_attack_hit` | 6.13 s / 5.37 s | 18.2 | [process](fx_tools/recipe/PROCESS_ariel_smashing_attack.md), [picture](fx_tools/recipe/ariel_compare.jpg) |
 
@@ -59,4 +59,4 @@ The prefab was built in Unity 5.3 with an older builder. On 2026-12-29 the 45 st
 
 ### Status
 
-`dead_flame`, `dead_flame_hit` and `long_spear_hit` are saved prefabs. Wave 1 is recipes and textures, waiting for a Unity 5.3 build. Everything here is the look only. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+All of these are saved prefabs, and everything here is the look only. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
