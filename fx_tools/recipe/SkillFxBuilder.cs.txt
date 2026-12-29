@@ -5,16 +5,19 @@ using System; using System.Collections.Generic; using System.Globalization; usin
 using UnityEngine; using UnityEditor; using UnityEditor.SceneManagement;
 public class SkillFxBuilder
 {
-	static string src, dst;
+	const int MaxParticles = 256; // gate_effects_bundle.py 상한
+	static string src, dst; static Dictionary<string, Material> mats = new Dictionary<string, Material>();
 	static string Arg(string k) { string[] a = Environment.GetCommandLineArgs(); int i = Array.IndexOf(a, k); return i < 0 ? null : a[i + 1]; }
 	static float F(string s) { return float.Parse(s, CultureInfo.InvariantCulture); }
 	static float[] FF(string s, char c) { return Array.ConvertAll<string, float>(s.Split(c), F); }
 	static Vector3 V(string s) { float[] f = FF(s, ','); return new Vector3(f[0], f[1], f[2]); }
 	static Color C(string s) { float[] f = FF(s, ','); return new Color(f[0] / 255, f[1] / 255, f[2] / 255, f[3] / 255); }
+	// 생략할 수 있는 열(color_life, gravity, space): 머리글에 없으면 "-"
+	static string Opt(Dictionary<string, string> c, string k) { string v; return c.TryGetValue(k, out v) ? v : "-"; }
 	static string[] Two(string s) { int i = s.IndexOf(".."); return i < 0 ? new[] { s, s } : new[] { s.Substring(0, i), s.Substring(i + 2) }; }
 
 	// "이름" 또는 "이름@90"(90도 돌린 사본). 폴더의 "<이름>-CAB-*.png"를 가져온다.
-	static Texture2D Tex(string name)
+	static Texture2D Tex(string name, string blend)
 	{
 		string file = dst + "/" + name.Replace("@90", "_r90") + ".png";
 		if (!File.Exists(file))
@@ -26,18 +29,24 @@ public class SkillFxBuilder
 			{
 				Texture2D a = new Texture2D(2, 2); a.LoadImage(b); Texture2D r = new Texture2D(a.height, a.width, TextureFormat.ARGB32, false);
 				for (int y = 0; y < a.height; y++) for (int x = 0; x < a.width; x++) r.SetPixel(y, a.width - 1 - x, a.GetPixel(x, y));
-				b = r.EncodeToPNG();
+				b = r.EncodeToPNG(); UnityEngine.Object.DestroyImmediate(a); UnityEngine.Object.DestroyImmediate(r);
 			}
 			File.WriteAllBytes(file, b); AssetDatabase.ImportAsset(file);
 		}
-		return AssetDatabase.LoadAssetAtPath<Texture2D>(file);
+		// 안드로이드 게이트: 알파가 있으면 ETC2_RGBA8, 없으면 ETC_RGB4. 밉맵 없음, 256px 이하 (stage_textures.py의 .meta와 같은 값)
+		TextureImporter ti = AssetImporter.GetAtPath(file) as TextureImporter; if (ti == null) throw new Exception("not imported: " + file);
+		bool alpha = ti.DoesSourceTextureHaveAlpha(); TextureImporterFormat fmt = alpha ? TextureImporterFormat.ETC2_RGBA8 : TextureImporterFormat.ETC_RGB4;
+		ti.textureType = TextureImporterType.Advanced; ti.mipmapEnabled = false; ti.alphaIsTransparency = alpha; ti.maxTextureSize = 256; ti.textureFormat = fmt; ti.SetPlatformTextureSettings("Android", 256, fmt); ti.SaveAndReimport();
+		if (blend == "alpha" && !alpha) throw new Exception("alpha blend needs a texture with alpha: " + name);
+		Texture2D made = AssetDatabase.LoadAssetAtPath<Texture2D>(file); if (made == null) throw new Exception("texture not loaded: " + file); return made;
 	}
 	static Material Mat(string tex, string blend)
 	{
 		string file = dst + "/Materials/" + tex.Replace("@90", "_r90") + (blend == "alpha" ? "_alpha" : "") + ".mat";
-		Material m = AssetDatabase.LoadAssetAtPath<Material>(file); if (m != null) return m;
-		m = new Material(Shader.Find(blend == "alpha" ? "Particles/Alpha Blended" : "Particles/Additive"));
-		m.mainTexture = Tex(tex); m.SetColor("_TintColor", new Color(.5f, .5f, .5f, .5f)); AssetDatabase.CreateAsset(m, file); return m;
+		Material m; if (mats.TryGetValue(file, out m)) return m;
+		string sn = blend == "alpha" ? "Particles/Alpha Blended" : "Particles/Additive"; Shader sh = Shader.Find(sn); if (sh == null) throw new Exception("shader not found: " + sn);
+		Texture2D t = Tex(tex, blend); m = AssetDatabase.LoadAssetAtPath<Material>(file); bool made = m == null; if (made) m = new Material(sh); else m.shader = sh;
+		m.mainTexture = t; m.SetColor("_TintColor", new Color(.5f, .5f, .5f, .5f)); if (made) AssetDatabase.CreateAsset(m, file); else EditorUtility.SetDirty(m); return mats[file] = m;
 	}
 	// 양 끝이 뾰족한 마름모 단면 창. 뒤 50%, 앞 20%까지 곧은 몸통, 그다음 끝으로 좁아짐. 진행 방향 = +Z, 옆 날(u=.5)이 흰 줄, 앞뒤 면이 파랑.
 	static Mesh Spear(string spec)
@@ -63,8 +72,9 @@ public class SkillFxBuilder
 	static void Layer(Transform root, Dictionary<string, string> c, int order)
 	{
 		GameObject g = new GameObject(c["layer"]); g.transform.parent = root; g.transform.localPosition = V(c["pos"]); g.transform.localEulerAngles = V(c["rot"]);
-		ParticleSystem p = g.AddComponent<ParticleSystem>(); p.loop = false; p.maxParticles = 300;
+		ParticleSystem p = g.AddComponent<ParticleSystem>(); p.loop = false; p.maxParticles = MaxParticles;
 		p.startDelay = F(c["delay"]); p.startLifetime = F(Two(c["life"])[1]); p.startSpeed = F(Two(c["speed"])[1]); p.startSize = F(Two(c["size"])[1]); p.startRotation = F(Two(c["spin0"])[1]) * Mathf.Deg2Rad; p.startColor = C(Two(c["color"])[1]);
+		string gv = Opt(c, "gravity"), sp = Opt(c, "space"); if (gv != "-") p.gravityModifier = F(gv); if (sp != "-") p.simulationSpace = (ParticleSystemSimulationSpace)Enum.Parse(typeof(ParticleSystemSimulationSpace), sp);
 		SerializedObject so = new SerializedObject(p); so.FindProperty("lengthInSec").floatValue = F(c["dur"]); so.ApplyModifiedProperties();
 		Range(p, "startLifetime", c["life"], 1); Range(p, "startSpeed", c["speed"], 1); Range(p, "startSize", c["size"], 1); Range(p, "startRotation", c["spin0"], Mathf.Deg2Rad);
 		string[] col = Two(c["color"]);
@@ -82,10 +92,13 @@ public class SkillFxBuilder
 			string[] h = c["sheet"].Split(':'); float[] n = FF(h[0], 'x'); ParticleSystem.TextureSheetAnimationModule t = p.textureSheetAnimation; t.enabled = true; t.numTilesX = (int)n[0]; t.numTilesY = (int)n[1];
 			t.frameOverTime = h[1] == "random" ? new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, 0), AnimationCurve.Linear(0, .999f, 1, .999f)) : new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Linear(0, 0, 1, .999f));
 		}
-		if (c["alpha"] != "-")
-		{
+		string cl = Opt(c, "color_life");
+		if (c["alpha"] != "-" || cl != "-")
+		{	// 시작 색에 곱해짐. 색 변화(color_life)를 쓰는 층은 color를 흰색으로 둔다
 			ParticleSystem.ColorOverLifetimeModule o = p.colorOverLifetime; o.enabled = true; Gradient gr = new Gradient();
-			gr.SetKeys(new[] { new GradientColorKey(Color.white, 0), new GradientColorKey(Color.white, 1) }, Keys(c["alpha"]).ConvertAll(k => new GradientAlphaKey(k[1], k[0] / 100)).ToArray()); o.color = new ParticleSystem.MinMaxGradient(gr);
+			GradientColorKey[] ck = cl == "-" ? new[] { new GradientColorKey(Color.white, 0), new GradientColorKey(Color.white, 1) } : Array.ConvertAll<string, GradientColorKey>(cl.Split(' '), k => { string[] q = k.Split(':'); return new GradientColorKey(C(q[1] + ",255"), F(q[0]) / 100); });
+			GradientAlphaKey[] ak = c["alpha"] == "-" ? new[] { new GradientAlphaKey(1, 0), new GradientAlphaKey(1, 1) } : Keys(c["alpha"]).ConvertAll(k => new GradientAlphaKey(k[1], k[0] / 100)).ToArray();
+			if (ck.Length > 8 || ak.Length > 8) throw new Exception(c["layer"] + ": Gradient allows 8 keys"); gr.SetKeys(ck, ak); o.color = new ParticleSystem.MinMaxGradient(gr);
 		}
 		if (c["grow"] != "-")
 		{
@@ -99,7 +112,7 @@ public class SkillFxBuilder
 		}
 		ParticleSystemRenderer r = p.GetComponent<ParticleSystemRenderer>(); r.sharedMaterial = Mat(c["texture"], c["blend"]); r.maxParticleSize = 100f; r.sortingOrder = order;
 		string[] d = c["render"].Split(':'); r.renderMode = (ParticleSystemRenderMode)Enum.Parse(typeof(ParticleSystemRenderMode), d[0]);
-		if (d[0] == "Stretch") { r.lengthScale = F(d[1]); r.velocityScale = 0; } else if (d[0] == "Mesh") r.mesh = Spear(d[1]);
+		if (d[0] == "Stretch") { r.lengthScale = F(d[1]); r.velocityScale = 0; r.cameraVelocityScale = 0; } else if (d[0] == "Mesh") r.mesh = Spear(d[1]);
 	}
 	static List<string> Build(string recipe)
 	{
@@ -112,14 +125,16 @@ public class SkillFxBuilder
 			Dictionary<string, string> c = new Dictionary<string, string>(); for (int i = 0; i < v.Length; i++) c[head[i]] = v[i];
 			if (!roots.ContainsKey(c["prefab"]))
 			{
-				GameObject g = new GameObject(c["prefab"]); ParticleSystem q = g.AddComponent<ParticleSystem>(); q.loop = false; ParticleSystem.EmissionModule e = q.emission; e.enabled = false; g.GetComponent<ParticleSystemRenderer>().enabled = false; roots[c["prefab"]] = g;
+				// 부모는 Simulate용 빈 시스템. 게이트는 꺼진 렌더러도 검사하므로 재질과 상한을 채운다
+				GameObject g = new GameObject(c["prefab"]); ParticleSystem q = g.AddComponent<ParticleSystem>(); q.loop = false; q.maxParticles = 1; ParticleSystem.EmissionModule e = q.emission; e.enabled = false;
+				ParticleSystemRenderer w = g.GetComponent<ParticleSystemRenderer>(); w.sharedMaterial = Mat(c["texture"], c["blend"]); w.enabled = false; roots[c["prefab"]] = g;
 			}
 			order++; string fly = c["fly"];
 			if (fly != "-")
 			{	// "거리@시간": 날아오는 입자 하나 + 그 자리에 멈춰 있는 입자 하나
 				float[] f = FF(fly, '@'); Dictionary<string, string> m = new Dictionary<string, string>(c); CultureInfo I = CultureInfo.InvariantCulture;
 				Vector3 o = V(c["pos"]) - Quaternion.Euler(V(c["rot"])) * Vector3.forward * f[0];
-				m["layer"] += "_fly"; m["pos"] = o.x.ToString(I) + "," + o.y.ToString(I) + "," + o.z.ToString(I); m["speed"] = (f[0] / f[1]).ToString(I); m["life"] = f[1].ToString(I); m["alpha"] = m["grow"] = "-"; Layer(roots[c["prefab"]].transform, m, order);
+				m["layer"] += "_fly"; m["pos"] = o.x.ToString(I) + "," + o.y.ToString(I) + "," + o.z.ToString(I); m["speed"] = (f[0] / f[1]).ToString(I); m["life"] = f[1].ToString(I); m["alpha"] = m["grow"] = m["color_life"] = m["gravity"] = "-"; Layer(roots[c["prefab"]].transform, m, order);
 				c["delay"] = (F(c["delay"]) + f[1]).ToString(I); c["speed"] = "0";
 			}
 			Layer(roots[c["prefab"]].transform, c, order);
@@ -133,7 +148,7 @@ public class SkillFxBuilder
 		}
 		AssetDatabase.SaveAssets();
 		foreach (string f in made) foreach (ParticleSystemRenderer r in AssetDatabase.LoadAssetAtPath<GameObject>(f).GetComponentsInChildren<ParticleSystemRenderer>(true))
-			if (r.enabled && (r.sharedMaterial == null || r.sharedMaterial.mainTexture == null || (r.renderMode == ParticleSystemRenderMode.Mesh && r.mesh == null))) throw new Exception("missing reference: " + f + "/" + r.name);
+			if (r.sharedMaterial == null || r.sharedMaterial.mainTexture == null || (r.enabled && (r.renderMode == ParticleSystemRenderMode.Mesh && r.mesh == null))) throw new Exception("missing reference: " + f + "/" + r.name);
 		return made;
 	}
 	static void Shots(List<string> prefabs, string o, float[] at)
