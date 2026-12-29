@@ -11,7 +11,7 @@ import hashlib
 from tex_recolor_fit import load, rgb2hsv, hsv2rgb, luma, ORPHANS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-T2D = "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/"
+T2D = os.path.expanduser("~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/")
 OUT = os.path.join(HERE, "recolor_out")
 # theme hue (deg) = the asset pack's own colour siblings: orange = median of max_particle_03 31, aw_explosion_04 31,
 # glow_point3_yellow 30, dust_star04 22, raid_particle_02 15; blue = median of 8 pack blues 199~226; purple = glow_ball1_purple
@@ -199,7 +199,7 @@ def generate():
 
 
 def thumb(path, n=64):
-    im = Image.open(path).convert("RGBA")
+    im = Image.open(os.path.expanduser(path)).convert("RGBA")
     bg = Image.new("RGB", im.size, (0, 0, 0))
     bg.paste(im.convert("RGB"), mask=im.split()[3])   # additive look on black
     im = bg

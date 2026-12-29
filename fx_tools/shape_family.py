@@ -14,7 +14,7 @@ ROOTS = [
     "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/source_trove",
     "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/mecha_build",
     "~/Downloads/M.O.E",
-    os.environ.get("MOE_UNITY_PROJECT", "New Unity Project") + "/Assets",
+    "New Unity Project/Assets",
 ]
 HERE = os.path.dirname(os.path.abspath(__file__))
 IDX = os.path.join(HERE, "tex_index.json")
@@ -42,7 +42,8 @@ def sig(im):
 def build():
     idx = []
     for root in ROOTS:
-        for dp, dn, fn in os.walk(root):
+        top = os.path.expanduser(root.replace("New Unity Project", os.environ.get("MOE_UNITY_PROJECT", "New Unity Project")))
+        for dp, dn, fn in os.walk(top):
             if "Library" in dp.split(os.sep) or "보이스" in dp:
                 continue
             for f in fn:
@@ -56,7 +57,7 @@ def build():
                     im.load()
                     s, col, hue, sat = sig(im)
                     md5 = hashlib.md5(im.convert("RGBA").tobytes()).hexdigest()
-                    idx.append({"p": p.replace("\\", "/"), "size": im.size, "sig": s, "col": col, "hue": hue, "sat": sat, "md5": md5})
+                    idx.append({"p": root + p[len(top):].replace("\\", "/"), "size": im.size, "sig": s, "col": col, "hue": hue, "sat": sat, "md5": md5})
                 except Exception:
                     pass
     json.dump(idx, open(IDX, "w", encoding="utf-8"), ensure_ascii=False)

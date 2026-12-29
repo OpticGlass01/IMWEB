@@ -4,8 +4,8 @@
 # Big quads ~200 px (mip 0), small quads ~12 px (minified -> mip levels). Additive look: emission = rgb * alpha on black.
 import bpy, os, json
 
-FX = "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/mecha_build/fx_tools/"
-T2D = "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/"
+FX = os.path.expanduser("~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/mecha_build/fx_tools/")
+T2D = os.path.expanduser("~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/")
 OUT = FX + "uv_vs_recolor/"
 TEX = ["beam", "max_particle_02"]
 COLORS = ["orig", "orange", "blue", "purple"]

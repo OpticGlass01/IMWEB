@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-T2D = "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D"
+T2D = os.path.expanduser("~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D")
 # original data only: our own derived textures live under mecha_build/ and E:
 # effect-like textures in assets/Texture2D that no ParticleSystem in the 5 catalogues references (other renderers / UI FX),
 # picked in mecha_build/fx_tools/_verify_orphanqa (2026-11-02)
@@ -22,7 +22,7 @@ ORIGINAL = ("/assets/Texture2D/", "/source_trove/", "1.8.1_APKPure", "두루미"
 
 
 def load(p, size=None):
-    im = Image.open(p).convert("RGBA")
+    im = Image.open(os.path.expanduser(p)).convert("RGBA")   # index paths start with ~/
     if size and im.size != size:
         im = im.resize(size, Image.BILINEAR)
     a = np.asarray(im, dtype=np.float64) / 255.0
@@ -114,7 +114,7 @@ def main():
     cat = json.load(open(os.path.join(HERE, "ps_catalog.json"), encoding="utf-8"))
     texs = sorted({m["tex"] for e in cat for m in ((e.get("renderer") or {}).get("mats") or []) if m and m.get("tex")}) + ORPHANS
     idx = [e for e in json.load(open(os.path.join(HERE, "tex_index.json"), encoding="utf-8"))
-           if any(k in e["p"] for k in ORIGINAL) and os.path.exists(e["p"])]   # index is from 10-06; 1.8.1 folder is gone
+           if any(k in e["p"] for k in ORIGINAL) and os.path.exists(os.path.expanduser(e["p"]))]   # index is from 10-06; 1.8.1 folder is gone
     byname = {}
     for e in idx:
         if "/assets/Texture2D/" in e["p"]:

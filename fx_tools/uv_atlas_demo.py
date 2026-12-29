@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-T2D = "~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/"
+T2D = os.path.expanduser("~/Downloads/M.O.EGarabage/MasterOfEternity_1.1.7_APKPure/assets/Texture2D/")
 REC = os.path.join(HERE, "recolor_out")
 OUT = os.path.join(HERE, "uv_vs_recolor")
 TEX = ["beam", "max_particle_02"]          # 784 projectile (Mesh mode) and 784 hit cross flare
