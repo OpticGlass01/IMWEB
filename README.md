@@ -39,7 +39,7 @@ Built from a recipe table by a shared Unity 5.3 editor script. To change the eff
 
 All layers are centred on the target, so there is one prefab. Put it at the target's feet, (0, 0, 0). The spear mesh is newly made; the original was not in the extracted files.
 
-The saved prefab was built with an older builder and fails the bundle gate (particle cap over 256, built-in material on the root). Rebuild it with the current builder before it goes into a bundle.
+The prefab was built in Unity 5.3 with an older builder. On 2026-12-29 the 45 stored values that the current builder writes differently (particle caps, root material) were edited directly in the file, without Unity. `check_recipe.py` now finds no differences, but the edited file has not been opened in Unity yet.
 
 ### Wave 1: 에레스, 퓨리스, 지니, 라비, 에리얼
 
