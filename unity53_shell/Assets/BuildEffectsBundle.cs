@@ -211,6 +211,7 @@ public class BuildEffectsBundle
     static readonly string[] RECIPE_DIRS = new string[]
     {
         "Assets/ult_emily/", "Assets/ult_eres/", "Assets/ult_puris/", "Assets/ult_jini/", "Assets/ult_rabi/", "Assets/ult_ariel/",
+        "Assets/ult_airin/", "Assets/ult_neiz/", "Assets/ult_debi/", "Assets/ult_anna/", "Assets/ult_april/",
     };
 
     static void SanitizePrefab(string prefabName, string path)

@@ -57,6 +57,21 @@ Recipes, textures and prefabs. The prefabs were built in Unity 5.3.3p3 on 2026-1
 - Textures are in `unity53_shell/Assets/ult_<eres, puris, jini, rabi, ariel>/` with Android import settings. Textures taken from another pixie's folder are listed in each recipe as `# borrow:`.
 - Without Unity you can stage textures ([stage_textures.py](fx_tools/recipe/stage_textures.py)), preview ([preview_recipe.py](fx_tools/recipe/preview_recipe.py)) and run the checks (`python -m pytest fx_tools/recipe/test_skill4_recipes.py -q`). See the guide, section 8.
 
+### Wave 2: 아이린, 네이즈, 데비, 안나, 에이프릴
+
+Recipes and textures only. **The prefabs are not built yet:** that needs a PC with Unity 5.3.3p3. In the pictures the video is on the left and `preview_recipe.py` (an approximate render, not Unity) on the right.
+
+| Pixie, skill, video | Recipe | Prefabs to build | Ends / damage number | Most screen layers at once | Process and picture |
+|---|---|---|---|---|---|
+| 아이린 "밀키 웨이" ([video](https://www.youtube.com/watch?v=ZabM_oHYbQg)) | [59 rows](fx_tools/recipe/airin_milky_way.tsv) | `milky_way`, `milky_way_hit` | 7.25 s / 4.7 s (heal) | 10.1 | [process](fx_tools/recipe/PROCESS_airin_milky_way.md), [picture](fx_tools/recipe/airin_compare.jpg) |
+| 네이즈 "1000t 어택" ([video](https://www.youtube.com/watch?v=c-dICzcrgLA)) | [65 rows](fx_tools/recipe/neiz_1000t_attack.tsv) | `n1000t_attack`, `n1000t_attack_hit` | 3.3 s / 2.07 s | 11.7 | [process](fx_tools/recipe/PROCESS_neiz_1000t_attack.md), [picture](fx_tools/recipe/neiz_compare.jpg) |
+| 데비 "데들리 키스" ([video](https://www.youtube.com/watch?v=baWBlddou6Y)) | [51 rows](fx_tools/recipe/debi_deadly_kiss.tsv) | `deadly_kiss`, `deadly_kiss_hit` | 3.97 s / 3.5 s | 10.3 | [process](fx_tools/recipe/PROCESS_debi_deadly_kiss.md), [picture](fx_tools/recipe/debi_compare.jpg) |
+| 안나 "미스터리 사인" ([video](https://www.youtube.com/watch?v=zC9u8dsAKm8)) | [110 rows](fx_tools/recipe/anna_mystery_sign.tsv) | `mystery_sign`, `mystery_sign_hit` | 6.33 s / none (buff) | 11.9 | [process](fx_tools/recipe/PROCESS_anna_mystery_sign.md), [picture](fx_tools/recipe/anna_compare.jpg) |
+| 에이프릴 "리플렉션 미러" ([video](https://www.youtube.com/watch?v=EWw7mw8NKDw)) | [81 rows](fx_tools/recipe/april_reflection_mirror.tsv) | `reflection_mirror`, `reflection_mirror_hit` | 4.87 s / 4.3 s | 8.3 | [process](fx_tools/recipe/PROCESS_april_reflection_mirror.md), [picture](fx_tools/recipe/april_compare.jpg) |
+
+- Screen layers are measured at the camera distance used for the comparison, over every frame at 30 fps.
+- Textures are in `unity53_shell/Assets/ult_<airin, neiz, debi, anna, april>/`. Copy that folder into the Unity project before the build; the borrowed textures are in it.
+
 ### Status
 
-All of these are saved prefabs, and everything here is the look only. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+Everything here is the look only. 레아스, 에밀리 and Wave 1 are saved prefabs; Wave 2 still has to be built in Unity 5.3. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.

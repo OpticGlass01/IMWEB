@@ -11,7 +11,8 @@ from stage_textures import has_alpha, recipe, source
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHELL = os.path.join(HERE, '..', '..', 'unity53_shell', 'Assets')
-PIXIE = {'emily': '에밀리', 'eres': '에레스', 'puris': '퓨리스', 'jini': '지니', 'rabi': '라비', 'ariel': '에리얼'}
+PIXIE = {'emily': '에밀리', 'eres': '에레스', 'puris': '퓨리스', 'jini': '지니', 'rabi': '라비', 'ariel': '에리얼',
+         'airin': '아이린', 'neiz': '네이즈', 'debi': '데비', 'anna': '안나', 'april': '에이프릴'}
 TSV = {os.path.basename(f).split('_')[0]: f for f in glob.glob(HERE + '/*.tsv')}
 BASE = 'prefab layer texture blend sheet render pos rot delay dur life speed size spin0 color rate burst shape alpha grow fly'.split()
 SHAPE = {'Sphere': 1, 'Hemisphere': 1, 'HemisphereShell': 1, 'Cone': 2, 'Box': 3}
