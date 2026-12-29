@@ -2,6 +2,15 @@
 
 Rules for the `Particle_Effects` branch.
 
+## Push before done (rule)
+
+Particle effect work is never complete until it is pushed to the `Particle_Effects` branch of `OpticGlass01/IMWEB`. No exceptions.
+
+- Done means: checks passed, committed, pushed, and `git ls-remote origin refs/heads/Particle_Effects` shows the same SHA as the local `HEAD`.
+- If the push fails, report the work as not pushed, give the reason, and keep fixing it. Open points (for example "not opened in Unity yet") go into the docs; they are not a reason to hold back the push.
+- Helper agents do not push. They report to the session that owns the task, and that session pushes.
+- This rule is not permission to force-push.
+
 ## Skill 4 Particle Effect Reference (rule)
 
 The reference for every pixie's Skill 4 (ultimate) particle effect is this playlist: https://www.youtube.com/playlist?list=PLmlRww_SJue4hv5DgojJRaQTW1Jyx_qgt
