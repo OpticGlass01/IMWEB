@@ -101,7 +101,10 @@
 
 1. 사본 프로젝트의 `Assets/Editor/SkillFxBuilder.cs`로 복사합니다.
 2. 실행: `Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_<이름> -gout <렌더 폴더> -at 0.8,1.0,1.5 [-yaw 90]`
-3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다.
+3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다. 나란히 놓기는 `fx_tools/recipe/compare_frames.py`를 씁니다.
+4. 끝나면 `python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹의 값과 참조를 검사합니다.
+
+처음부터 끝까지의 실제 기록은 `fx_tools/recipe/PROCESS_emily_long_spear.md`에 있습니다.
 
 | 열 | 쓰는 법 |
 |---|---|
@@ -114,7 +117,7 @@
 | delay, dur, life, speed, size, spin0 | 뜻은 Inspector와 같음. `a..b`는 두 상수 사이 무작위(life, speed, size, spin0). life는 0.05초가 최소 |
 | color | `r,g,b,a`. `..`로 두 색 사이 무작위 |
 | rate, burst | 초당 개수, `시각:개수`를 빈칸으로 구분(Unity 5.3은 최대 4개). burst 시각은 delay 뒤부터 세며 dur보다 짧아야 함. 한 층에 동시에 최대 300개 |
-| shape | `-`, `Sphere:r`, `Hemisphere:r`, `Cone:r,각도`, `Box:x,y,z` |
+| shape | `-`, `Sphere:r`, `Hemisphere:r`, `HemisphereShell:r`(겉면에서만), `Cone:r,각도`, `Box:x,y,z` |
 | alpha, grow | 수명 %와 값: `0:1 45:0.8 100:0` |
 | fly | `거리@시간`. 날아와서 멈추는 층(날아오는 입자와 멈춘 입자 둘로 만듦). size, spin0, color는 범위 없이 한 값만 쓰고, alpha와 grow는 도착한 뒤에만 적용됨 |
 

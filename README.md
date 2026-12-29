@@ -32,6 +32,10 @@ Built from a recipe table by a shared Unity 5.3 editor script. To change the eff
 | Builder: recipe → textures, materials, prefab, preview renders | [fx_tools/recipe/SkillFxBuilder.cs.txt](fx_tools/recipe/SkillFxBuilder.cs.txt) |
 | How to run it and what each column means | [fx_tools/SKILL4_EFFECT_GUIDE.md](fx_tools/SKILL4_EFFECT_GUIDE.md), section 8 |
 | Prefab `long_spear_hit`: 6 spears, blast, light pillar, final hit; about 0.8 to 3.6 s | `unity53_shell/Assets/ult_emily/` |
+| How it was made: video timings, texture choices, each correction, checks | [fx_tools/recipe/PROCESS_emily_long_spear.md](fx_tools/recipe/PROCESS_emily_long_spear.md) |
+| Check a saved prefab against its recipe; put video and renders side by side | [check_recipe.py](fx_tools/recipe/check_recipe.py), [compare_frames.py](fx_tools/recipe/compare_frames.py) |
+
+![Video (left) and Unity render (right)](fx_tools/recipe/emily_compare.jpg)
 
 All layers are centred on the target, so there is one prefab. Put it at the target's feet, (0, 0, 0). The spear mesh is newly made; the original was not in the extracted files.
 
