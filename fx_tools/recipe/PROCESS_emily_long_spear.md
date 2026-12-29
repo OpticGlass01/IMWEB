@@ -90,11 +90,12 @@ ffmpeg -ss 26.2 -t 2.8 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 ## 6. 확인 방법과 결과
 
 ```
-python check_recipe.py <사본>/Assets/ult_emily emily_long_spear.tsv
+uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_emily emily_long_spear.tsv
 python compare_frames.py f1 <렌더 폴더> 10.2 10.233 emily_compare.jpg 0.8,1.0,1.233,1.5
 ```
 
-- 저장된 프리팹의 핵심 값 216개(36층 × Delay, Duration, Lifetime, Size, Speed, Looping)가 레시피와 같습니다. 범위 값은 상한만 비교합니다. 색, 위치, 모양은 렌더로만 확인했습니다.
+- 저장된 프리팹의 모든 층에서 레시피의 모든 열(텍스처, 블렌드, 위치, 회전, 색, 범위의 하한까지)이 같습니다.
+- **번들 게이트 조건은 44건 어긋납니다.** 이 프리팹은 옛 빌더로 만든 것이라 Max Particles가 300(부모는 1000)이고 부모 재질이 Unity 내장 `Default-Particle`입니다. 지금 빌더로 Unity 5.3에서 다시 만들면 없어집니다. 번들에 넣기 전에 꼭 다시 만들어야 합니다.
 - 재질, 텍스처, 메시 참조 중 빠진 것이 없습니다.
 - 게임 안에서는 아직 확인하지 않았습니다.
 

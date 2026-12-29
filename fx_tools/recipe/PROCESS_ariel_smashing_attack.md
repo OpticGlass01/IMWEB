@@ -4,9 +4,10 @@
 
 ![영상과 미리보기 비교](ariel_compare.jpg)
 
-왼쪽이 영상, 오른쪽이 `preview_recipe.py`가 그린 근사 렌더입니다. **오른쪽은 Unity 렌더가 아닙니다.** Unity 5.3 빌드와 렌더, 게임 안 확인은 아직 하지 않았습니다. 시각은 스킬 시작이 0초입니다.
+왼쪽이 영상, 오른쪽이 `preview_recipe.py --dist 1.39`가 그린 근사 렌더입니다. **오른쪽은 Unity 렌더가 아닙니다.** Unity 5.3 빌드와 렌더, 게임 안 확인은 아직 하지 않았습니다. 시각은 스킬 시작이 0초입니다.
 
-- 레시피: `ariel_smashing_attack.tsv` (132층: `smashing_attack` 111, `smashing_attack_hit` 21)
+- 레시피: `ariel_smashing_attack.tsv` (123층: `smashing_attack` 102, `smashing_attack_hit` 21)
+- 화면을 덮는 겹 수(표준 카메라, 0.1초 간격): 최대 18.2겹(4.1초), 평균 5.7겹. 줄이기 전에는 132층, 최대 34.6겹, 평균 9.3겹이었습니다(4절).
 - 텍스처: `unity53_shell/Assets/ult_ariel` (11종)
 
 ## 1. 영상 읽기
@@ -16,10 +17,10 @@ ffmpeg-skill look v.mp4 --strip
 ffmpeg-skill look v.mp4 --from 8.2 --to 10.2 --tiles 4x4 --width 1920 -o look_a.png     # 10.2~12.0, 12.0~13.8, 13.3~14.9도 같은 방법
 ffmpeg-skill look v.mp4 --from 24.1 --to 25.7 --tiles 4x4 --width 1920 -o look_e.png    # 두 번째 사용. 25.7~27.6도
 ffmpeg-skill look v.mp4 --at 13.400 --at 13.417 ... --at 14.100 -o f.png                # 피격 26장
-ffmpeg-skill look v.mp4 --at 9.535 --compare 1.133.png --compare-at 0 -o pair.png --width 1900
-ffmpeg-skill prove "ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf \"fps=30,scale=960:-1\" f1/%03d.png"     # 아래 crop 명령도 같은 방법으로 확인
-ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,scale=960:-1" f1/%03d.png
-ffmpeg -ss 23.4 -t 6.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
+ffmpeg-skill look v.mp4 --from 11.8 --to 13.4 --tiles 4x4 --width 1920 -o look_4s.png   # 가장 밝은 구간. 13.6~14.35(피격)도
+ffmpeg-skill look v.mp4 --at 12.500 --compare shots/4.100.png --compare-at 0 -o pair_4.100.png --width 1600 --overwrite   # 영상과 미리보기. 2.133, 2.8, 3.333, 4.633, 5.3초도
+ffmpeg-skill prove "ffmpeg -v error -ss 8.0 -t 6.8 -i v.mp4 -vf \"fps=30,scale=960:-1\" f1/%03d.png"
+ffmpeg -v error -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,scale=960:-1" f1/%03d.png   # 비교 그림용 프레임
 ```
 
 영상(https://www.youtube.com/watch?v=C1fIkifhgYA)에는 스킬이 두 번 나옵니다. 첫 번째를 기준으로 삼았고, 컷신이 끝나고 전장이 다시 보이는 첫 프레임(영상 8.400초)이 0초입니다. 두 번째(0초 = 영상 24.133초)는 빨리 감기가 켜져 약 1.77배 빠릅니다. 공격자와 표적의 좌우가 바뀌었는데도 유성의 순서와 화면 위치가 같아서, 유성 부분은 캐릭터가 아니라 화면을 기준으로 놓았습니다.
@@ -46,14 +47,7 @@ ffmpeg -ss 23.4 -t 6.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 
 이 스킬의 카메라는 표준 카메라보다 멉니다. 적 체력 바(0.69배)와 캐릭터 발밑 고리(0.80배)의 길이를 에밀리 영상과 비교해 약 0.72배로 잡았습니다. 그래서 크기와 위치는 화면 비율이 아니라 캐릭터 키 기준으로 환산해 적었고, 표준 카메라에서는 영상보다 약 1.39배 크게 보입니다.
 
-비교 그림의 영상 쪽도 같은 비율(72%)로 잘라 냈습니다. 5.0초 전은 화면 가운데, 뒤는 표적을 가운데로 맞췄습니다.
-
-```
-ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,crop=1382:778:269:151,scale=960:540" a/%03d.png
-ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,pad=2700:1500:390:210,crop=1382:778:1005:307,scale=960:540" b/%03d.png
-```
-
-화면 전체의 모양은 카메라를 뒤로 물린 임시 렌더로 잘라 내지 않은 프레임과 따로 맞췄습니다(그 스크립트는 저장소에 넣지 않았습니다).
+영상과 견줄 때는 영상을 자르지 않고 미리보기 카메라를 그만큼 뒤로 물립니다(`--dist 1.39`, Unity 빌더는 `-dist 1.39`). 1.30, 1.39, 1.48로 그려 9개 시각의 영상과 비교했을 때 1.39의 차이가 가장 작았습니다. 피격은 표적 하나를 원점에 두었으므로 영상의 표적 위치(화면 오른쪽)가 아니라 가운데에 보입니다.
 
 ## 2. 텍스처 짝짓기
 
@@ -62,10 +56,10 @@ ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,pad=2700:1500:390:210,crop=1382:778:1
 | 영상의 모양 | 텍스처 | 시트 |
 |---|---|---|
 | 가장자리 폭발, 피격 불꽃 | `aw_explosion_10` | 4x4 재생 |
-| 피격 불덩이 | `aw_explosion_01` | 한 장 |
+| 피격 불덩이, 폭발의 번지는 빛, 4초대의 흰빛과 노란 구름 | `aw_explosion_01` | 한 장 |
 | 폭발의 주황 연기, 구름, 회색 연기 | `Real_Smoke_VFX` | 한 장 |
 | 유성 머리 | `glow_blue_001` | 한 장 |
-| 갈색 안개, 번지는 빛, 분홍 심, 빛줄기, 섬광, 불똥, 피격의 굵은 가시 | `Default_Particle` | 한 장 |
+| 갈색 안개, 분홍 심, 빛줄기, 섬광, 불똥, 피격의 굵은 가시 | `Default_Particle` | 한 장 |
 | 잔불 | `dust_star04` | 한 장 |
 
 빌린 텍스처 5종:
@@ -80,8 +74,9 @@ ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,pad=2700:1500:390:210,crop=1382:778:1
 
 ## 3. 층 구성
 
-- `smashing_attack`: 화면 가운데가 원점. `haze`, `b1`~`b11`(가장자리 폭발과 빛, 주황 연기), `m1`~`m15`(유성. `m10`은 제자리 빛줄기), `m*_discs`(무작위 원반), `*_disc_big`, `m7_disc_l`, `b4_disc`(영상에서 자리가 뚜렷한 큰 원반), `mid_/low_/up_/top_*`(4초대 구름과 빛), `last_disc_l`, `last_disc_r1`~`r3`.
-- 유성 하나는 `trail`(꼬리), `glow`(번짐), `head`(머리)로 되어 있고, 1, 3~9에는 `tip`(머리 뒤의 남색 연기)과 `pink`(분홍 심)가 더 있습니다. `trail`과 `tip`은 옅은 입자 4~5개를 Box Shape로 진행 방향에 흩뜨려 놓은 것이라 앞뒤 끝이 서서히 옅어집니다.
+- `smashing_attack`: 화면 가운데가 원점. `haze`, `b1`~`b11`(가장자리 폭발과 빛, 주황 연기), `m1`~`m15`(유성. `m10`은 제자리 빛줄기), `m*_discs`(무작위 원반), `*_disc_big`, `m7_disc_l`, `b4_disc`(영상에서 자리가 뚜렷한 큰 원반), `mid_/low_/up_/top_*`(4초대 구름과 빛), `last_disc_l`, `last_disc_r1`~`last_disc_r3`.
+- 유성 하나는 `trail`(꼬리)과 `head`(머리)로 되어 있고, 1, 3~9에는 `tip`(머리 뒤의 남색 연기)과 `pink`(분홍 심)가, 11~15의 빛줄기에는 `glow`(번짐)가 더 있습니다. `trail`과 `tip`은 옅은 입자 4~5개를 Box Shape로 진행 방향에 흩뜨려 놓은 것이라 앞뒤 끝이 서서히 옅어집니다.
+- `b*_glow`, `low_glow`, `top_glow`, `up_glow`는 가운데가 희고 가장자리가 주황인 `aw_explosion_01` 한두 장입니다(`top_glow` 3장, `b6_glow` 4장은 가로로 늘어놓음).
 - `smashing_attack_hit`: 표적 하나(영상의 5.00초에 맞는 표적) 기준. 가시는 Sphere Shape에 놓은 Stretch 입자입니다(끝이 바깥, 뒤가 중심 쪽).
 
 ## 4. 영상과 맞추기
@@ -91,9 +86,8 @@ ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,pad=2700:1500:390:210,crop=1382:778:1
 | 본 문제 | 층 | 고치기 전 | 최종 |
 |---|---|---|---|
 | 안개의 화면 가장자리가 어두움 | `haze` Size | 60 | 170 |
-| 폭발 끝에 고리 그림이 남음 | `b*_fire` 알파 | 끝까지 보임 | 수명 약 56~66%에서 끊음 |
+| 폭발 끝에 고리 그림이 남음 | `b*_fire` 알파 | 끝까지 보임 | 수명 약 58~72%에서 끊음 |
 | 4초대 가운데가 어두움 | `haze` 알파(수명 75%) | 0.48 | 0.74 |
-| 번진 빛이 노랗게만 보임 | `*_glow` 색 | 255,180,90 | 255,180,115 (4초대 255,208,160) |
 | 세로 빛이 움직임 | `m10` | 움직이는 유성 | 제자리 빛줄기 3.70~4.15 |
 | 5.333의 어두워지는 순간이 없음 | `flash_ball_1` Lifetime | 0.067 | 0.065 |
 | 첫 섬광이 작음 | `flash_ball_1` Size | 17 | 25 |
@@ -105,25 +99,45 @@ ffmpeg -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,pad=2700:1500:390:210,crop=1382:778:1
 | 꼬리의 앞뒤가 네모나게 잘리고 머리가 반으로 갈라져 보임 | `m*_trail`, `m*_tip` | 진한 입자 2개, 같은 자리 | 옅은 입자 5개(알파 120)를 진행 방향으로 흩뜨림, 수명 뒤쪽에 0.45배로 가늘어짐 |
 | 유성 5, 6에 분홍 심이 없음 | `m5_*`, `m6_*` | 없음 | `tip`, `pink` 추가 |
 | 4초대 빛줄기가 가늘고 앞이 뭉툭함 | `m11`~`m15` 폭 | 화면 높이의 0.2 | 0.3(15는 0.2), 꼬리를 머리보다 뒤에서 시작 |
-| 원반이 겹쳐 하얗게 날아감(3.0~3.7 오른쪽) | `m*_discs` 개수 / 알파 | 5~9 / 255 | 2~6 / 190~205, 큰 원반은 자리를 정해 따로 둠 |
-| 폭발 둘레의 주황 연기가 없거나 좁음 | `b2_cloud`, `b3_cloud`, `b4_cloud`, `b6_cloud` | 없거나 한곳에 뭉침 | `Real_Smoke_VFX` 4~9개. b4, b6은 화면 가장자리를 따라 넓게 |
+| 원반이 겹쳐 하얗게 날아감(3.0~3.7 오른쪽) | `m*_discs` 개수 / 알파 | 5~9 / 255 | 2~6 / 190~205(`m3_discs`만 255), 큰 원반은 자리를 정해 따로 둠 |
+| 폭발 둘레의 주황 연기가 없거나 좁음 | `b2_cloud`, `b3_cloud`, `b4_cloud`, `b6_cloud` | 없거나 한곳에 뭉침 | `Real_Smoke_VFX`. b4, b6은 화면 가장자리를 따라 넓게(개수는 아래 표) |
 | 첫 폭발이 늦고 1.0에 이미 없음 | `b1_fire` 처음 보임 / Lifetime | 0.833 / 0.28~0.34 | 0.767 / 0.4~0.44 |
 | 왼쪽 아래 폭발이 1.6에도 남음 | `b2_fire` Lifetime | 0.42~0.46 | 0.36~0.4 |
 | 4초대 위쪽이 어둡고 왼쪽 아래가 너무 흼 | `top_glow`, `low_glow` | 없음 / 일찍 밝아짐 | 추가 / 약 4.4에 최대 |
 | 마지막 왼쪽 원반이 너무 일찍 나와 느리게 바뀜 | `last_disc_l` 처음 보임 / Lifetime | 4.80 / 0.53 | 4.867 / 0.3 |
-| 마지막 오른쪽 원반이 둘이고 자리와 속도가 다름 | `last_disc_r` → `last_disc_r1`, `r2`, `r3` | 2개 무작위 / 0.53 | 자리를 정한 3개(4.633, 4.767, 4.833) / 0.32 |
+| 마지막 오른쪽 원반이 둘이고 자리와 속도가 다름 | `last_disc_r1`, `last_disc_r2`, `last_disc_r3` | 무작위 2개 / 0.53 | 자리를 정한 3개(4.633, 4.767, 4.833) / 0.32 |
 | 왼쪽 아래 흰 구름이 4.85 전에 사라짐 | `low_cloud`, `low_glow` Lifetime | 0.85~0.92 / 0.98 | 0.93~1.0 / 1.03 |
+| 마지막 빛줄기 둘이 4.433초를 넘겨 남고, 왼쪽 위 것은 한 프레임 늦음 | `m14_*` Lifetime / `m15_*` Delay, Lifetime | 0.45 / 4.235, 0.25 | 0.36 / 4.201, 0.19. 4.4초까지만 보임 |
 | 가시가 가늘고 고르게 퍼짐 | `hit_spikes_red`, `hit_spikes_gold` | `SmokyGroundExplo`만 | Stretch 가시 10개(붉은 주황) → 13개(금색, 흰색) |
 | 피격 몸통의 살구색이 없음 | `hit_body` | 없음 | 추가, Size 6.4 |
 | 5.13~5.23이 붉은 불똥 튀는 별 모양 | `hit_shell` / `hit_burst` | 없음 / 2개 | `max_shockwave_01` 추가 / 1개, 수명 60%에서 끊음 |
 | 연기가 한쪽으로 치우치고 표적 하나에 너무 넓음 | `smoke` Shape | Box 6.5,4,6.5 | Sphere 3 |
 
+### 겹 수 줄이기
+
+모바일에서는 화면을 여러 겹 덮는 큰 Additive 층이 가장 무겁습니다. 4초대에 둥근 글로우를 같은 자리에 3~7장씩 겹쳐 흰색을 만들던 것이 원인이라, 한 장에 흰 심과 주황 가장자리가 다 있는 `aw_explosion_01`(에리얼 폴더 텍스처)로 바꿨습니다. 처음 보이는 시각과 자리는 그대로이고, 끝나는 시각은 `b6_glow`만 바꿨습니다.
+
+| 층 | 고치기 전 | 최종 |
+|---|---|---|
+| `b1_glow`~`b5_glow`, `b7_glow`~`b11_glow` | `Default_Particle` 2~6장 | `aw_explosion_01` 1장, Size는 약 0.8~1배 |
+| `b6_glow` | `Default_Particle` 12장, Lifetime 0.6 | `aw_explosion_01` 4장, Lifetime 0.52(영상은 3.1초에 아래쪽이 이미 어두움) |
+| `low_glow` / `top_glow` / `up_glow` | `Default_Particle` 4 / 7 / 3장 | `aw_explosion_01` 2 / 3 / 1장 |
+| `mid_cloud` | 14장, 알파 130, Size 12.7~20.4 | 7장, 알파 185, Size 16~23 |
+| `low_cloud` / `up_cloud` | 6 / 5장 | 2 / 2장 |
+| `b2_cloud`, `b3_cloud`, `b5_cloud`, `b8_cloud` | 3~4장 | 2장, 알파 255 |
+| `b4_cloud` / `b6_cloud` | 8 / 9장 | 4 / 4장, 알파 255 |
+| 유성 1~9의 가는 번짐 | 층 9개 | 뺌. 꼬리에 묻혀 빼도 화면 평균 차이가 0.3(0~255) 아래 |
+
+- 유성의 `trail`, `tip`, `head`, `pink`와 원반은 모양을 위해 그대로 두었습니다.
+- `flash_ball_1`, `flash_ball_2`는 그대로입니다. 한 장으로 바꿔 보니 `aw_explosion_01`은 붉은 얼룩 테두리가, `glow_blue_001`은 푸른 테두리가 생겨 영상의 매끈한 흰 공과 달라졌습니다. 0.07초와 0.15초만 보이고 그때 전체가 10겹 아래라 최대값에는 영향이 없습니다.
+- 겹 수는 표준 카메라로 그릴 때 `preview_recipe.py`가 출력하는 값입니다. 다시 재는 명령은 5절에 있습니다. 무작위 값을 세 번 바꿔도 4초대 최대는 17.5~18.2겹이었습니다.
+
 ## 5. Unity 5.3 빌드와 확인 명령 (아직 실행하지 않음)
 
 ```
-Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe ariel_smashing_attack.tsv -src <오리지널 폴더>/에리얼 -out Assets/ult_ariel -gout <렌더 폴더> -at 1.133,1.867,2.533,3.133,4.2,4.967,5.067,5.333,5.6
-python compare_frames.py <자른 프레임 폴더> <렌더 폴더> 8.0 8.4 <출력.jpg> 1.133,1.867,2.533,3.133,4.2,4.967,5.067,5.333,5.6
-uv run --no-project --python 3.12 --with UnityPy python check_recipe.py <사본>/Assets/ult_ariel ariel_smashing_attack.tsv
+Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe ariel_smashing_attack.tsv -src <오리지널 폴더>/에리얼 -out Assets/ult_ariel -gout <렌더 폴더> -dist 1.39 -at 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6
+python compare_frames.py f1 <렌더 폴더> 8.0 8.4 <출력.jpg> 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6
+uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_ariel ariel_smashing_attack.tsv
 ```
 
 빌린 텍스처 5종은 에리얼 폴더에 없으므로 `unity53_shell/Assets/ult_ariel`을 먼저 사본의 `Assets/ult_ariel`로 복사합니다.
@@ -132,8 +146,10 @@ uv run --no-project --python 3.12 --with UnityPy python check_recipe.py <사본>
 
 ```
 python fx_tools/recipe/stage_textures.py fx_tools/recipe/ariel_smashing_attack.tsv <오리지널 폴더> 에리얼 unity53_shell/Assets/ult_ariel
-python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel shots 1.133,1.3,1.867,2.133,2.533,2.933,3.133,3.333,3.867,4.2,4.633,4.967,5.067,5.2,5.333,5.6
-python fx_tools/recipe/compare_frames.py <자른 프레임 폴더> shots 8.0 8.4 fx_tools/recipe/ariel_compare.jpg 1.133,1.3,1.867,2.133,2.533,2.933,3.133,3.333,3.867,4.2,4.633,4.967,5.067,5.2,5.333,5.6 preview
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel shots 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6 --dist 1.39
+python fx_tools/recipe/compare_frames.py f1 shots 8.0 8.4 fx_tools/recipe/ariel_compare.jpg 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6 preview
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel fill $(seq -s, 0 0.1 6.2) --size 160   # 겹 수(표준 카메라)
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/ariel_smashing_attack.tsv unity53_shell/Assets/ult_ariel yaw 1.133,2.2,3.1,3.6,4.2,4.933,5.067 --dist 1.39 --yaw 90
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4_recipes.py -q -k ariel
 ```
 
@@ -141,19 +157,21 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4
 
 확인함
 - `test_skill4_recipes.py -k ariel` 3개 통과(열 형식, 입자 상한, 텍스처와 `.meta`, 원본과 같은지).
-- 유성 구간(0.9~4.9초)을 0.1초 간격으로 41장 비교: 화면 평균 밝기 차이는 최대 20(3.6초, 0~255 기준). 위치까지 본 상관은 41장 중 30장이 0.70~0.93이고, 가장 낮은 때는 3.7초(0.48)입니다. 3.4~3.7초가 낮은 데에는 영상의 화면 흔들림도 들어 있습니다.
+- 유성 구간(0.9~4.9초)을 0.1초 간격으로 41장, 자르지 않은 영상 전체와 비교(둘 다 32x18로 줄여 계산): 화면 평균 밝기 차이는 최대 18(2.4초, 0~255 기준). 위치까지 본 상관은 41장 중 28장이 0.70~0.95이고, 가장 낮은 때는 3.7초(0.45)입니다. 겹 수를 줄이기 전에는 각각 21, 29장, 0.44로 거의 같습니다. 3.4~3.7초가 낮은 데에는 영상의 화면 흔들림도 들어 있습니다.
+- 4.267~4.533초를 한 프레임씩 봤습니다. 유성 15는 4.367초에 나타나고, 빛줄기는 영상처럼 4.433초부터 없습니다.
 - 끝나는 시각. 미리보기는 6.133초 프레임에 옅은 연기가 남고 6.167초에는 아무것도 없습니다. 영상은 6.167초에 전장이 다시 보입니다.
-- 카메라를 90도 돌린 미리보기(1.133, 2.2, 3.1, 3.6, 4.2, 4.933, 5.067초). 유성과 구름이 화면 안에 보이고 판이 얇게 서는 층은 없습니다. 유성의 방향은 영상과 다르고, 4.2초는 화면 대부분이 희게 날아갑니다.
+- 카메라를 90도 돌린 미리보기(1.133, 2.2, 3.1, 3.6, 4.2, 4.933, 5.067초). 유성과 구름이 화면 안에 보이고 판이 얇게 서는 층은 없습니다. 유성의 방향은 영상과 다르고, 4.2초는 화면 대부분이 흰색과 노랑입니다.
 
 확인하지 못함
 - Unity 5.3 빌드, 저장된 프리팹 값, Unity 렌더.
-- 게임 안 모습과 성능. 층이 132개이고 4초대에는 화면을 덮는 Additive 층이 많이 겹치므로 기기에서 프레임을 재 봐야 합니다.
+- 게임 안 모습과 성능. 층이 123개이고 4.1초에 화면을 최대 18.2겹 덮습니다. 에밀리(최대 약 6겹)의 세 배라 기기에서 프레임을 재 봐야 합니다.
 
 ## 7. 남은 차이
 
-- 원반과 폭발 조각 하나하나의 위치와 색은 무작위라 영상과 다릅니다. 1.0~1.2초의 초록/크림색 원반은 영상이 꼬리 왼쪽에, 미리보기는 오른쪽에 더 많습니다.
+- 원반과 폭발 조각 하나하나의 위치와 색은 무작위라 영상과 다릅니다. 1.0~1.2초의 초록/크림색 원반은 영상에서 꼬리 왼쪽에 모이는데, 미리보기는 꼬리 양쪽에 흩어집니다.
 - 영상은 3.4~4.2초에 카메라가 흔들려 빛줄기가 화면에서 위아래로 움직입니다. 이펙트로 만들 수 없어 넣지 않았고, 3.6초의 가로 빛줄기는 영상보다 화면 높이의 약 20% 아래에 있습니다.
-- 유성의 꼬리는 영상에서 지나간 자리에 남아 가늘어지지만, 레시피에서는 머리와 함께 움직이는 판입니다. 3.13초의 유성 6 꼬리 끝과 3.87초의 유성 11 앞쪽을 확대하면 옅은 네모 끝이 조금 보입니다.
-- 4초대의 구름은 영상이 더 잘게 갈라져 있고, 미리보기는 왼쪽 아래와 오른쪽 위가 둥글고 매끈하게 흽니다. 유성 13~15의 분홍빛도 영상보다 옅습니다.
+- 유성의 꼬리는 영상에서 지나간 자리에 남아 가늘어지지만, 레시피에서는 머리와 함께 움직이는 판입니다. 3.13초의 유성 6 꼬리 끝과 3.87초의 유성 11 앞쪽을 확대하면 옅은 네모 끝이 조금 보입니다. 3.13초 것은 비교 그림에서도 보이고, 4.23초 오른쪽 아래(유성 14)와 4.4초 위쪽(유성 15)의 곧게 잘린 끝은 확대하지 않아도 보입니다.
+- 4초대에 영상은 화면 위쪽이 거의 흰색인데 미리보기는 노란 구름이 더 보입니다. 유성 13~15의 분홍빛도 영상보다 옅습니다.
+- 2.8~3.0초의 아래 폭발은 영상이 더 희고 매끈합니다.
 - 피격은 표적 하나만 만들었습니다. 영상은 표적 셋이 0.1초 간격으로 맞아 5.4초 이후 화면이 더 밝고 불덩이가 여러 개로 보입니다. 가시는 영상이 한쪽으로 몰린 굵은 것이고, 미리보기는 사방으로 퍼집니다.
 - 게임이 `smashing_attack`을 공격자 위치에 만들면, 화면 가운데를 기준으로 만든 유성이 그만큼 치우쳐 보일 수 있습니다. 연결할 때 확인해야 합니다.

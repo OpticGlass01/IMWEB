@@ -100,10 +100,11 @@
 
 `fx_tools/recipe/SkillFxBuilder.cs.txt`가 레시피 한 장으로 텍스처 가져오기, 재질, 프리팹, 렌더를 한 번에 처리합니다. 첫 레시피는 `fx_tools/recipe/emily_long_spear.tsv`(에밀리 "롱 스피어", 36줄)입니다. 빌드와 렌더 23장에 약 30초가 걸렸습니다.
 
-1. 사본 프로젝트의 `Assets/Editor/SkillFxBuilder.cs`로 복사합니다.
+1. 사본 프로젝트의 `Assets/Editor/SkillFxBuilder.cs`로 복사합니다. 빌더는 `-src` 폴더 하나만 봅니다. 레시피에 `# borrow:` 줄이 있으면 `stage_textures.py`로 채운 `Assets/ult_<이름>`을 먼저 사본에 복사합니다. 하지 않으면 빌린 텍스처에서 멈춥니다.
 2. 실행: `Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe <tsv> -src <픽시 텍스처 폴더> -out Assets/ult_<이름> -gout <렌더 폴더> -at 0.8,1.0,1.5 [-yaw 90]`
 3. 렌더를 영상의 같은 시각과 나란히 놓고 TSV 숫자만 고쳐 다시 돌립니다. `-yaw`로 다른 카메라 방향도 봅니다. 영상 카메라가 기준보다 멀면 `-dist 1.23`처럼 거리 배율을, 공격자와 표적이 떨어진 스킬이면 `-place "이름=0,0,-1.85;이름_hit=0,0,3.8"`로 놓을 자리를 줍니다(미리보기는 `--dist`, `--place`). 나란히 놓기는 `fx_tools/recipe/compare_frames.py`를 씁니다.
-4. 끝나면 `uv run --no-project --python 3.12 --with UnityPy python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹의 값, 게이트 조건(입자 상한 256, 자기 재질), 참조를 검사합니다.
+4. 끝나면 `uv run --no-project --python 3.12 --with UnityPy --with numpy python fx_tools/recipe/check_recipe.py <Assets/ult_이름> <tsv>`로 저장된 프리팹을 검사합니다. 모든 층의 모든 열(텍스처, 셰이더, 위치, 회전, 색, 범위의 하한과 상한, Burst, Shape, 시트, 곡선, 렌더 모드), 층의 개수와 순서, 게이트 조건(입자 상한 256, 자기 재질), 참조를 봅니다.
+5. 번들에 넣을 때는 `unity53_shell/Assets/BuildEffectsBundle.cs`의 `RECIPE_DIRS`에 `Assets/ult_<이름>/`이 있어야 합니다. 없으면 번들 정리 코드가 셰이더를 텍스처 이름 규칙으로 바꿉니다(예: `smoke`로 시작하면 Alpha Blended). `test_skill4_recipes.py`가 빠진 폴더를 알려 줍니다.
 
 빌더는 텍스처를 안드로이드 게이트에 맞게 임포트합니다(알파 있음 `ETC2_RGBA8`, 없음 `ETC_RGB4`, 밉맵 없음, 256px 이하). 부모 시스템에도 재질과 상한을 넣습니다. 재질과 셰이더가 없거나 `alpha` 층의 텍스처에 알파가 없으면 바로 멈춥니다.
 
@@ -112,7 +113,7 @@
 레시피 작성과 영상 대조는 Unity 없이 할 수 있습니다. 프리팹 저장과 최종 확인은 Unity 5.3에서 합니다.
 
 1. `python fx_tools/recipe/stage_textures.py <tsv> <오리지널 폴더> <픽시 이름> unity53_shell/Assets/ult_<이름>`: 레시피가 쓰는 텍스처를 복사하고 안드로이드 `.meta`를 씁니다. 다시 돌려도 GUID는 바뀌지 않습니다. 텍스처가 이미 이 폴더에 있으면 빌더는 `-src`를 보지 않습니다.
-2. `python fx_tools/recipe/preview_recipe.py <tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5`: 빌더와 같은 카메라와 파일 이름으로 근사 렌더를 만듭니다. 에밀리의 실제 Unity 렌더와 12장을 비교해 크기, 시각, 밝기를 맞췄습니다(화면 상관 0.90~0.99). 무작위로 놓이는 입자 하나하나의 위치는 다릅니다.
+2. `python fx_tools/recipe/preview_recipe.py <tsv> <Assets/ult_이름> <출력 폴더> 0.8,1.0,1.5`: 빌더와 같은 카메라와 파일 이름으로 근사 렌더를 만듭니다. 에밀리의 실제 Unity 렌더와 12장을 비교해 크기, 시각, 밝기를 맞췄습니다(화면 상관 0.90~0.99). 무작위로 놓이는 입자 하나하나의 위치는 다릅니다. 에밀리에 없는 것(0이 아닌 고정 spin0, `color_life`, `gravity`, `Cone`, `--dist`)은 Unity 렌더와 맞춰 보지 못했습니다. `Stretch` 층의 spin0은 그리지 않으므로 0으로 둡니다. 시각마다 화면을 몇 겹 덮는지도 출력합니다(에밀리는 최대 약 6겹. 많을수록 모바일에서 무겁습니다).
 3. `python -m pytest fx_tools/recipe/test_skill4_recipes.py -q`: 열 형식, 입자 상한, 텍스처와 `.meta`, 미리보기 정확도를 검사합니다. `MOE_PIXIE_DIR`에 오리지널 폴더를 주면 텍스처가 원본과 같은지도 봅니다.
 
 텍스처는 그 픽시 폴더 것이 먼저입니다. 영상의 한 장면을 자기 폴더로 표현할 수 없을 때만 다른 폴더의 범용 텍스처를 쓰고, TSV에 `# borrow: <텍스처>=<픽시 폴더>`를 한 줄에 하나씩 적습니다. 이 줄이 없으면 `stage_textures.py`가 멈춥니다.
@@ -135,7 +136,7 @@
 | color_life (생략 가능) | 수명 %와 색: `0:255,255,255 40:255,140,0 100:80,0,0`. 최대 8개. color에 곱해지므로 이 층의 color는 흰색으로 둠 |
 | gravity (생략 가능) | 중력 배수. 양수면 아래로 떨어짐 |
 | space (생략 가능) | `World` 또는 `-`(Local) |
-| fly | `거리@시간`. 날아와서 멈추는 층(날아오는 입자와 멈춘 입자 둘로 만듦). size, spin0, color는 범위 없이 한 값만 쓰고, alpha와 grow는 도착한 뒤에만 적용됨 |
+| fly | `거리@시간`. 날아와서 멈추는 층(날아오는 입자와 멈춘 입자 둘로 만듦). size, spin0, color는 범위 없이 한 값만 쓰고, alpha, grow, color_life, gravity는 도착한 뒤에만 적용됨 |
 
 에밀리에서 새로 배운 것:
 - 영상에 스킬을 두 번 쓴 장면이 있으면 둘 다 봅니다. 두 번째 사용에서 고리가 보라색이라, 색이 매번 조금 바뀐다는 것을 알 수 있었습니다.

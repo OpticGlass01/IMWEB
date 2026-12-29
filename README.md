@@ -39,6 +39,24 @@ Built from a recipe table by a shared Unity 5.3 editor script. To change the eff
 
 All layers are centred on the target, so there is one prefab. Put it at the target's feet, (0, 0, 0). The spear mesh is newly made; the original was not in the extracted files.
 
+The saved prefab was built with an older builder and fails the bundle gate (particle cap over 256, built-in material on the root). Rebuild it with the current builder before it goes into a bundle.
+
+### Wave 1: 에레스, 퓨리스, 지니, 라비, 에리얼
+
+**Recipes and textures only. The prefabs are not built yet:** that needs Unity 5.3.3p3, which was not available on the PC where these were made. The pictures compare the video with `preview_recipe.py`, an approximate renderer tuned to the real Unity render of 롱 스피어. They are not Unity renders.
+
+| Pixie, skill, video | Recipe | Prefabs the builder will make | Ends / damage number | Most screen layers at once | Process and picture |
+|---|---|---|---|---|---|
+| 에레스 "온 더 스테이지" ([video](https://www.youtube.com/watch?v=LOWUyonNZF8)) | [104 rows](fx_tools/recipe/eres_on_the_stage.tsv) | `on_the_stage`, `on_the_stage_hit` | 5.75 s / 4.63 s | 17.5 | [process](fx_tools/recipe/PROCESS_eres_on_the_stage.md), [picture](fx_tools/recipe/eres_compare.jpg) |
+| 퓨리스 "마그네틱 선더볼트" ([video](https://www.youtube.com/watch?v=LKGhre0Ns5I)) | [47 rows](fx_tools/recipe/puris_magnetic_thunderbolt.tsv) | `magnetic_thunderbolt`, `magnetic_thunderbolt_hit` | 4.2 s / 3.93 s | 12.6 | [process](fx_tools/recipe/PROCESS_puris_magnetic_thunderbolt.md), [picture](fx_tools/recipe/puris_compare.jpg) |
+| 지니 "시스템 리셋" ([video](https://www.youtube.com/watch?v=z-rQRH17Z6w)) | [64 rows](fx_tools/recipe/jini_system_reset.tsv) | `system_reset`, `system_reset_hit` | 7.9 s / 4.65 s (heal) | 14.6 | [process](fx_tools/recipe/PROCESS_jini_system_reset.md), [picture](fx_tools/recipe/jini_compare.jpg) |
+| 라비 "배드 붐" ([video](https://www.youtube.com/watch?v=iOUlxzD4KsE)) | [44 rows](fx_tools/recipe/rabi_bad_boom.tsv) | `bad_boom`, `bad_boom_hit` | 4.05 s / 3.1 s | 7.0 | [process](fx_tools/recipe/PROCESS_rabi_bad_boom.md), [picture](fx_tools/recipe/rabi_compare.jpg) |
+| 에리얼 "스매싱 어택" ([video](https://www.youtube.com/watch?v=C1fIkifhgYA)) | [123 rows](fx_tools/recipe/ariel_smashing_attack.tsv) | `smashing_attack`, `smashing_attack_hit` | 6.13 s / 5.37 s | 18.2 | [process](fx_tools/recipe/PROCESS_ariel_smashing_attack.md), [picture](fx_tools/recipe/ariel_compare.jpg) |
+
+- Times count from the start of the skill. "Most screen layers at once" is the drawn pixels divided by the screen pixels; 롱 스피어 is about 6. The higher ones need a frame-rate check on a device.
+- Textures are in `unity53_shell/Assets/ult_<eres, puris, jini, rabi, ariel>/` with Android import settings. Textures taken from another pixie's folder are listed in each recipe as `# borrow:`.
+- Without Unity you can stage textures ([stage_textures.py](fx_tools/recipe/stage_textures.py)), preview ([preview_recipe.py](fx_tools/recipe/preview_recipe.py)) and run the checks (`python -m pytest fx_tools/recipe/test_skill4_recipes.py -q`). See the guide, section 8.
+
 ### Status
 
-The three prefabs are the look only. They are not connected to the game yet: none has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+`dead_flame`, `dead_flame_hit` and `long_spear_hit` are saved prefabs. Wave 1 is recipes and textures, waiting for a Unity 5.3 build. Everything here is the look only. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.

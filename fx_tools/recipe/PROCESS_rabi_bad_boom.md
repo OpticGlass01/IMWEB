@@ -82,7 +82,7 @@ ffmpeg-skill look v.mp4 --at 9.133 --compare shots/2.433.png --compare-at 0 -o p
 
 - 빔은 +Z(공격자가 표적을 보는 방향)로 나갑니다. [인계 문서](../../docs/HANDOFF_2026-12-29_skill4_effect.md)에는 `_hit`이 그렇게 회전한다고 되어 있습니다. **공격자 쪽 `bad_boom`도 같은 회전을 받는지는 확인하지 못했습니다.** 받지 않으면 빔 방향이 틀어집니다.
 - 영상과 같은 화면 방향으로 보려면 카메라를 `-yaw -90`으로 돌립니다.
-- 미리보기와 빌더는 두 프리팹을 모두 원점에 놓습니다. 비교 그림은 영상의 거리를 맞추려고 `pos`의 z에 `bad_boom`은 -1.85, `bad_boom_hit`은 +3.8을 더한 **임시 사본**으로 그렸습니다. 저장된 TSV에는 이 이동이 없습니다.
+- 미리보기와 빌더는 두 프리팹을 모두 원점에 놓습니다. 비교 그림은 영상의 거리에 맞춰 `--place`로 `bad_boom`을 z -1.85, `bad_boom_hit`을 z +3.8에 놓고 그렸습니다. TSV와 프리팹에는 이 이동이 없습니다.
 - 크기는 표적 캐릭터의 화면 키(약 85px)를 기준 인형에 맞춘 값입니다. 이렇게 재면 영상의 한 칸이 약 1.5가 됩니다. 게임의 칸 간격이 다르면 전체 크기를 다시 봐야 합니다.
 
 ## 4. 영상과 맞추기
@@ -131,9 +131,11 @@ ffmpeg-skill look v.mp4 --at 9.133 --compare shots/2.433.png --compare-at 0 -o p
 
 ## 5. 명령
 
+`fx_tools/recipe` 폴더에서 실행합니다.
+
 ```
 python stage_textures.py rabi_bad_boom.tsv <오리지널 폴더> 라비 <저장소>/unity53_shell/Assets/ult_rabi
-python preview_recipe.py <z를 옮긴 사본.tsv> <저장소>/unity53_shell/Assets/ult_rabi shots 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 --yaw -90
+python preview_recipe.py rabi_bad_boom.tsv <저장소>/unity53_shell/Assets/ult_rabi shots 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 --yaw -90 --place "bad_boom=0,0,-1.85;bad_boom_hit=0,0,3.8"
 python compare_frames.py f1 shots 6.5 6.7 rabi_compare.jpg 1.000,1.300,1.700,1.967,2.000,2.100,2.433,2.867,3.000,3.067,3.133,3.267,3.400,3.600 preview
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -k rabi
 ```
@@ -141,15 +143,16 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 아래는 **아직 돌리지 않은** Unity 5.3 단계입니다. 사본 프로젝트에서 합니다. 빌린 고리가 있으므로 `stage_textures.py`로 배치한 폴더를 먼저 넣어야 합니다.
 
 ```
-Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe rabi_bad_boom.tsv -src <오리지널 폴더>/라비 -out Assets/ult_rabi -gout <렌더 폴더> -at 1.0,2.0,2.433,3.067,3.267 -yaw -90
+Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe rabi_bad_boom.tsv -src <오리지널 폴더>/라비 -out Assets/ult_rabi -gout <렌더 폴더> -at 1.0,2.0,2.433,3.067,3.267 -yaw -90 -place "bad_boom=0,0,-1.85;bad_boom_hit=0,0,3.8"
 python compare_frames.py f1 <렌더 폴더> 6.5 6.7 <출력.jpg> 1.0,2.0,2.433,3.067,3.267
-uv run --no-project --python 3.12 --with UnityPy python check_recipe.py <사본>/Assets/ult_rabi rabi_bad_boom.tsv
+uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_rabi rabi_bad_boom.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것
 
 - 확인함: 레시피 검사 3개 통과(`-k rabi`), 텍스처 14장 배치, 0.8~4.2초의 40여 시각을 새로 그려 영상과 나란히 비교. 1.967초의 첫 원반, 2.0초의 빔, 3.033초의 피격 끝, 3.133초의 두 번째 섬광이 영상과 같은 프레임에 나옵니다. 마지막 연기는 4.0초에 거의 보이지 않고 4.033초부터는 아무것도 없습니다(영상 약 4.05초).
 - 층 순서: `blast_cover`가 `bad_boom`의 빔을 가리려면 두 프리팹의 순서가 이어져야 합니다. 빌더는 표의 행 순서를 두 프리팹에 걸쳐 하나의 sortingOrder로 매기므로 그대로 두면 됩니다. 행 순서를 바꾸지 마세요.
+- 화면을 덮는 겹 수는 최대 7.0겹(2.2초), 평균 1.8겹으로 에밀리(최대 약 6겹)와 비슷합니다.
 - 확인하지 못함: Unity 5.3 빌드와 렌더, `check_recipe.py`, 게임 안 모습, 공격자 쪽 프리팹의 회전, 게임의 칸 간격.
 
 ## 7. 남은 차이

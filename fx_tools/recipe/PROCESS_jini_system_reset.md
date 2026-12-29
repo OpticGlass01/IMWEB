@@ -131,7 +131,8 @@ ffmpeg-skill look v.mp4 --at 8.533 --compare shots/1.200.png --compare-at 0 -o p
 ```
 python fx_tools/recipe/stage_textures.py fx_tools/recipe/jini_system_reset.tsv <오리지널 폴더> 지니 unity53_shell/Assets/ult_jini
 python fx_tools/recipe/preview_recipe.py fx_tools/recipe/jini_system_reset.tsv unity53_shell/Assets/ult_jini shots 0.833,1.2,2.267,3.5,4.133,4.3,4.333,4.367,4.467,4.533,4.667,5.2,6.667,7.667
-python fx_tools/recipe/compare_frames.py f1 shots 7.2 7.333 jini_compare.jpg 0.833,1.2,2.267,3.5,4.133,4.3,4.333,4.367,4.467,4.533,4.667,5.2,6.667,7.667 preview
+python fx_tools/recipe/compare_frames.py f1 shots 7.2 7.333 fx_tools/recipe/jini_compare.jpg 0.833,1.2,2.267,3.5,4.133,4.3,4.333,4.367,4.467,4.533,4.667,5.2,6.667,7.667 preview
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/jini_system_reset.tsv unity53_shell/Assets/ult_jini fill $(seq -s, 0 0.1 7.9) --size 160   # 겹 수
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4_recipes.py -q -k jini
 ```
 
@@ -139,7 +140,7 @@ Unity 5.3.3p3에서 할 일(아직 하지 않음):
 
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe jini_system_reset.tsv -src <오리지널 폴더>/지니 -out Assets/ult_jini -gout <렌더 폴더> -at 0.833,1.2,2.267,3.5,4.133,4.3,4.367,4.533,5.2,7.0,8.0
-uv run --no-project --python 3.12 --with UnityPy python fx_tools/recipe/check_recipe.py <사본>/Assets/ult_jini fx_tools/recipe/jini_system_reset.tsv
+uv run --no-project --python 3.12 --with UnityPy --with numpy python fx_tools/recipe/check_recipe.py <사본>/Assets/ult_jini fx_tools/recipe/jini_system_reset.tsv
 python fx_tools/recipe/compare_frames.py f1 <렌더 폴더> 7.2 7.333 jini_unity.jpg 0.833,1.2,2.267,3.5,4.133,4.3,4.367,4.533,5.2,7.0
 ```
 
@@ -150,6 +151,7 @@ python fx_tools/recipe/compare_frames.py f1 <렌더 폴더> 7.2 7.333 jini_unity
 - 레시피 검사(열 형식, 입자 상한, 텍스처와 `.meta`, 원본과 같은 텍스처)를 통과했습니다.
 - 장면이 바뀌는 시각 앞뒤를 봤습니다. 0.80초에는 아무것도 없고 0.833초에 회로가 켜집니다. 문자 줄은 켜지고 꺼지는 순서와 프레임이 영상과 같습니다. 7.667초에 십자 표시가 흐리게 남고 7.80초부터는 없습니다(영상의 마지막 십자는 7.8~7.87초).
 - 확인하지 못한 것: Unity 5.3 빌드와 렌더, 프리팹 저장값(`check_recipe.py`), 게임 안 모습.
+- 화면을 덮는 겹 수는 최대 14.6겹(3.0초), 평균 5.1겹입니다. 에밀리(최대 약 6겹)의 2.4배라 기기에서 프레임을 재 봐야 합니다.
 - Unity에서 먼저 볼 것: 문자 줄의 글자가 뒤집히거나 엉뚱한 반쪽이 나오지 않는지(`1x2:play` 첫 칸의 위아래 방향), 섬광의 1/30초짜리 층이 빠지거나 겹쳐 깜빡이지 않는지, 빠른 문자 줄(Speed 5~6배)이 끊기지 않는지, 띠 네 조각이 가운데에서 이어지는지.
 
 ## 7. 남은 차이

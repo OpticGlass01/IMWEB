@@ -6,11 +6,16 @@
 
 왼쪽이 영상, 오른쪽은 **Unity 렌더가 아니라 `preview_recipe.py`로 그린 미리보기**입니다. 시각은 스킬 시작이 0초입니다. **Unity 5.3 빌드와 렌더, 게임 확인은 아직 하지 않았습니다.**
 
+- 레시피: `puris_magnetic_thunderbolt.tsv` (47층: `magnetic_thunderbolt` 6, `magnetic_thunderbolt_hit` 41)
+- 화면을 덮는 겹 수(표준 카메라, 0.1초 간격): 최대 12.6겹(1.9초), 평균 6.0겹. 줄이기 전에는 51층, 최대 23.0겹, 평균 10.9겹이었습니다(4절).
+- 텍스처: `unity53_shell/Assets/ult_puris` (16종)
+
 ## 1. 영상 읽기
 
 ```
 ffmpeg-skill look v.mp4 --strip
 ffmpeg-skill look v.mp4 --from 12.0 --to 12.6 --tiles 4x4 --width 1920
+ffmpeg-skill look v.mp4 --from 12.05 --to 14.0 --tiles 4x4 --width 1920
 ffmpeg-skill look v.mp4 --from 13.9 --to 14.9 --tiles 4x4 --width 1920
 ffmpeg-skill look v.mp4 --from 14.9 --to 15.9 --tiles 4x4 --width 1920
 ffmpeg-skill look v.mp4 --from 27.2 --to 29.3 --tiles 4x4 --width 1920
@@ -43,11 +48,11 @@ ffmpeg -v error -ss 26.6 -t 3.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 
 ## 2. 텍스처 짝짓기
 
-폴더의 이펙트 텍스처 13종 중 10종을 쓰고 4종을 빌렸습니다.
+폴더의 이펙트 텍스처 13종 중 11종을 쓰고 5종을 빌렸습니다.
 
 | 영상의 모양 | 텍스처 | 시트 |
 |---|---|---|
-| 구체 테두리, 바닥 고리, 가는 파란 호 | `max_blue_circle_01` | 한 장 |
+| 바깥쪽 바닥 고리의 끊긴 호, 시작할 때의 바닥 고리 | `max_blue_circle_01` | 한 장 |
 | 구체 안의 번개 | `lightning02_01_blue 1` | 한 장 |
 | 구체 겉면의 안개 줄기와 얼룩, 가운데 흰 덩어리 | `smoke06`(Stretch와 Billboard) | 한 장 |
 | 가운데 흰 빛, 작은 섬광 | `max_shock_02` | 한 장 |
@@ -55,27 +60,30 @@ ffmpeg -v error -ss 26.6 -t 3.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 | 번개 줄기(청록, 짙은 파랑) | `Sprite_Thunder01` | 1x4 |
 | 표적 감전 / 조각 | `CircularLightnings` / `Dust01_Blue_01` | 4x1 / 한 장 |
 | 파란 구슬, 구체 안쪽 색 | `glow_ball3_blue` | 한 장 |
-| 배경 색, 흰 화면, 표적의 청록 빛 | `glow_ball3_grey` | 한 장 |
+| 배경 색, 표적의 청록 빛 | `glow_ball3_grey` | 한 장 |
+| 흰 화면 | `glow_blue_001` | 한 장(가운데 절반이 고르게 흰색이라 한 겹으로 화면을 채움) |
 
 쓰지 않은 것:
 - `burn_ground01`: 색이 검정뿐이라 검은 화면에서는 있어도 보이지 않습니다. 알파로 겹쳐 빛살의 어두운 틈을 만들어 봤지만 가운데가 큰 검은 원이 되어 뺐습니다.
-- `glow_blue_001`, `Default_Particle`: 영상에서 따로 구분되는 짝을 찾지 못했습니다.
+- `Default_Particle`: 영상에서 따로 구분되는 짝을 찾지 못했습니다.
 
 빌린 것:
 
 | 텍스처 | 픽시 폴더 | 이유 |
 |---|---|---|
 | `shockwave06_2` | 지니 | 가운데가 빈 방사형 배경 빛. 자기 폴더의 방사형 그림은 검은 `burn_ground01`뿐 |
-| `halfring01_03` | 데비 | 구체 안의 휘는 곡선과 끝날 때의 열린 윤곽. 원본은 구 메시로 보이는데 그 메시와 그림이 폴더에 없음 |
-| `HURRYCANE` | 라시스 | 폭발 뒤의 넓은 소용돌이 고리. 자기 폴더에는 얇은 고리만 있음 |
+| `glowring04_02` | 리타 | 구체 테두리, 안쪽 바닥 고리, 폭발 뒤의 가는 파란 호. 자기 폴더의 `max_blue_circle_01`은 어둡고 호 몇 조각뿐이라 한 원을 만들려면 8장쯤 겹쳐야 했음. 이 그림은 한 장으로 닫힌 가는 고리가 됨 |
+| `halfring01_03` | 데비 | 구체 안의 휘는 곡선, 끝날 때의 열린 윤곽, 폭발 뒤의 굵은 청록 호. 원본은 구 메시로 보이는데 그 메시와 그림이 폴더에 없음 |
+| `HURRYCANE` | 라시스 | 폭발 뒤의 넓은 파랑, 보라 소용돌이 고리. 자기 폴더에는 얇은 고리만 있음 |
 | `SmokyGroundExplo` | 데비 | 3.0~3.3초 바닥의 꽃잎 모양 빛살 |
 
 ## 3. 구성
 
-모두 51층입니다.
+모두 47층입니다.
 
-- `magnetic_thunderbolt`(8층): 화면 전체 배경과 흰 화면. `magnetic_thunderbolt_hit`(43층): 구체, 바닥, 폭발, 표적 감전.
+- `magnetic_thunderbolt`(6층): 화면 전체 배경과 흰 화면. `magnetic_thunderbolt_hit`(41층): 구체, 바닥, 폭발, 표적 감전.
 - 구체는 메시 없이 카메라를 보는 고리(`orb_rim`), 꼭대기에서 부챗살로 내려오는 안개 줄기(`orb_wisp`, `orb_col`), 휘는 호(`orb_swirl`, `orb_mer_*`), 얼룩(`orb_haze`)을 짧은 수명으로 계속 바꿔 만들었습니다.
+- 배경색은 `bg_left` 한 장입니다. 왼쪽이 더 밝도록 왼쪽에 크게 두고, 시간에 따른 밝기와 1.0초 앞의 청록빛은 `color_life`로 냈습니다. 그 위에 `bg_rays`(방사형 빛)와 `bg_smoke`(얼룩)가 얹힙니다.
 - 흰 화면 두 층은 맨 아래 줄에 두어 맨 위에 그려집니다. `flash_main`은 유닛과 바닥에 가리지 않도록 원점 6유닛 위에 두었습니다.
 - 청록 고리와 가는 파란 호는 카메라 쪽으로 5~6유닛 당기고 그만큼 작게 했습니다. 화면에서 보이는 크기는 같고 바닥에 덜 가립니다.
 - 표적 감전은 표적 하나 분량을 원점에 만들었습니다. 영상에서는 표적 넷이 감전됩니다.
@@ -86,13 +94,12 @@ ffmpeg -v error -ss 26.6 -t 3.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 
 | 본 문제 | 층 | 고치기 전 | 최종 |
 |---|---|---|---|
-| 배경이 고르게 너무 밝음 | `bg_base` 색 | 18,60,150 | 4,18,48 |
-| 왼쪽이 더 밝은 차이가 없음 | `bg_left` | 없음 | 새 층 |
+| 배경이 고르게 너무 밝고 왼쪽이 더 밝은 차이가 없음 | `bg_left` | 가운데에 둔 고른 빛 | 왼쪽으로 옮기고 어둡게 |
 | 시작 구체가 과녁처럼 보임 | `orb_open_*` | 같은 중심의 고리 여러 개 | 세로 고리 1 + 좌우 호 2 + 번개 |
 | 구체 안의 곡선이 약함 | `orb_mer_*` 텍스처 | `max_blue_circle_01` | `halfring01_03`, 기울기 셋 |
 | 흰 빛이 0.03초 늦음 | `core` Burst | 없음 | 0초 2개 |
 | 0.9~1.1초 구체 안의 청록이 약함 | `orb_cyan` | 없음 | 새 층 |
-| 바닥 가운데가 큰 검은 원 | `floor_burn` | `burn_ground01` | `floor_petals`로 바꿈 |
+| 바닥 가운데가 큰 검은 원 | `floor_petals` | `burn_ground01`을 쓴 다른 층 | 그 층을 빼고 `SmokyGroundExplo`로 새로 만듦 |
 | 구슬이 작고 덜 퍼짐 | `orbs` Size / Speed | 0.25~1.2 / 6~32 | 0.5~2.1 / 8~42 |
 | 감전이 표적에 가려짐 | `hit_*` 위치 | 0,0.9,0 | 0.35,1.1,0.35 |
 
@@ -100,52 +107,82 @@ ffmpeg -v error -ss 26.6 -t 3.2 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 
 | 본 문제 | 층 | 고치기 전 | 최종 |
 |---|---|---|---|
-| 구체가 동심원처럼 보이고 겉면의 안개 줄기가 없음 | `orb_smoke` → `orb_wisp`, `orb_col`, `orb_haze`, `orb_swirl` | 둥근 얼룩 1층 | 부챗살 줄기, 세로 줄기, 얼룩, 휘는 호 |
+| 구체가 동심원처럼 보이고 겉면의 안개 줄기가 없음 | `orb_wisp`, `orb_col`, `orb_haze`, `orb_swirl` | 둥근 얼룩 1층 | 부챗살 줄기, 세로 줄기, 얼룩, 휘는 호 |
 | 세로 곡선이 너무 뚜렷함 | `orb_mer_*` 알파 / 개수(초당) | 200 / 9 | 120~130 / 5~6 |
-| 구체가 낮고 조금 큼 | `orb_*` 높이 / `orb_rim` Size | 2.2 / 10.1~10.7 | 2.6 / 9.1~10.3 |
+| 구체가 낮고 조금 큼 | `orb_rim` 등 구체 층의 높이 / `orb_rim` Size | 2.2 / 10.1~10.7 | 2.6 / 9.1~10.3 |
 | 여는 구체가 0.7유닛 낮고 속이 번개뿐임 | `orb_open_*` 높이, 새 `orb_open_wisp` | 1.6, 없음 | 2.3, 줄기 12개 |
 | 가운데 흰 빛이 매끈한 원 | `core` Size / Rate, 새 `core_mist` | 8~12.5 / 24, 없음 | 5~9 / 15, 얼룩진 흰 덩어리 |
 | 바닥 번개가 가늘고 너무 많음 | `floor_spark`, `floor_spark_b` | 각도가 다른 2~3장 겹침 | 같은 각도로 2장 겹쳐 굵게, 두 층이 번갈아 나옴 |
 | 구체 안 번개가 너무 많음 | `orb_vein` / `bolts` Rate | 20 / 26 | 9 / 13 |
-| 2.667~2.9초 바깥이 푸르고 어두움, 유닛이 비침 | `flash_main` 위치 / Size | 1.36,2.96,1.36 / 44.9 | 0,6,0 / 80, 알파 곡선도 새로 잼 |
-| 고리와 빛살이 2.90~2.93초에 먼저 보임 | `wave_*`, `floor_rays`, `floor_petals` Delay | 2.93, 2.90 | 2.95 |
-| 2.97초 안쪽이 너무 하얌 | `orbs` 알파, `orb_*` 끝나는 때 | 0.25부터 / 약 3.08초 | 0부터 / 약 2.95초, 뒤는 옅은 `orb_last_*` |
+| 2.667~2.9초 바깥이 푸르고 어두움, 유닛이 비침 | `flash_main` 위치 | 1.36,2.96,1.36 | 0,6,0. 알파 곡선도 새로 잼 |
+| 고리와 빛살이 2.90~2.93초에 먼저 보임 | `wave_*`, `floor_petals` Delay | 2.93, 2.90 | 2.95 |
+| 2.97초 안쪽이 너무 하얌 | `orbs` 알파, `orb_*` 끝나는 때 | 0.25부터 / 약 3.08초 | 0부터 / 약 2.95초, 뒤는 옅은 `orb_last_rim`, `orb_last_arc`, `orb_last_glow` |
 | 마지막 구체가 닫힌 원 | `orb_last_rim` 텍스처 | `max_blue_circle_01` | `halfring01_03`, 아래가 열림 |
-| 청록 고리의 윗부분이 끊김 | `wave_cyan` 위치 / Rotation | 1.94,0.89,3.21 / 240 | 2.51,2.07,4.26 / 232~241. 영상의 청록 화소에 맞춰 계산 |
+| 청록 고리의 윗부분이 끊김 | `wave_cyan` 위치 | 1.94,0.89,3.21 | 2.51,2.07,4.26. 영상의 청록 화소에 맞춰 계산 |
 | 가는 파란 호가 없음 | `wave_thin` | 없음 | 새 층 |
-| 빛살이 밝음 | `floor_petals` 알파 | 3.0초에 약 0.8 | 0.45 |
 | 표적 조각이 적고 4.2초 뒤까지 남음 | `hit_dust` Rate / Duration | 10 / 1.0 | 16 / 0.86 |
+
+### 겹 수 줄이기
+
+모바일에서는 화면을 여러 겹 덮는 큰 Additive 층이 가장 무겁습니다. 어두운 고리 그림을 8장까지 겹쳐 밝기를 만들던 층과, 색만 다른 큰 배경 글로우를 정리했습니다. 장면이 바뀌는 시각은 그대로입니다.
+
+| 층 | 고치기 전 | 최종 |
+|---|---|---|
+| `orb_rim` | `max_blue_circle_01`, 초당 55 | `glowring04_02`, 초당 14.5, 색 105,145,235. 0초 Burst 2개(없으면 0.933~0.967초에 테두리가 끊김) |
+| `ring_inner` | `max_blue_circle_01`, 초당 20 | `glowring04_02`, 초당 5.4, 색 165,200,255 |
+| `ring_outer` | 초당 9, 색 150,190,255 | 초당 5.5, 색 170,205,255 |
+| `ring_open` / `orb_open_rim` | 3장 / 5장 | 2장 / `glowring04_02` 2장 |
+| `bg_left` | 배경 글로우 3장(전체, 왼쪽, 청록) | Size 38 한 장에 `color_life` |
+| `bg_rays_open` | 4장 | 3장, 색을 밝게 |
+| `bg_rays` / `bg_smoke` | 초당 7 / 13 | 초당 4 / 6, 색을 약 2배 / 1.5배로 |
+| `orb_cyan` | Size 10.5 | Size 13(뺀 청록 배경 몫) |
+| `wave_cyan` | `HURRYCANE` 4장 | `halfring01_03` 2장, Size 17.4. 영상처럼 테두리가 또렷한 굵은 호가 됨 |
+| `wave_blue` / `wave_purple` | 3장, 알파 180 / 2장 | 2장, 알파 255 / 1장, 색을 밝게 |
+| `wave_thin` | `max_blue_circle_01` 4장 | `glowring04_02` 1장 |
+| `floor_petals` | 3장, 알파 최대 0.45 | 2장, 알파 최대 0.9(함께 있던 방사형 바닥 빛은 뺌) |
+| `orb_last_glow` | 2장 | 1장 |
+| `flash_main` | `glow_ball3_grey` 2장, 알파 최대 0.7 | `glow_blue_001` 1장, 알파 최대 1 |
+
+- 마지막 구체의 흩어지는 안개 줄기(한 프레임, 화면 평균 차이 0.2)도 뺐습니다.
+- `glowring04_02`는 색을 흰색으로 두면 테두리가 영상보다 굵고 희게 보여 어두운 파랑으로 낮췄습니다.
+- 겹 수는 `preview_recipe.py`가 출력하는 값입니다. 다시 재는 명령은 5절에 있습니다. 무작위 값을 세 번 바꿔도 0.9~2.6초의 최대는 13.2~13.3겹이었습니다.
 
 ## 5. 명령
 
+저장소 루트에서 실행합니다. 이 스킬은 영상 카메라가 표준과 같아 거리 배율은 기본값 1입니다(0.93, 1.0, 1.07로 그려 보면 1.0의 차이가 가장 작음).
+
 ```
-python stage_textures.py puris_magnetic_thunderbolt.tsv <오리지널 폴더> 퓨리스 <Assets/ult_puris>
-python preview_recipe.py puris_magnetic_thunderbolt.tsv <Assets/ult_puris> <미리보기 폴더> 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
-python compare_frames.py f1 <미리보기 폴더> 11.2 11.367 puris_compare.jpg 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0 preview
-ffmpeg-skill look v.mp4 --at 13.8 --compare <미리보기 폴더>/2.433.png --compare-at 0 -o pair_2.433.png --width 1600 --overwrite
-MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -k puris
+python fx_tools/recipe/stage_textures.py fx_tools/recipe/puris_magnetic_thunderbolt.tsv <오리지널 폴더> 퓨리스 unity53_shell/Assets/ult_puris
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/puris_magnetic_thunderbolt.tsv unity53_shell/Assets/ult_puris shots 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
+python fx_tools/recipe/compare_frames.py f1 shots 11.2 11.367 fx_tools/recipe/puris_compare.jpg 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0 preview
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/puris_magnetic_thunderbolt.tsv unity53_shell/Assets/ult_puris fill $(seq -s, 0 0.1 4.2) --size 160   # 겹 수
+python fx_tools/recipe/preview_recipe.py fx_tools/recipe/puris_magnetic_thunderbolt.tsv unity53_shell/Assets/ult_puris yaw 0.8,1.3,2.433,2.8,3.133 --yaw 90
+ffmpeg-skill look v.mp4 --at 13.8 --compare shots/2.433.png --compare-at 0 -o pair_2.433.png --width 1600 --overwrite   # 0.8, 1.0, 1.3, 3.067, 3.133초도
+MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest fx_tools/recipe/test_skill4_recipes.py -q -k puris
 ```
 
 아직 실행하지 않은 Unity 5.3 명령입니다. 빌더의 `-src`는 폴더 하나만 보므로, 빌린 텍스처가 들어 있는 `Assets/ult_puris`를 먼저 사본에 복사합니다.
 
 ```
-Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe puris_magnetic_thunderbolt.tsv -src <오리지널 폴더>/퓨리스 -out Assets/ult_puris -gout <렌더 폴더> -at 0.733,0.8,0.9,1.3,2.433,2.7,2.967,3.067,3.133,4.0
-python compare_frames.py f1 <렌더 폴더> 11.2 11.367 <출력.jpg> 0.733,0.8,0.9,1.3,2.433,2.7,2.967,3.067,3.133,4.0
-python check_recipe.py <사본>/Assets/ult_puris puris_magnetic_thunderbolt.tsv
+Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe puris_magnetic_thunderbolt.tsv -src <오리지널 폴더>/퓨리스 -out Assets/ult_puris -gout <렌더 폴더> -dist 1 -at 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
+python compare_frames.py f1 <렌더 폴더> 11.2 11.367 <출력.jpg> 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
+uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_puris puris_magnetic_thunderbolt.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것
 
-- 확인: 정적 검사 `-k puris` 3개 통과. 0.7~4.233초의 36개 시각을 미리보기로 그려 영상과 비교. 0.70초에는 아무것도 없고 4.233초에는 모두 사라짐.
-- 화면을 48×27칸으로 나눈 색 차이(0~255 기준, 인물 자리 제외)는 구체가 떠 있는 0.9~2.57초가 32.4에서 33.7, 나머지 구간이 24.2에서 23.2로 검토 전과 거의 같습니다. 번개와 얼룩의 자리가 무작위라 이 숫자는 모양이 닮은 정도를 잘 보여 주지 못합니다. 검토에서 나아진 것은 모양, 시각, 빠진 층입니다.
+- 확인: 정적 검사 `-k puris` 3개 통과. 0.8~1.1초는 한 프레임씩 모두 봄(구체 테두리가 끊기지 않음). 비교 그림의 14개 시각과 1.0, 1.6, 2.2, 3.033, 3.267초를 영상과 나란히 놓고 봄. 0.70초에는 아무것도 없고 4.233초에는 모두 사라짐.
+- 0.733~4.13초를 0.1초 간격으로 영상과 비교(32x18로 줄여 계산): 평균 색 차이는 겹 수를 줄이기 전 25.3, 지금 26.2(0~255 기준)로 거의 같습니다. 번개와 얼룩의 자리가 무작위라 이 숫자는 모양이 닮은 정도를 잘 보여 주지 못합니다. 모양은 나란히 놓은 그림으로 확인했습니다.
 - 카메라를 90도 돌리면 구체, 바닥, 흰 화면은 그대로입니다. 청록 고리와 파란 호는 기준 카메라에 맞춘 자리라 다른 곳에 보입니다.
 - 확인하지 못함: Unity 5.3 빌드, 렌더, 저장된 프리팹 값, 게임 화면. 전장 바닥이 보이는 상태라면 원점을 지나는 큰 층(배경, 구체)의 아래쪽이 바닥에 가려질 수 있습니다.
 
 ## 7. 남은 차이
 
 - 구체 겉면. 영상은 구 메시에 무늬가 흘러 줄기가 이어지는데, 여기서는 짧은 입자라 줄기가 토막 나고 프레임마다 흰 덩어리의 모양이 크게 바뀝니다. 1.6초처럼 가운데가 빌 때도 있습니다.
-- 구체 테두리가 영상보다 굵고 여러 겹입니다. 3.067초의 마지막 윤곽도 영상은 가는 선입니다.
+- 구체 테두리가 영상보다 조금 굵습니다. 3.067초의 마지막 윤곽도 영상은 가는 선입니다.
 - 2.967초에 구체 안이 영상보다 더 하얗습니다. 영상에서는 회색 안개 속에 무늬가 보입니다.
 - 여는 구체(0.733초)의 줄기가 영상보다 약하고 번개 무늬가 더 보입니다.
+- 1.0초 무렵 화면 오른쪽 배경이 영상은 보랏빛 파랑인데 여기서는 거의 검습니다.
 - 2.633초 바깥이 영상은 회색인데 여기서는 푸릅니다.
+- 3.03~3.07초에 화면 오른쪽의 보랏빛 안개가 영상보다 옅습니다.
 - 3.2~3.5초에 영상 카메라가 흔들리고 확대되는 움직임은 넣지 않았습니다.
