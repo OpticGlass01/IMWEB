@@ -18,7 +18,7 @@
 | `battle_fx/motion_clips.tsv` | 원본 동작 클립 99개 |
 | `battle_fx/textures.tsv`, `texture_siblings.jpg` | 색만 다른 텍스처 가족 |
 | `atlas/` | 텍스처 전체를 이름과 함께 모은 그림 3장 |
-| `evidence/` | 코드·데이터 근거와 검증에서 고친 점 |
+| `evidence/` | 코드·데이터 근거와 검증에서 고친 점: `weapon.md` 무기와 이펙트 생성, `skill.md` 움직임과 상태, `data.md` 파티클 데이터와 색 자식, `motion.md` 메시 동작 |
 | `MANIFEST.json`, `SHA256SUMS.txt` | 파일 목록과 합계. 압축을 푼 폴더에서 `sha256sum -c SHA256SUMS.txt` |
 
 ## 들어 있지 않은 것
