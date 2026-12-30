@@ -13,3 +13,5 @@ baseline/backup_20261121_twinfire/device/effects filter=lfs diff=lfs merge=lfs -
 baseline/backup_20261121_twinfire/device/suit_1184 filter=lfs diff=lfs merge=lfs -text
 baseline/backup_20261121_twinfire/bundles/AssetBundlesAndroid filter=lfs diff=lfs merge=lfs -text
 *.testbundle filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+battle_fx_deploy/SHA256SUMS.txt text eol=lf

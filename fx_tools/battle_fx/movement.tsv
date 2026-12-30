@@ -1,0 +1,25 @@
+움직임	클래스	순서	누가	하는 일	시간(초, 1배속)	속도(유닛/초)	ease	높이(유닛)	이펙트	근거
+돌진	Dash	1	시전자	suit_move, 소닉붐 1회, 돌진 불꽃 켬, 대상 칸까지 직진	거리/15 (3칸 0.20)	15	linear	0	dash_ally|enemy_sonic_boom, dash_ally|enemy_booster	CEBattleSkillDash.cs:38-82
+돌진	Dash	2	대상	피해, effect_hit, 1유닛 튀어 오름(빗나가도)	1.2		spring	1	effect_hit	CEBattleSkillDash.cs:92-112
+돌진	Dash	3	시전자	suit_idle, 대상 바로 앞 칸으로 돌아옴	1칸 0.41 (계산)	7	easeOutQuad	0.5	돌진 불꽃 끔	CEBattleSkillDash.cs:146-185
+도약	LeapAttack	1	시전자	suit_skill_ready	0.5			0	effect_ready 3초, 발밑	CEBattleSkillLeapAttack.cs:61-67
+도약	LeapAttack	2	시전자	수직으로 오름	1.0	5	easeOutExpo	5		CEBattleSkillLeapAttack.cs:69-81
+도약	LeapAttack	3	시전자	꼭대기에서 suit_skill_action	0.5			5	effect_action 3초, 몸 중심	CEBattleSkillLeapAttack.cs:86-92
+도약	LeapAttack	4	시전자	대상으로 내리꽂음, 피해	3칸 0.58 (계산)	10	easeInExpo	5→0	소닉붐, 돌진 불꽃, effect_hit	CEBattleSkillLeapAttack.cs:93-188
+도약	LeapAttack	5	시전자	옆 칸으로 내려섬, suit_idle	0.7		easeInOutQuart	0		CEBattleSkillLeapAttack.cs:200-224
+넉백	KnockBack	1	대상	무기 마지막 타격 뒤 밀림(최대 5칸, 막힌 칸에서 멈춤)	거리/10 (5칸 0.50)	10	easeOutQuad	0		CEBattleSkillKnockBack.cs:179-191
+넉백	KnockBack	2	길에 있던 적	대상이 1유닛 안에 오면 함께 밀림		15	easeOutQuad	0		CEBattleSkillKnockBack.cs:202-215
+넉백	KnockBack	3	대상	멈춘 순간 피해, effect_hit					effect_hit 3초 (밀 칸이 0이면 없음)	CEBattleSkillKnockBack.cs:349-372
+넉백	KnockBack	4	대상, 길의 적	길에 있던 적 수만큼 앞 칸으로 되튐	1칸 0.36 (계산)	6	easeOutQuint	약 거리/3		CEBattleSkillKnockBack.cs:374-449
+당기기	Pull	1	둘레 적	대상 위치로 빨려 듦	1.1		easeInExpo	0	effect_hit이 먼저 대상에	CEBattleSkillPull.cs:95-172
+당기기	Pull	2	둘레 적	피해 뒤 대상 둘레 빈 칸으로 흩어짐	0.5		easeOutElastic	0.2		CEBattleSkillPull.cs:188-248
+갈고리	Hook	1	범위의 적	시전자 바로 앞 칸으로 끌려옴	0.3		easeOutExpo	0		CEBattleSkillHook.cs:92-170
+갈고리	Hook	2	범위의 적	피해 뒤 각자 칸으로	0.5		easeOutExpo	0.2	effect_hit은 첫 번째 적만	CEBattleSkillHook.cs:182-241
+순간이동	Teleport	1	시전자	출발 이펙트 뒤 모델 끔	0.5			0	effect_action	CEBattleSkillTeleport.cs:46-49
+순간이동	Teleport	2	시전자	새 칸에 나타남, suit_appear				0	effect_hit 5초, 크기 = 기체 크기/0.7	CEBattleSkillTeleport.cs:50-63
+샤워	Shower	1	없음	suit_ability_ready, 연출 프리팹을 시전자 자리에 놓음	m_ApplyTime (기본 0.5)				effect_projectile, 크기 1	CEBattleSkillShower.cs:40-60
+샤워	Shower	2	없음	suit_ability_action, 대상 칸에 명중 이펙트	0.4				effect_hit 1회	CEBattleSkillShower.cs:69-73
+샤워	Shower	3	없음	적마다 차례로 피해	0.2 간격, 끝에 0.5					CEBattleSkillShower.cs:74-83
+연쇄	Collateral	1	없음	보통 타격					effect_hit	CEBattleSkillCollateral.cs:75-76
+연쇄	Collateral	2	없음	둘레 피해, 배율 value_1+value_2	1.0 뒤, 끝에 0.5				effect_1 (조건이 틀려도 나옴)	CEBattleSkillCollateral.cs:82-130
+이동	NaviUnit	1	기체	suit_move, 부스터 켬	거리/속도	(0.1×칸+1)×8	linear	0	booster_ally|enemy	NaviUnit.cs:205-310

@@ -1,0 +1,22 @@
+무기	필드	코드 기본값	원본 프리팹 값	뜻
+Laser	m_TimeDelay	0	프리팹 없음	기다림(초)
+Laser	m_TimeReach	0.1	프리팹 없음	길이 0 → 끝(초)
+Laser	m_TimeScale	0.5	프리팹 없음	굵기 m_StartThickness → 1(초)
+Laser	m_TimeProceed	1	프리팹 없음	굵기 유지, 끝에 피해 1회(초)
+Laser	m_TimeUnActive	0.5	프리팹 없음	굵기 1 → 0(초)
+Laser	m_StartThickness	0.2	프리팹 없음	뻗을 때 굵기
+Laser	m_NoiseMin / m_NoiseMax	0 / 0	프리팹 없음	뻗기, 굵어지기, 유지 동안의 굵기 떨림(사라질 때는 없음)
+Laser	m_BaseDistance / m_ScaleRate	1 / 1	프리팹 없음	길이 = m_ScaleRate × 10 / m_BaseDistance
+Missile	m_FireCount	1	프리팹 없음	발사점 하나, 표적 하나당 발수
+Missile	m_FireProceedTime	1	프리팹 없음	전체 발사 시간, 간격 = 이 값 / 발수(초)
+Missile	m_FireAngleRandomX / Y	1 / 1	프리팹 없음	좌우 / 위아래로 벌어짐
+Missile	m_FireStrength	1	프리팹 없음	꺾이기 전까지 거리(표적 거리의 절반이 한계)
+Missile	m_Speed	1	프리팹 없음	속도(유닛/초)
+Bullet	m_FireCount	1	784: 10	발사점 하나당 발수
+Bullet	m_FireProceedTime	1	784: 1.5	전체 발사 시간(초)
+Bullet	m_FireThickness	1	784: 0	다발의 반폭(나란한 직선, ±값이라 전체 폭은 2배)
+Bullet	m_Speed	10	784: 40	속도(유닛/초)
+Melee	m_AttackDamageTime		204: 0, 1.0 / 306: 0, 0.3, 0.74, 1.3 / 708: 0, 0.3, 1.0	타격 시각(초). 마지막 값은 끝나는 시각
+Melee	m_MoveSpeed	0	모두 0	0보다 크면 첫 타격 때 그림을 켜고 앞으로 날림
+Buff	m_ApplyTime	0.5	프리팹 없음	적용 시각(초)
+Buff	m_VictimTarget	false	프리팹 없음	대상 위치에 놓을지

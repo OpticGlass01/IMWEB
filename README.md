@@ -2,6 +2,16 @@
 
 When Creating Particle Effect, Refer this (https://www.youtube.com/watch?v=LOWUyonNZF8&list=PLmlRww_SJue4hv5DgojJRaQTW1Jyx_qgt) and align Each Source_trove index character name fits with youtube video name.
 
+## Battle effects (basic attacks and suit skills)
+
+Reference for rebuilding lasers, missiles, bullets, melee, buffs, dashes, leaps, knockbacks and pulls, measured from gameplay videos and read from the original 1.1.7 APK. No prefabs yet. Written in Korean.
+
+| What | Where |
+|---|---|
+| Guide: structure, base effects and colour children, timing, mesh motion, enemies and bosses | [fx_tools/BATTLE_FX_GUIDE.md](fx_tools/BATTLE_FX_GUIDE.md) |
+| Tables (skills, layers, movement, clips, textures) and scene pictures | [fx_tools/battle_fx/](fx_tools/battle_fx/) |
+| Zip of the guide and tables with the original textures and the evidence notes (Git LFS). Scene pictures are only in `fx_tools/battle_fx/` | [battle_fx_deploy/](battle_fx_deploy/) |
+
 ## Skill 4 effects
 
 | What | Where |
