@@ -82,7 +82,7 @@ Recipes and textures only. **The prefabs are not built yet:** that needs a PC wi
 - Screen layers are measured at the camera distance used for the comparison, over every frame at 30 fps. A closer camera covers more (에이프릴 15.8, 아이린 12.8, 데비 12.5 at distance 1).
 - Textures are in `unity53_shell/Assets/ult_<airin, neiz, debi, anna, april>/`. Copy that folder into the Unity project before the build; the borrowed textures are in it.
 
-### Wave 3: 아키, 큐비, 메이디, 율리아, 마요
+### Wave 3: 아키, 큐비, 메이디, 율리아, 마요, 리타, 라시스, 카나, 로디, 카루
 
 Recipes and textures only, made the same way as Wave 2. **The prefabs are not built yet** (Unity 5.3.3p3 needed). In the pictures the video is on the left and `preview_recipe.py` (an approximate render, not Unity) on the right.
 
@@ -93,9 +93,14 @@ Recipes and textures only, made the same way as Wave 2. **The prefabs are not bu
 | 메이디 "클린업" ([video](https://www.youtube.com/watch?v=mqQNe0GRdQ0)) | [108 rows](fx_tools/recipe/maydi_clean_up.tsv) | `clean_up`, `clean_up_hit` | 4.64 s / 3.73 s | 13.0 | [process](fx_tools/recipe/PROCESS_maydi_clean_up.md), [picture](fx_tools/recipe/maydi_compare.jpg) |
 | 율리아 "에시드 붐" ([video](https://www.youtube.com/watch?v=PMj6-tmgHDY)) | [41 rows](fx_tools/recipe/yulia_acid_boom.tsv) | `acid_boom_hit` | 7.0 s / 4.33 s | 14.3 | [process](fx_tools/recipe/PROCESS_yulia_acid_boom.md), [picture](fx_tools/recipe/yulia_compare.jpg) |
 | 마요 "레드 스핀" ([video](https://www.youtube.com/watch?v=Iy0Z2GzT1_E)) | [41 rows](fx_tools/recipe/mayo_red_spin.tsv) | `red_spin`, `red_spin_hit` | 5.53 s / 4.65 s | 17.5 | [process](fx_tools/recipe/PROCESS_mayo_red_spin.md), [picture](fx_tools/recipe/mayo_compare.jpg) |
+| 리타 "아이스 크래쉬" ([video](https://www.youtube.com/watch?v=ypMxLMLtucQ)) | [108 rows](fx_tools/recipe/rita_ice_crash.tsv) | `ice_crash_hit` | 5.07 s / 3.83 s | 12.4 | [process](fx_tools/recipe/PROCESS_rita_ice_crash.md), [picture](fx_tools/recipe/rita_compare.jpg) |
+| 라시스 "슈팅 스타" ([video](https://www.youtube.com/watch?v=9FbSt0AxFzs)) | [109 rows](fx_tools/recipe/rasis_shooting_star.tsv) | `shooting_star`, `shooting_star_hit` | 6.2 s / 5.23 s | 6.2 | [process](fx_tools/recipe/PROCESS_rasis_shooting_star.md), [picture](fx_tools/recipe/rasis_compare.jpg) |
+| 카나 "나이트메어" ([video](https://www.youtube.com/watch?v=jrA5CzAnNFY)) | [99 rows](fx_tools/recipe/kana_nightmare.tsv) | `nightmare_hit` | 3.83 s / 3.00 s | 15.5 | [process](fx_tools/recipe/PROCESS_kana_nightmare.md), [picture](fx_tools/recipe/kana_compare.jpg) |
+| 로디 "사운드 웨이브" ([video](https://www.youtube.com/watch?v=sE9BMWNVwtQ)) | [82 rows](fx_tools/recipe/rodi_sound_wave.tsv) | `sound_wave_hit` | 7.47 s / 6.32 s | 11.2 | [process](fx_tools/recipe/PROCESS_rodi_sound_wave.md), [picture](fx_tools/recipe/rodi_compare.jpg) |
+| 카루 "백본" ([video](https://www.youtube.com/watch?v=vAiLuYLdHcw)) | [64 rows](fx_tools/recipe/karu_backbone.tsv) | `backbone`, `backbone_hit` | 5.27 s / 4.53 s | 11.4 | [process](fx_tools/recipe/PROCESS_karu_backbone.md), [picture](fx_tools/recipe/karu_compare.jpg) |
 
 - Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
-- Textures are in `unity53_shell/Assets/ult_<aki, qubi, maydi, yulia, mayo>/`. Copy that folder into the Unity project before the build.
+- Textures are in `unity53_shell/Assets/ult_<aki, qubi, maydi, yulia, mayo, rita, rasis, kana, rodi, karu>/`. Copy that folder into the Unity project before the build.
 
 ### Status
 
