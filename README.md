@@ -102,6 +102,21 @@ Recipes and textures only, made the same way as Wave 2. **The prefabs are not bu
 - Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
 - Textures are in `unity53_shell/Assets/ult_<aki, qubi, maydi, yulia, mayo, rita, rasis, kana, rodi, karu>/`. Copy that folder into the Unity project before the build.
 
+### Wave 4: 플로렌스, 라헬, 오필리아, 마들렌, 크루아
+
+Recipes and textures only, made the same way as Waves 2 and 3. **The prefabs are not built yet** (Unity 5.3.3p3 needed). In the pictures the video is on the left and `preview_recipe.py` (an approximate render, not Unity) on the right.
+
+| Pixie, skill, video | Recipe | Prefabs to build | Ends / damage number | Most screen layers at once | Process and picture |
+|---|---|---|---|---|---|
+| 플로렌스 "윙 오브 엔젤" ([video](https://www.youtube.com/watch?v=G_3uJWw5KJU)) | [35 rows](fx_tools/recipe/florence_wing_of_angel.tsv) | `wing_of_angel`, `wing_of_angel_hit` | 7.40 s / 4.83 s (heal) | 8.1 | [process](fx_tools/recipe/PROCESS_florence_wing_of_angel.md), [picture](fx_tools/recipe/florence_compare.jpg) |
+| 라헬 "에어 레이드" ([video](https://www.youtube.com/watch?v=nR65y2ehs0c)) | [110 rows](fx_tools/recipe/rahel_air_raid.tsv) | `air_raid`, `air_raid_hit`, `air_raid_ship` | 6.48 s / 5.57 s | 4.7 | [process](fx_tools/recipe/PROCESS_rahel_air_raid.md), [picture](fx_tools/recipe/rahel_compare.jpg) |
+| 오필리아 "언리미트네스" ([video](https://www.youtube.com/watch?v=43T8onumLfo)) | [29 rows](fx_tools/recipe/ophelia_unlimitness.tsv) | `unlimitness`, `unlimitness_hit` | 5.93 s / 4.43 s (buff) | 13.0 | [process](fx_tools/recipe/PROCESS_ophelia_unlimitness.md), [picture](fx_tools/recipe/ophelia_compare.jpg) |
+| 마들렌 "아스가르드 어택" ([video](https://www.youtube.com/watch?v=-iJdusfuHO4)) | [110 rows](fx_tools/recipe/madeleine_asgard_attack.tsv) | `asgard_attack`, `asgard_attack_hit`, `asgard_attack_ship` | 8.46 s / 7.37 s | 10.8 | [process](fx_tools/recipe/PROCESS_madeleine_asgard_attack.md), [picture](fx_tools/recipe/madeleine_compare.jpg) |
+| 크루아 "오버드라이브" ([video](https://www.youtube.com/watch?v=W3_I6fEosDs)) | [62 rows](fx_tools/recipe/crua_overdrive.tsv) | `overdrive_hit` | 5.55 s / 4.03 s (buff) | 15.5 | [process](fx_tools/recipe/PROCESS_crua_overdrive.md), [picture](fx_tools/recipe/crua_compare.jpg) |
+
+- Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
+- Textures are in `unity53_shell/Assets/ult_<florence, rahel, ophelia, madeleine, crua>/`. Copy that folder into the Unity project before the build.
+
 ### Status
 
-Everything here is the look only. 레아스, 에밀리 and Wave 1 are saved prefabs; Waves 2 and 3 still have to be built in Unity 5.3. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+Everything here is the look only. 레아스, 에밀리 and Wave 1 are saved prefabs; Waves 2, 3 and 4 still have to be built in Unity 5.3. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
