@@ -102,7 +102,7 @@ Recipes and textures only, made the same way as Wave 2. **The prefabs are not bu
 - Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
 - Textures are in `unity53_shell/Assets/ult_<aki, qubi, maydi, yulia, mayo, rita, rasis, kana, rodi, karu>/`. Copy that folder into the Unity project before the build.
 
-### Wave 4: 플로렌스, 라헬, 오필리아, 마들렌, 크루아
+### Wave 4: 플로렌스, 라헬, 오필리아, 마들렌, 크루아, 하츠네미쿠, 브리, 노엘, 루시, 로시난테, 라일라, 아미
 
 Recipes and textures only, made the same way as Waves 2 and 3. **The prefabs are not built yet** (Unity 5.3.3p3 needed). In the pictures the video is on the left and `preview_recipe.py` (an approximate render, not Unity) on the right.
 
@@ -113,9 +113,16 @@ Recipes and textures only, made the same way as Waves 2 and 3. **The prefabs are
 | 오필리아 "언리미트네스" ([video](https://www.youtube.com/watch?v=43T8onumLfo)) | [29 rows](fx_tools/recipe/ophelia_unlimitness.tsv) | `unlimitness`, `unlimitness_hit` | 5.93 s / 4.43 s (buff) | 13.0 | [process](fx_tools/recipe/PROCESS_ophelia_unlimitness.md), [picture](fx_tools/recipe/ophelia_compare.jpg) |
 | 마들렌 "아스가르드 어택" ([video](https://www.youtube.com/watch?v=-iJdusfuHO4)) | [110 rows](fx_tools/recipe/madeleine_asgard_attack.tsv) | `asgard_attack`, `asgard_attack_hit`, `asgard_attack_ship` | 8.46 s / 7.37 s | 10.8 | [process](fx_tools/recipe/PROCESS_madeleine_asgard_attack.md), [picture](fx_tools/recipe/madeleine_compare.jpg) |
 | 크루아 "오버드라이브" ([video](https://www.youtube.com/watch?v=W3_I6fEosDs)) | [62 rows](fx_tools/recipe/crua_overdrive.tsv) | `overdrive_hit` | 5.55 s / 4.03 s (buff) | 15.5 | [process](fx_tools/recipe/PROCESS_crua_overdrive.md), [picture](fx_tools/recipe/crua_compare.jpg) |
+| 하츠네미쿠 "퓨어 보이스" ([video](https://www.youtube.com/watch?v=ywyh-lS8z6w)) | [110 rows](fx_tools/recipe/miku_pure_voice.tsv) | `pure_voice`, `pure_voice_hit`, `pure_voice_speaker` | 8.27 s / 5.60 s (heal) | 7.0 | [process](fx_tools/recipe/PROCESS_miku_pure_voice.md), [picture](fx_tools/recipe/miku_compare.jpg) |
+| 브리 "크림슨 카니발" ([video](https://www.youtube.com/watch?v=KJsy_vHRNig)) | [108 rows](fx_tools/recipe/bri_crimson_carnival.tsv) | `crimson_carnival`, `crimson_carnival_hit` | 7.17 s / 5.43 s | 13.9 | [process](fx_tools/recipe/PROCESS_bri_crimson_carnival.md), [picture](fx_tools/recipe/bri_compare.jpg) |
+| 노엘 "리버스 크로니클" ([video](https://www.youtube.com/watch?v=UFRn4EvGyWo)) | [61 rows](fx_tools/recipe/noel_reverse_chronicle.tsv) | `reverse_chronicle`, `reverse_chronicle_hit` | 4.90 s / 5.43 s (heal) | 11.8 | [process](fx_tools/recipe/PROCESS_noel_reverse_chronicle.md), [picture](fx_tools/recipe/noel_compare.jpg) |
+| 루시 "사바스 서클" ([video](https://www.youtube.com/watch?v=rUDnzat-3rk)) | [110 rows](fx_tools/recipe/lucy_sabbath_circle.tsv) | `sabbath_circle_hit` | 6.40 s / 5.43 s | 11.4 | [process](fx_tools/recipe/PROCESS_lucy_sabbath_circle.md), [picture](fx_tools/recipe/lucy_compare.jpg) |
+| 로시난테 "피어싱 소드" ([video](https://www.youtube.com/watch?v=RzMibmPwGn8)) | [110 rows](fx_tools/recipe/rocinante_piercing_sword.tsv) | `piercing_sword`, `piercing_sword_hit` | 6.27 s / 5.10 s | 8.5 | [process](fx_tools/recipe/PROCESS_rocinante_piercing_sword.md), [picture](fx_tools/recipe/rocinante_compare.jpg) |
+| 라일라 "히다야트" ([video](https://www.youtube.com/watch?v=0wNkDxhhSLs)) | [62 rows](fx_tools/recipe/laila_hidayat.tsv) | `hidayat`, `hidayat_hit` | 7.47 s / 6.7 s (buff) | 10.5 | [process](fx_tools/recipe/PROCESS_laila_hidayat.md), [picture](fx_tools/recipe/laila_compare.jpg) |
+| 아미 "하울링 볼케이노" ([video](https://www.youtube.com/watch?v=uJ6RWvyYqtw)) | [109 rows](fx_tools/recipe/ami_howling_volcano.tsv) | `howling_volcano`, `howling_volcano_ground`, `howling_volcano_hit` | 6.2 s / 5.37 s | 10.6 | [process](fx_tools/recipe/PROCESS_ami_howling_volcano.md), [picture](fx_tools/recipe/ami_compare.jpg) |
 
 - Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
-- Textures are in `unity53_shell/Assets/ult_<florence, rahel, ophelia, madeleine, crua>/`. Copy that folder into the Unity project before the build.
+- Textures are in `unity53_shell/Assets/ult_<florence, rahel, ophelia, madeleine, crua, miku, bri, noel, lucy, rocinante, laila, ami>/`. Copy that folder into the Unity project before the build.
 
 ### Status
 

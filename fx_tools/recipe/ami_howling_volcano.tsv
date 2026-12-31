@@ -1,0 +1,116 @@
+# 아미(10027) 하울링 볼케이노 / 영상 https://www.youtube.com/watch?v=uJ6RWvyYqtw (아미 본인 영상)
+# 0초 = 영상 9.567초(컷신이 끝나고 어두운 전투 화면이 처음 보이는 프레임). 비교 카메라 --dist 1.5
+# howling_volcano = 시전자 자리(원점), howling_volcano_hit = 표적 하나
+# howling_volcano_ground = 금, 벽, 앞쪽 바닥. 원본 3D 메시를 대신하는 임시 판이며 나중에 이 프리팹만 바꾼다.
+#   게임은 시전/피격 프리팹만 띄우므로 howling_volcano의 자식(위치와 회전 0)으로 넣어야 보인다.
+# borrow: defualt_round=라비
+prefab	layer	texture	blend	sheet	render	pos	rot	delay	dur	life	speed	size	spin0	color	rate	burst	shape	alpha	grow	fly	color_life	gravity	space
+howling_volcano	haze_base	glow_ball2_grey	add	-	Billboard	-1.133,0.435,-1.133	0,0,0	1.030	0.1	1.15	0	40	0	62,30,3,255	0	0:1	-	0:0 12:0.8 25:1 85:1 100:0	-	-	-	-	-
+howling_volcano	haze	Real_Smoke_VFX	add	-	Billboard	0.208,1.287,0.208	40,225,0	1.030	0.1	1.1	0	13..18	0..360	26,14,4,255	0	0:4	Box:18,8,1	0:0 20:1 80:1 100:0	-	-	-	-	-
+howling_volcano	haze_olive	smoke06	add	-	Billboard	-6.271,-0.595,7.074	0,0,0	1.030	0.1	0.85	0	13	0	62,54,34,255	0	0:1	-	0:0 30:0.7 75:1 100:0	-	-	-	-	-
+howling_volcano_ground	crack_a	defualt_round	alpha	4x4:6	Stretch:4.792	1.49,0,-2.872	7.876,128.334,0	0.803	0.1	0.85	0.01	0.1963	0	235,145,10,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_b	defualt_round	alpha	4x4:6	Stretch:4.743	2.202,0,0.314	-14.019,-57.093,0	0.803	0.1	0.85	0.01	0.1512	0	205,105,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_c	defualt_round	alpha	4x4:6	Stretch:8.658	3.626,0,1.235	49.545,34.746,0	0.803	0.1	0.85	0.01	0.1174	0	225,130,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_d	defualt_round	alpha	4x4:6	Stretch:3.913	-0.185,0,0.938	-20.034,152.817,0	0.803	0.1	0.85	0.01	0.2119	0	150,75,15,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_e	defualt_round	alpha	4x4:6	Stretch:7.297	0.502,0,2.832	-17.455,150.298,0	0.803	0.1	0.85	0.01	0.1722	0	220,125,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_f	defualt_round	alpha	4x4:6	Stretch:1.859	-2.635,0,3.712	49.95,48.424,0	0.803	0.1	0.85	0.01	0.3674	0	240,145,10,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_g	defualt_round	alpha	4x4:6	Stretch:2.286	-4.286,0,4.372	-19.58,152.365,0	0.803	0.1	0.85	0.01	0.4854	0	252,215,10,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_h	defualt_round	alpha	4x4:6	Stretch:5.217	-4.591,0,6.858	-20.034,152.817,0	0.803	0.1	0.85	0.01	0.1523	0	190,100,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_i	defualt_round	alpha	4x4:6	Stretch:16.22	-3.589,0,8.914	39.597,-1.045,0	0.803	0.1	0.85	0.01	0.09257	0	242,190,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_j	defualt_round	alpha	4x4:6	Stretch:7.091	-3.602,0,8.885	-22.218,155.043,0	0.803	0.1	0.85	0.01	0.139	0	190,100,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_k	defualt_round	alpha	4x4:6	Stretch:20.43	-1.941,0,11.075	45.1,12.357,0	0.803	0.1	0.85	0.01	0.09163	0	242,195,20,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano_ground	crack_n	defualt_round	alpha	4x4:6	Stretch:27.61	-9.861,0,-4.31	3.977,131.656,0	0.803	0.1	0.85	0.01	0.07476	0	190,125,15,255	0	0:1	-	0:1 18:1 19:0 25:0 26:1 100:1	-	-	-	-	-
+howling_volcano	steam_a	smoke06	add	-	Billboard	-1.088,0,-1.169	-90,0,0	1.090	0.6	0.45..0.6	17..24	1.7..2.7	0..360	255,238,210,255..170,150,125,255	38	-	Cone:0.12,3	0:0 12:0.7 70:0.5 100:0	0:0.6 100:1.3	-	-	-	-
+howling_volcano	steam_b	smoke06	add	-	Billboard	10.94,0,-0.083	-90,0,0	1.130	0.6	0.45..0.6	17..24	1.955..3.105	0..360	255,238,210,255..170,150,125,255	38	-	Cone:0.12,3	0:0 12:0.7 70:0.5 100:0	0:0.6 100:1.3	-	-	-	-
+howling_volcano	steam_c	smoke06	add	-	Billboard	-12.662,0,-0.865	-90,0,0	1.330	0.55	0.45..0.6	17..24	1.36..2.16	0..360	255,238,210,255..170,150,125,255	38	-	Cone:0.12,3	0:0 12:0.7 70:0.5 100:0	0:0.6 100:1.3	-	-	-	-
+howling_volcano	fire_base	glow_ball2_grey	add	-	Billboard	-3.544,1.176,-1.447	0,0,0	1.960	0.1	2.9	0	46	0	255,255,255,255	0	0:2	-	0:0.4 5:1 100:1	-	-	0:170,62,0 8:200,82,1 55:215,92,2 100:235,110,4	-	-
+howling_volcano	fire_first	Real_Smoke_VFX	add	-	Billboard	-2.677,3.037,-2.677	40,225,0	1.740	0.3	0.6	0	6.5..8.5	0..360	255,105,0,255	26	0:3	Box:6,8,1	0:0 25:0.75 75:0.75 100:0	-	-	-	-	-
+howling_volcano	fire_wall	Real_Smoke_VFX	add	-	Billboard	-3.956,2.344,-1.497	40,225,0	1.950	2.3	0.6..0.9	0	5..9	0..360	255,130,0,255..150,62,0,255	16	0:9	Box:24,9,1	0:0 15:0.75 75:0.75 100:0	-	-	-	-	-
+howling_volcano	fire_low_l	smoke06	add	-	Billboard	10.873,0,0.125	-90,0,0	1.680	2.7	0.4..0.6	3..5	2.6..4.2	0	255,120,12,255..235,58,4,255	13	-	Cone:0.6,8	0:0 25:0.8 60:0.6 100:0	-	-	-	-	-
+howling_volcano	fire_low_r	smoke06	add	-	Billboard	-0.05,0,11.048	-90,0,0	1.600	2.7	0.4..0.6	3..5	2.6..4.2	0	255,120,12,255..235,58,4,255	13	-	Cone:0.6,8	0:0 25:0.8 60:0.6 100:0	-	-	-	-	-
+howling_volcano_ground	wall_left_low	defualt_round	alpha	4x4:6	Stretch:1.947	5.918,0,-5.606	48.206,24.831,0	1.655	0.1	2.8	0.01	1.019	0	236,146,10,255	0	0:1	-	-	0:0.75 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_left_mid	defualt_round	alpha	4x4:6	Stretch:1.187	5.059,0,-8.033	48.331,25.528,0	1.655	0.1	2.8	0.01	1.11	0	255,214,50,255	0	0:1	-	-	0:0.75 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_left_top	defualt_round	alpha	4x4:6	Stretch:3.945	4.508,0,-9.573	48.252,25.085,0	1.655	0.1	2.8	0.01	1.168	0	255,240,130,255	0	0:1	-	-	0:0.75 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_left_strip	defualt_round	alpha	4x4:6	Stretch:10.32	6.031,0,-6.001	-4.256,138.58,0	1.655	0.1	2.8	0.01	0.2971	0	245,180,8,255	0	0:1	-	-	0:0.75 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_back	defualt_round	alpha	4x4:6	Stretch:3.548	1.77,0,2.612	50,45,0	1.655	0.1	2.8	0.01	1.478	0	250,200,8,255	0	0:1	-	-	0:0.75 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_spike	defualt_round	alpha	4x4:6	Stretch:6.65	5.13,0,1.701	49.967,42.241,0	1.655	0.1	2.8	0.01	0.7495	0	250,208,8,255	0	0:1	-	-	0:0.88 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_fill_a	defualt_round	alpha	4x4:6	Stretch:1.061	5.857,0,4.275	48.692,27.717,0	1.655	0.1	2.8	0.01	3.495	0	236,160,8,255	0	0:1	-	-	0:0.9 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_fill_b	defualt_round	alpha	4x4:6	Stretch:0.5524	2.635,0,4.045	50,45,0	1.655	0.1	2.8	0.01	4.652	0	255,206,6,255	0	0:1	-	-	0:0.9 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_fill_c	defualt_round	alpha	4x4:6	Stretch:0.5557	0.674,0,8.35	49.837,38.853,0	1.655	0.1	2.8	0.01	5.59	0	240,166,8,255	0	0:1	-	-	0:0.9 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_fill_d	defualt_round	alpha	4x4:6	Stretch:0.9778	-0.341,0,10.824	48.692,62.283,0	1.655	0.1	2.8	0.01	3.294	0	236,156,8,255	0	0:1	-	-	0:0.9 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_1	defualt_round	alpha	4x4:6	Stretch:1.034	9.062,0,2.823	48.692,27.717,0	1.655	0.1	2.8	0.01	1.689	0	240,155,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_2	defualt_round	alpha	4x4:6	Stretch:1.147	8.005,0,3.27	48.692,27.717,0	1.655	0.1	2.8	0.01	1.579	0	246,170,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_3	defualt_round	alpha	4x4:6	Stretch:3.166	7.074,0,4.172	48.692,27.717,0	1.655	0.1	2.8	0.01	1.242	0	250,195,8,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_4	defualt_round	alpha	4x4:6	Stretch:3.585	6.274,0,4.554	48.692,27.717,0	1.655	0.1	2.8	0.01	1.262	0	232,142,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_5	defualt_round	alpha	4x4:6	Stretch:2.713	5.315,0,3.554	49.967,42.217,0	1.655	0.1	2.8	0.01	1.553	0	255,216,4,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_6	defualt_round	alpha	4x4:6	Stretch:1.057	2.929,0,3.802	49.93,40.955,0	1.655	0.1	2.8	0.01	3.191	0	255,222,4,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_7	defualt_round	alpha	4x4:6	Stretch:2.874	3.413,0,5.347	48.692,62.283,0	1.655	0.1	2.8	0.01	1.527	0	240,166,8,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_8	defualt_round	alpha	4x4:6	Stretch:2.088	2.743,0,6.393	48.692,62.283,0	1.655	0.1	2.8	0.01	1.751	0	250,196,8,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_9	defualt_round	alpha	4x4:6	Stretch:2.559	1.488,0,8.169	49.613,35.537,0	1.655	0.1	2.8	0.01	1.426	0	236,152,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_10	defualt_round	alpha	4x4:6	Stretch:2.557	0.087,0,8.738	48.692,27.717,0	1.655	0.1	2.8	0.01	1.4	0	252,205,6,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_11	defualt_round	alpha	4x4:6	Stretch:3.372	0.078,0,8.697	49.936,48.87,0	1.655	0.1	2.8	0.01	1.2	0	255,218,4,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_12	defualt_round	alpha	4x4:6	Stretch:2.657	-0.263,0,9.037	49.212,58.46,0	1.655	0.1	2.8	0.01	1.437	0	240,164,8,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_13	defualt_round	alpha	4x4:6	Stretch:3.153	-0.406,0,9.636	48.692,62.283,0	1.655	0.1	2.8	0.01	1.218	0	230,142,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_14	defualt_round	alpha	4x4:6	Stretch:3.316	-0.232,0,10.377	48.692,62.283,0	1.655	0.1	2.8	0.01	1.138	0	255,214,4,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_15	defualt_round	alpha	4x4:6	Stretch:3.369	-0.024,0,11.077	48.692,62.283,0	1.655	0.1	2.8	0.01	1.062	0	232,146,10,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano_ground	wall_16	defualt_round	alpha	4x4:6	Stretch:3.504	0.755,0,11.873	48.692,62.283,0	1.655	0.1	2.8	0.01	1.104	0	255,214,4,255	0	0:1	-	-	0:0.8 2.4:1 100:1	-	-	-	-
+howling_volcano	pillar_a_glow	Default_Particle	add	3x1:2	Stretch:3.226	2.703,0,2.539	49.996,45.966,0	1.737	0.1	3.113	0.01	8.632	0	255,196,8,255	0	0:1	-	0:0.9 100:0.9	0:0.5 3.8548:1 100:1	-	-	-	-
+howling_volcano	pillar_a_core	Default_Particle	add	3x1:2	Stretch:7.408	2.703,0,2.539	49.996,45.966,0	1.737	0.1	3.113	0.01	3.759	0	255,250,215,255	0	0:2	-	-	0:0.5 3.8548:1 100:1.25	-	-	-	-
+howling_volcano	pillar_b_glow	Default_Particle	add	3x1:2	Stretch:4.12	6.695,0,1.913	49.625,35.678,0	1.970	0.1	2.88	0.01	6.431	0	255,196,8,255	0	0:1	-	0:0.9 100:0.9	0:0.5 4.16667:1 100:1	-	-	-	-
+howling_volcano	pillar_b_core	Default_Particle	add	3x1:2	Stretch:9.46	6.695,0,1.913	49.625,35.678,0	1.970	0.1	2.88	0.01	2.801	0	255,250,215,255	0	0:2	-	-	0:0.5 4.16667:1 100:1.25	-	-	-	-
+howling_volcano	pillar_c_glow	Default_Particle	add	3x1:2	Stretch:3.766	0.868,0,7.23	48.887,60.963,0	1.970	0.1	2.88	0.01	7.071	0	255,196,8,255	0	0:1	-	0:0.9 100:0.9	0:0.5 4.16667:1 100:1	-	-	-	-
+howling_volcano	pillar_c_core	Default_Particle	add	3x1:2	Stretch:8.647	0.868,0,7.23	48.887,60.963,0	1.970	0.1	2.88	0.01	3.079	0	255,250,215,255	0	0:2	-	-	0:0.5 4.16667:1 100:1.25	-	-	-	-
+howling_volcano	pillar_d_glow	Default_Particle	add	3x1:2	Stretch:9.214	5.706,0,-5.733	47.707,22.277,0	2.120	0.1	2.73	0.01	2.575	0	255,196,8,255	0	0:1	-	0:0.9 100:0.9	0:0.5 4.3956:1 100:1	-	-	-	-
+howling_volcano	pillar_d_core	Default_Particle	add	3x1:2	Stretch:11.6	5.706,0,-5.733	47.707,22.277,0	2.120	0.1	2.73	0.01	2.045	0	255,250,215,255	0	0:1	-	-	0:0.5 4.3956:1 100:1.25	-	-	-	-
+howling_volcano	pillar_a_puff	smoke06	add	-	Billboard	1.244,0,1.173	-90,0,0	1.800	2.6	0.35..0.5	16..24	1.3..2.2	0..360	255,235,150,255	16	-	Cone:0.3,3	0:0 15:0.7 100:0.5	-	-	-	-	-
+howling_volcano_ground	floor_1	defualt_round	alpha	4x4:6	Stretch:0.638	9.426,0,2.674	37.352,95.176,0	1.670	0.1	3.21	0.01	1.729	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_2	defualt_round	alpha	4x4:6	Stretch:0.4195	8.936,0,2.32	13.337,123.526,0	1.670	0.1	3.21	0.01	1.787	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_3	defualt_round	alpha	4x4:6	Stretch:0.5928	8.446,0,2.531	4.681,131.06,0	1.670	0.1	3.21	0.01	1.807	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_4	defualt_round	alpha	4x4:6	Stretch:0.1895	6.428,0,2.961	50,45,0	1.670	0.1	3.21	0.01	1.917	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_5	defualt_round	alpha	4x4:6	Stretch:0.6225	7.432,0,2.856	2.97,132.505,0	1.670	0.1	3.21	0.01	1.854	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_6	defualt_round	alpha	4x4:6	Stretch:0.6986	6.182,0,3.789	23.106,114.022,0	1.670	0.1	3.21	0.01	1.876	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_7	defualt_round	alpha	4x4:6	Stretch:0.5368	3.832,0,3.664	50,45,0	1.670	0.1	3.21	0.01	2.048	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_8	defualt_round	alpha	4x4:6	Stretch:0.9767	4.011,0,3.118	22.833,114.312,0	1.670	0.1	3.21	0.01	2.074	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_9	defualt_round	alpha	4x4:6	Stretch:0.5659	2.531,0,2.921	-14.019,147.093,0	1.670	0.1	3.21	0.01	2.19	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_10	defualt_round	alpha	4x4:6	Stretch:0.4203	1.951,0,3.074	-45.229,-167.24,0	1.670	0.1	3.21	0.01	2.22	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_11	defualt_round	alpha	4x4:6	Stretch:0.5666	2.647,0,4.661	-26.181,159.364,0	1.670	0.1	3.21	0.01	2.061	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_12	defualt_round	alpha	4x4:6	Stretch:0.313	2.055,0,6.545	14.931,122.071,0	1.670	0.1	3.21	0.01	1.972	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_13	defualt_round	alpha	4x4:6	Stretch:0.4805	1.959,0,6.195	-21.665,154.47,0	1.670	0.1	3.21	0.01	2.002	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_14	defualt_round	alpha	4x4:6	Stretch:0.393	1.288,0,7.701	15.47,121.572,0	1.670	0.1	3.21	0.01	1.944	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_15	defualt_round	alpha	4x4:6	Stretch:0.3305	0.185,0,8.147	27.615,108.964,0	1.670	0.1	3.21	0.01	1.99	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_16	defualt_round	alpha	4x4:6	Stretch:1.158	0.036,0,7.975	0,135,0	1.670	0.1	3.21	0.01	2.012	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_17	defualt_round	alpha	4x4:6	Stretch:0.4852	-1.47,0,8.89	-35.565,171.867,0	1.670	0.1	3.21	0.01	2.053	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_18	defualt_round	alpha	4x4:6	Stretch:0.4243	-1.033,0,10.012	-22.338,155.169,0	1.670	0.1	3.21	0.01	1.945	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_19	defualt_round	alpha	4x4:6	Stretch:1.201	-1.24,0,10.273	-42.161,-175.552,0	1.670	0.1	3.21	0.01	1.941	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_fill_a	defualt_round	alpha	4x4:6	Stretch:0.59	7.808,0,5.065	50,45,0	1.670	0.1	3.21	0.01	3.527	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_fill_b	defualt_round	alpha	4x4:6	Stretch:1.871	6.125,0,6.748	50,45,0	1.670	0.1	3.21	0.01	2.186	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_fill_c	defualt_round	alpha	4x4:6	Stretch:0.4784	3.319,0,9.553	50,45,0	1.670	0.1	3.21	0.01	6.524	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_a	defualt_round	alpha	4x4:6	Stretch:2.619	3.663,0,4.469	50,45,0	1.670	0.1	3.21	0.01	0.8859	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_b	defualt_round	alpha	4x4:6	Stretch:2.619	3.289,0,5.585	50,45,0	1.670	0.1	3.21	0.01	0.8632	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_c	defualt_round	alpha	4x4:6	Stretch:2.619	3.049,0,7.55	50,45,0	1.670	0.1	3.21	0.01	0.8103	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_d	defualt_round	alpha	4x4:6	Stretch:2.619	1.452,0,8.825	50,45,0	1.670	0.1	3.21	0.01	0.8202	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_e	defualt_round	alpha	4x4:6	Stretch:2.619	-0.047,0,10.353	50,45,0	1.670	0.1	3.21	0.01	0.8193	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_f	defualt_round	alpha	4x4:6	Stretch:2.619	8.2,0,4.027	50,45,0	1.670	0.1	3.21	0.01	0.7603	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_g	defualt_round	alpha	4x4:6	Stretch:2.619	6.143,0,4.994	50,45,0	1.670	0.1	3.21	0.01	0.7938	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_i	defualt_round	alpha	4x4:6	Stretch:2.619	3.491,0,7.166	50,45,0	1.670	0.1	3.21	0.01	0.8085	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_j	defualt_round	alpha	4x4:6	Stretch:2.619	7.432,0,4.795	50,45,0	1.670	0.1	3.21	0.01	0.7603	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_k	defualt_round	alpha	4x4:6	Stretch:2.619	1.961,0,8.753	50,45,0	1.670	0.1	3.21	0.01	0.8068	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano_ground	floor_peak_h	defualt_round	alpha	4x4:6	Stretch:2.619	0.349,0,11.464	50,45,0	1.670	0.1	3.21	0.01	0.7731	0	255,255,255,255	0	0:1	-	-	-	-	0:42,20,3 8:58,30,7 40:78,42,10 100:106,60,18	-	-
+howling_volcano	ember_a	glow_point3_yellow	add	-	Billboard	-1.011,0,8.686	-90,0,0	1.470	0.35	0.35..0.6	2..7	0.35..0.7	0..360	255,220,150,255	70	0:14	Cone:1.5,20	0:1 70:1 100:0	-	-	-	-	-
+howling_volcano	ember_b	glow_point3_yellow	add	-	Billboard	0.948,0,-9.684	-90,0,0	1.460	0.35	0.35..0.6	2..7	0.35..0.7	0..360	255,220,150,255	70	0:14	Cone:1.5,20	0:1 70:1 100:0	-	-	-	-	-
+howling_volcano	ember_c	glow_point3_yellow	add	-	Billboard	9.041,0,1.529	-90,0,0	1.600	0.35	0.35..0.6	2..7	0.35..0.7	0..360	255,220,150,255	70	0:14	Cone:1.5,20	0:1 70:1 100:0	-	-	-	-	-
+howling_volcano	ember_all	glow_point3_yellow	add	-	Billboard	0,0,0	-90,0,0	1.750	2.3	0.5..0.9	4..11	0.3..0.8	0	255,220,150,255	60	-	Box:22,12,1	0:0 10:1 75:1 100:0	-	-	-	-	-
+howling_volcano	rock	defualt_round	alpha	-	Billboard	0,0,0	-90,0,0	1.800	2.4	0.7..1	9..15	0.18..0.42	0..360	62,48,48,255..110,95,88,255	7	-	Cone:4,8	0:1 100:1	-	-	-	-	-
+howling_volcano	fire_drop	Default_Particle	add	-	Stretch:3.2	0,0,0	-90,0,0	2.000	2.0	0.5..0.7	5..9	0.28..0.5	0	255,190,20,255	14	-	Box:18,12,1	0:0 15:0.9 70:0.8 100:0	-	-	-	-	-
+howling_volcano	screen_rise	defualt_round	add	4x4:6	Billboard	4,5.1,4	0,0,0	3.540	0.1	1.35	0	34	0	255,255,255,255	0	0:1	-	-	-	-	0:0,0,0 4.89:90,42,0 12.3:200,80,10 24.67:215,150,8 39.48:225,180,12 54.3:230,220,180 64.15:255,255,255 100:255,255,255	-	-
+howling_volcano	screen_fall	defualt_round	add	4x4:6	Billboard	4,5.1,4	0,0,0	4.870	0.1	0.395	0	34	0	255,255,255,255	0	0:1	-	-	-	-	0:251,250,240 16.96:250,248,206 33.67:250,244,185 42.28:253,220,162 58.99:240,182,128 67.59:182,137,100 75.95:145,108,78 100:88,69,52	-	-
+howling_volcano_hit	burn_flame	shockwave08@90	add	-	Stretch:1	0,1.05,0	0,0,0	4.870	0.1	0.39	0.05	2.9..4.1	0	255,255,255,255	0	0:14	Sphere:0.35	0:0 15:0.9 45:0.6 100:0.36	-	-	0:255,240,150 45:255,170,50 70:225,100,25 100:185,70,14	-	-
+howling_volcano_hit	burn_glow	glow_ball2_grey	add	-	Billboard	0,1,0	0,0,0	4.870	0.1	0.39	0	5.2	0	255,255,255,255	0	0:1	-	-	-	-	0:255,250,190 35:190,110,35 65:50,20,3 100:25,8,0	-	-
+howling_volcano_hit	burn_fire	max_fire_00	add	-	Billboard	0,1,0	0,0,0	4.870	0.1	0.39	0	5..6	0..360	130,82,40,255	0	0:3	Sphere:0.35	0:0 15:1 60:1 100:0.8	-	-	-	-	-
+howling_volcano_hit	blast_flash	Default_Particle	add	-	Billboard	0,1.1,0	0,0,0	5.270	0.1	0.23	0	20	0	255,255,255,255	0	0:2	-	0:1 45:0.8 100:0	-	-	0:255,252,235 40:255,240,150 100:255,170,40	-	-
+howling_volcano_hit	blast_ring	Real_Smoke_VFX	add	-	Billboard	0,1.1,0	0,0,0	5.270	0.1	0.62	0	7.5..10	0..360	255,255,255,255	0	0:6	Sphere:1.1	0:0.9 60:0.7 100:0	0:0.8 100:1.25	-	0:255,215,90 28:150,62,6 42:62,17,1 100:22,4,0	-	-
+howling_volcano_hit	blast_ball	max_bullet_fire_01	add	-	Billboard	0,1.1,0	0,0,0	5.270	0.1	0.5	0	7.5	0	255,255,255,255	0	0:2	-	0:1 30:0.8 55:0.3 100:0	0:1.2 45:1 70:0.6 100:0.3	-	0:255,255,200 100:255,190,60	-	-
+howling_volcano_hit	blast_core	Default_Particle	add	-	Billboard	0,1.1,0	0,0,0	5.270	0.1	0.25	0	6.2	0	255,190,40,255	0	0:1	-	0:1 45:0.9 100:0	-	-	-	-	-
+howling_volcano_hit	blast_glow_end	Default_Particle	add	-	Billboard	0,1.1,0	0,0,0	5.400	0.1	0.68	0	7	0	255,138,24,255	0	0:1	-	0:0 15:1 45:0.85 62:0.45 82:0.15 100:0	0:1.15 35:1 50:0.7 70:0.4 100:0.2	-	-	-	-
+howling_volcano_hit	blast_smoke	smoke06	add	-	Billboard	0,1.2,0	0,0,0	5.600	0.1	0.62	0.2..0.5	4.5..6	0..360	32,31,33,255	0	0:4	Sphere:1.4	0:0 25:1 60:0.8 100:0	-	-	-	-	-
+howling_volcano_hit	blast_spark	Dust01_red_01	add	-	Billboard	0,1,0	0,0,0	5.330	0.1	0.4..0.8	2..5	0.5..0.9	0..360	255,190,90,255	0	0:9	Sphere:1	0:1 60:0.8 100:0	-	-	-	-	-
