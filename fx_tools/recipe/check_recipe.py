@@ -1,5 +1,5 @@
 """저장된 프리팹 검사: 모든 층의 값이 레시피와 같은지, 게이트 상한과 재질이 맞는지, 재질/텍스처/메시 참조가 모두 폴더 안에 있는지. (UnityPy, numpy 필요)
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <Assets/ult_이름 폴더> <레시피.tsv>"""
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <Assets/ult_이름 폴더> <레시피.tsv>"""
 import glob, math, os, re, sys
 import numpy as np
 import UnityPy

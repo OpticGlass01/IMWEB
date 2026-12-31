@@ -157,7 +157,7 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe debi_deadly_kiss.tsv -src <오리지널 폴더>/데비 -out Assets/ult_debi -gout <렌더 폴더> -at 1.1,1.9,2.4,2.767,3.3,3.433,3.633 -dist 1.2
 python compare_frames.py f1 <렌더 폴더> 7.2167 7.217 <출력.jpg> 1.1,1.9,2.4,2.767,3.3,3.433,3.633
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_debi debi_deadly_kiss.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_debi debi_deadly_kiss.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

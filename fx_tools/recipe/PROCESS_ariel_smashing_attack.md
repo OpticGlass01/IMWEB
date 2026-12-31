@@ -139,7 +139,7 @@ ffmpeg -v error -ss 8.0 -t 6.8 -i v.mp4 -vf "fps=30,scale=960:-1" f1/%03d.png   
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe ariel_smashing_attack.tsv -src <오리지널 폴더>/에리얼 -out Assets/ult_ariel -gout <렌더 폴더> -dist 1.39 -at 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6
 python compare_frames.py f1 <렌더 폴더> 8.0 8.4 <출력.jpg> 1.133,1.4,1.867,2.133,2.533,2.8,3.133,3.333,3.867,4.1,4.4,4.633,4.8,5.067,5.3,5.6
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_ariel ariel_smashing_attack.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_ariel ariel_smashing_attack.tsv
 ```
 
 빌린 텍스처 5종은 에리얼 폴더에 없으므로 `unity53_shell/Assets/ult_ariel`을 먼저 사본의 `Assets/ult_ariel`로 복사합니다.

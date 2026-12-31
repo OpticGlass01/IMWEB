@@ -142,7 +142,7 @@ Unity 5.3.3p3 빌드, 렌더, 저장값 검사:
 
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe jini_system_reset.tsv -src <오리지널 폴더>/지니 -out Assets/ult_jini -gout <렌더 폴더> -at 0.833,1.2,2.267,3.5,4.133,4.3,4.367,4.533,5.2,7.0,8.0
-uv run --no-project --python 3.12 --with UnityPy --with numpy python fx_tools/recipe/check_recipe.py <사본>/Assets/ult_jini fx_tools/recipe/jini_system_reset.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python fx_tools/recipe/check_recipe.py <사본>/Assets/ult_jini fx_tools/recipe/jini_system_reset.tsv
 python fx_tools/recipe/compare_frames.py f1 <렌더 폴더> 7.2 7.333 jini_unity.jpg 0.833,1.2,2.267,3.5,4.133,4.3,4.367,4.533,5.2,7.0
 ```
 

@@ -161,7 +161,7 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe airin_milky_way.tsv -src <오리지널 폴더>/아이린 -out Assets/ult_airin -gout <렌더 폴더> -at 1.6,2.133,2.4,3.367,4.2,4.8,5.333 -dist 1.4
 python compare_frames.py f1 <렌더 폴더> 7.13 7.133 <출력.jpg> 1.6,2.133,2.4,3.367,4.2,4.8,5.333
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_airin airin_milky_way.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_airin airin_milky_way.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

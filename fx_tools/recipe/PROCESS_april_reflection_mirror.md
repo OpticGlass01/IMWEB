@@ -135,7 +135,7 @@ python compare_frames.py f1 shots 6.8 6.933 april_compare.jpg 0.733,1.133,1.567,
 MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -k april
 
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe april_reflection_mirror.tsv -src <오리지널 폴더>/에이프릴 -out Assets/ult_april -gout <렌더 폴더> -at 1.133,2.1,3.1,3.467,4.1 -dist 1.62 -place "reflection_mirror_hit=-1.317,3.364,-2.68"
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_april april_reflection_mirror.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_april april_reflection_mirror.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

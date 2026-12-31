@@ -147,7 +147,7 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe rabi_bad_boom.tsv -src <오리지널 폴더>/라비 -out Assets/ult_rabi -gout <렌더 폴더> -at 1.0,2.0,2.433,3.067,3.267 -yaw -90 -place "bad_boom=0,0,-1.85;bad_boom_hit=0,0,3.8"
 python compare_frames.py f1 <렌더 폴더> 6.5 6.7 <출력.jpg> 1.0,2.0,2.433,3.067,3.267
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_rabi rabi_bad_boom.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_rabi rabi_bad_boom.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

@@ -161,7 +161,7 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe neiz_1000t_attack.tsv -src <오리지널 폴더>/네이즈 -out Assets/ult_neiz -gout <렌더 폴더> -at 1.167,1.433,1.633,1.833,1.967,2.167,2.3,2.433 -dist 0.7
 python compare_frames.py f1 <렌더 폴더> 7.4 7.6 <출력.jpg> 1.167,1.433,1.633,1.833,1.967,2.167,2.3,2.433
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_neiz neiz_1000t_attack.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_neiz neiz_1000t_attack.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

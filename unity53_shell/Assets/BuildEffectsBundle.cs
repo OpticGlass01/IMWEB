@@ -212,6 +212,8 @@ public class BuildEffectsBundle
     {
         "Assets/ult_emily/", "Assets/ult_eres/", "Assets/ult_puris/", "Assets/ult_jini/", "Assets/ult_rabi/", "Assets/ult_ariel/",
         "Assets/ult_airin/", "Assets/ult_neiz/", "Assets/ult_debi/", "Assets/ult_anna/", "Assets/ult_april/",
+        "Assets/ult_aki/", "Assets/ult_qubi/", "Assets/ult_maydi/", "Assets/ult_yulia/", "Assets/ult_mayo/",
+        "Assets/ult_rita/", "Assets/ult_rasis/", "Assets/ult_kana/", "Assets/ult_rodi/", "Assets/ult_karu/",
     };
 
     static void SanitizePrefab(string prefabName, string path)

@@ -90,7 +90,7 @@ ffmpeg -ss 26.2 -t 2.8 -i v.mp4 -vf "fps=30,scale=960:-1" f2/%03d.png
 ## 6. 확인 방법과 결과
 
 ```
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_emily emily_long_spear.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_emily emily_long_spear.tsv
 python compare_frames.py f1 <렌더 폴더> 10.2 10.233 emily_compare.jpg 0.8,1.0,1.233,1.5
 ```
 

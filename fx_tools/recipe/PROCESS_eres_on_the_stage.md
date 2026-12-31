@@ -181,7 +181,7 @@ Unity 5.3 빌드와 확인(12-29에 실행함, 결과는 8장). 빌린 텍스처
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe eres_on_the_stage.tsv -src <오리지널 폴더>/에레스 -out Assets/ult_eres -gout <렌더 폴더> -dist 1.23 -at 0.733,1.233,1.767,2.533,2.9,3.433,3.733,3.833,4.167,4.933
 python compare_frames.py f1 <렌더 폴더> 5.9 5.9 <출력.jpg> 0.733,1.233,1.767,2.533,2.9,3.433,3.733,3.833,4.167,4.933
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_eres eres_on_the_stage.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_eres eres_on_the_stage.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

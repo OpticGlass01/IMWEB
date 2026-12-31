@@ -161,7 +161,7 @@ MOE_PIXIE_DIR=<오리지널 폴더> python -m pytest test_skill4_recipes.py -q -
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe anna_mystery_sign.tsv -src <오리지널 폴더>/안나 -out Assets/ult_anna -gout <렌더 폴더> -at 1.233,2.4,3.1,3.2,5.3 -dist 0.83 -yaw 0
 python compare_frames.py f1 <렌더 폴더> 6.533 6.933 <출력.jpg> 1.233,2.4,3.1,3.2,5.3
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_anna anna_mystery_sign.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_anna anna_mystery_sign.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

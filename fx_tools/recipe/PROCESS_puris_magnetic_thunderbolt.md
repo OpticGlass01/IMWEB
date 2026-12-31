@@ -166,7 +166,7 @@ Unity 5.3 명령입니다. 빌더의 `-src`는 폴더 하나만 보므로, 빌�
 ```
 Unity.exe -batchmode -quit -projectPath <사본> -executeMethod SkillFxBuilder.Run -recipe puris_magnetic_thunderbolt.tsv -src <오리지널 폴더>/퓨리스 -out Assets/ult_puris -gout <렌더 폴더> -dist 1 -at 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
 python compare_frames.py f1 <렌더 폴더> 11.2 11.367 <출력.jpg> 0.733,0.8,0.9,1.3,1.9,2.433,2.633,2.7,2.967,3.067,3.133,3.2,3.6,4.0
-uv run --no-project --python 3.12 --with UnityPy --with numpy python check_recipe.py <사본>/Assets/ult_puris puris_magnetic_thunderbolt.tsv
+uv run --no-project --python 3.12 --with "UnityPy==1.25.4" --with numpy python check_recipe.py <사본>/Assets/ult_puris puris_magnetic_thunderbolt.tsv
 ```
 
 ## 6. 확인한 것과 확인하지 못한 것

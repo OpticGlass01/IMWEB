@@ -82,6 +82,21 @@ Recipes and textures only. **The prefabs are not built yet:** that needs a PC wi
 - Screen layers are measured at the camera distance used for the comparison, over every frame at 30 fps. A closer camera covers more (에이프릴 15.8, 아이린 12.8, 데비 12.5 at distance 1).
 - Textures are in `unity53_shell/Assets/ult_<airin, neiz, debi, anna, april>/`. Copy that folder into the Unity project before the build; the borrowed textures are in it.
 
+### Wave 3: 아키, 큐비, 메이디, 율리아, 마요
+
+Recipes and textures only, made the same way as Wave 2. **The prefabs are not built yet** (Unity 5.3.3p3 needed). In the pictures the video is on the left and `preview_recipe.py` (an approximate render, not Unity) on the right.
+
+| Pixie, skill, video | Recipe | Prefabs to build | Ends / damage number | Most screen layers at once | Process and picture |
+|---|---|---|---|---|---|
+| 아키 "데스 크로스" ([video](https://www.youtube.com/watch?v=3lFyPdymY78)) | [62 rows](fx_tools/recipe/aki_death_cross.tsv) | `death_cross`, `death_cross_hit` | 5.32 s / 4.30 s | 14.1 | [process](fx_tools/recipe/PROCESS_aki_death_cross.md), [picture](fx_tools/recipe/aki_compare.jpg) |
+| 큐비 "드레인 소울" ([video](https://www.youtube.com/watch?v=LRxu1XtMkZ4)) | [50 rows](fx_tools/recipe/qubi_drain_soul.tsv) | `drain_soul`, `drain_soul_hit` | 4.67 s / 4.23 s | 12.6 | [process](fx_tools/recipe/PROCESS_qubi_drain_soul.md), [picture](fx_tools/recipe/qubi_compare.jpg) |
+| 메이디 "클린업" ([video](https://www.youtube.com/watch?v=mqQNe0GRdQ0)) | [108 rows](fx_tools/recipe/maydi_clean_up.tsv) | `clean_up`, `clean_up_hit` | 4.64 s / 3.73 s | 13.0 | [process](fx_tools/recipe/PROCESS_maydi_clean_up.md), [picture](fx_tools/recipe/maydi_compare.jpg) |
+| 율리아 "에시드 붐" ([video](https://www.youtube.com/watch?v=PMj6-tmgHDY)) | [41 rows](fx_tools/recipe/yulia_acid_boom.tsv) | `acid_boom_hit` | 7.0 s / 4.33 s | 14.3 | [process](fx_tools/recipe/PROCESS_yulia_acid_boom.md), [picture](fx_tools/recipe/yulia_compare.jpg) |
+| 마요 "레드 스핀" ([video](https://www.youtube.com/watch?v=Iy0Z2GzT1_E)) | [41 rows](fx_tools/recipe/mayo_red_spin.tsv) | `red_spin`, `red_spin_hit` | 5.53 s / 4.65 s | 17.5 | [process](fx_tools/recipe/PROCESS_mayo_red_spin.md), [picture](fx_tools/recipe/mayo_compare.jpg) |
+
+- Screen layers are measured at the comparison camera of each skill, over every frame. The target is 12; the higher ones need a frame-rate check on a device first.
+- Textures are in `unity53_shell/Assets/ult_<aki, qubi, maydi, yulia, mayo>/`. Copy that folder into the Unity project before the build.
+
 ### Status
 
-Everything here is the look only. 레아스, 에밀리 and Wave 1 are saved prefabs; Wave 2 still has to be built in Unity 5.3. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
+Everything here is the look only. 레아스, 에밀리 and Wave 1 are saved prefabs; Waves 2 and 3 still have to be built in Unity 5.3. Nothing is connected to the game yet: none of these prefabs has a `CEBattleWeaponBuff`, and no ability row or bundle uses them.
