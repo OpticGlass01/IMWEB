@@ -10,7 +10,7 @@ Reference for rebuilding lasers, missiles, bullets, melee, buffs, dashes, leaps,
 |---|---|
 | Guide: structure, base effects and colour children, timing, mesh motion, enemies and bosses | [fx_tools/BATTLE_FX_GUIDE.md](fx_tools/BATTLE_FX_GUIDE.md) |
 | Tables (skills, layers, movement, clips, textures) and scene pictures | [fx_tools/battle_fx/](fx_tools/battle_fx/) |
-| Zip of the guide and tables with the original textures and the evidence notes (Git LFS). Scene pictures are only in `fx_tools/battle_fx/` | [battle_fx_deploy/](battle_fx_deploy/) |
+| Zip of everything above plus the original textures and the evidence notes (Git LFS, 27 MB) | [battle_fx_deploy/](battle_fx_deploy/) |
 
 ## Skill 4 effects
 
